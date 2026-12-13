@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "JJ1AOLL3ABnFo982OGndXSX_KSM",
+  "id": "3PTKUcX_Fs8",
+  "snippet": {
+    "publishedAt": "2026-07-31T07:51:27Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Secret to Long-Term Investing? S. Naren Explains",
+    "description": "When markets swing, balance wins.\nMr. Sankaran Naren, Executive Director & CIO at ICICI Prudential AMC, explains why a SIP in multi-asset funds can smooth your long-term journey, because when one asset slows, another steps up. Watch the full video to see how disciplined investing can help protect and grow your money.\n\n#ICICIPrudentialMutualFund #SIPInvestment #MultiAssetFund #InvestSmart #MoneyManagement",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3PTKUcX_Fs8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3PTKUcX_Fs8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3PTKUcX_Fs8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3PTKUcX_Fs8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3PTKUcX_Fs8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Secret to Long-Term Investing? S. Naren Explains",
+      "description": "When markets swing, balance wins.\nMr. Sankaran Naren, Executive Director & CIO at ICICI Prudential AMC, explains why a SIP in multi-asset funds can smooth your long-term journey, because when one asset slows, another steps up. Watch the full video to see how disciplined investing can help protect and grow your money.\n\n#ICICIPrudentialMutualFund #SIPInvestment #MultiAssetFund #InvestSmart #MoneyManagement"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "14732",
+    "likeCount": "61",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "0D_P2oaFfiwwlKGD9wBzs7jl3y4",
+  "id": "HTRTg4S-MXU",
+  "snippet": {
+    "publishedAt": "2020-05-09T06:46:26Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund | #SmarterThanSmart",
+    "description": "From answering silly little questions from a younger you, to getting you out of a pickle with the right advice today, this expert in your life has guided you through thick and thin. So, this #MothersDay, let’s celebrate and thank her! Because no matter how many smart devices you surround yourself with, some questions can only be answered by Ma. \n\nhttps://bit.ly/iPruMFSmartInvestor\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/HTRTg4S-MXU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/HTRTg4S-MXU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/HTRTg4S-MXU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/HTRTg4S-MXU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund | #SmarterThanSmart",
+      "description": "From answering silly little questions from a younger you, to getting you out of a pickle with the right advice today, this expert in your life has guided you through thick and thin. So, this #MothersDay, let’s celebrate and thank her! Because no matter how many smart devices you surround yourself with, some questions can only be answered by Ma. \n\nhttps://bit.ly/iPruMFSmartInvestor\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "94101",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

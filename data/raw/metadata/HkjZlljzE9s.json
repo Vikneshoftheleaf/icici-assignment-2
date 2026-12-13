@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "U5Xqa6qaJ-dhLlENcqBoodvMYwk",
+  "id": "HkjZlljzE9s",
+  "snippet": {
+    "publishedAt": "2022-01-13T12:01:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Aim to boost your portfolio with silver | ICICI Prudential Silver ETF",
+    "description": "India's first silver ETF, the ICICI Prudential Silver ETF is our attempt at enabling you to take advantage of the rising demand for silver. Take advantage of this opportunity before the NFO closes on January 19th, 2022.\nKnow more here: https://bit.ly/3KalDsy\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/HkjZlljzE9s/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/HkjZlljzE9s/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/HkjZlljzE9s/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/HkjZlljzE9s/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/HkjZlljzE9s/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Aim to boost your portfolio with silver | ICICI Prudential Silver ETF",
+      "description": "India's first silver ETF, the ICICI Prudential Silver ETF is our attempt at enabling you to take advantage of the rising demand for silver. Take advantage of this opportunity before the NFO closes on January 19th, 2022.\nKnow more here: https://bit.ly/3KalDsy\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2270",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Smr0BhR64fbGUgKEMdIcR7cqvPs",
+  "id": "VeX3mq1boDQ",
+  "snippet": {
+    "publishedAt": "2025-02-17T12:03:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Finance Makeover I Ep 1 - An ICICI Prudential Mutual Fund Initiative",
+    "description": "Confused about where to start your investment journey? Overwhelmed by financial decisions? Let Navin Punjabi, a seasoned academician and financial expert, guide you on The Finance Makeover. Brought to you by ICICI Prudential Mutual Fund in partnership with ET Now, Tune in to transform your money worries into winning good investment strategies.\n\n#ICICIPrudentialMutualFund#InvestmentOpportunities #FinancialDecision #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/VeX3mq1boDQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/VeX3mq1boDQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/VeX3mq1boDQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/VeX3mq1boDQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/VeX3mq1boDQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Finance Makeover I Ep 1 - An ICICI Prudential Mutual Fund Initiative",
+      "description": "Confused about where to start your investment journey? Overwhelmed by financial decisions? Let Navin Punjabi, a seasoned academician and financial expert, guide you on The Finance Makeover. Brought to you by ICICI Prudential Mutual Fund in partnership with ET Now, Tune in to transform your money worries into winning good investment strategies.\n\n#ICICIPrudentialMutualFund#InvestmentOpportunities #FinancialDecision #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT15M56S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3527",
+    "likeCount": "36",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

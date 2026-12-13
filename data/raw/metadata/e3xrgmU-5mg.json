@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "wv7isOtoNVlAqEweLcd659wsLTE",
+  "id": "e3xrgmU-5mg",
+  "snippet": {
+    "publishedAt": "2024-02-13T11:06:59Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Understanding ICICI Prudential India Opportunities Fund with Mr. Roshan Chutkey",
+    "description": "Converting every uncertainty into an opportunity, here's Mr. Roshan Chutkey, Senior Fund Manager, MF Equity, ICICI Prudential AMC, explaining the special investment strategy of the ICICI Prudential India Opportunities Fund. Understand what these special situations are and how they turn into an opportunity for investing. \n\nWatch the video to understand if the fund is made for you.\n\n#ICICIPrudentialMutualFund #MutualFund #Investments #IndiaOpportunitiesFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/e3xrgmU-5mg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/e3xrgmU-5mg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/e3xrgmU-5mg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/e3xrgmU-5mg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/e3xrgmU-5mg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Understanding ICICI Prudential India Opportunities Fund with Mr. Roshan Chutkey",
+      "description": "Converting every uncertainty into an opportunity, here's Mr. Roshan Chutkey, Senior Fund Manager, MF Equity, ICICI Prudential AMC, explaining the special investment strategy of the ICICI Prudential India Opportunities Fund. Understand what these special situations are and how they turn into an opportunity for investing. \n\nWatch the video to understand if the fund is made for you.\n\n#ICICIPrudentialMutualFund #MutualFund #Investments #IndiaOpportunitiesFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "10615",
+    "likeCount": "130",
+    "favoriteCount": "0",
+    "commentCount": "7"
+  }
+}

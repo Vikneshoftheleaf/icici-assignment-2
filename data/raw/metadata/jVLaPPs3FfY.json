@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "JgjuyBbcU7EdF3-NVsxRTRfUIoE",
+  "id": "jVLaPPs3FfY",
+  "snippet": {
+    "publishedAt": "2020-11-23T13:25:44Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund- Systematic Investment Plan",
+    "description": "Investing systematically can help achieve your goals in a disciplined manner.\nMutual Fund schemes offer Systematic Transfer Plan, Systematic Withdrawal Plan and Systematic Investment Plan, watch the video to learn more about these.\nRead more about SIP: https://bit.ly/sip-smartinvestor\n#WorldInvestorWeek #KuchSmartKaro #SIPStartKaro\n\nKnow More: https://bit.ly/SIP-SmartInvestor  \n\nInvestor Education Playlist Link: http://bit.ly/3kgWtMz\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jVLaPPs3FfY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jVLaPPs3FfY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jVLaPPs3FfY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jVLaPPs3FfY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jVLaPPs3FfY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund- Systematic Investment Plan",
+      "description": "Investing systematically can help achieve your goals in a disciplined manner.\nMutual Fund schemes offer Systematic Transfer Plan, Systematic Withdrawal Plan and Systematic Investment Plan, watch the video to learn more about these.\nRead more about SIP: https://bit.ly/sip-smartinvestor\n#WorldInvestorWeek #KuchSmartKaro #SIPStartKaro\n\nKnow More: https://bit.ly/SIP-SmartInvestor  \n\nInvestor Education Playlist Link: http://bit.ly/3kgWtMz\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M7S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1172",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

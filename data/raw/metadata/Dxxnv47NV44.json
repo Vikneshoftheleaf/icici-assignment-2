@@ -1,0 +1,68 @@
+{
+  "kind": "youtube#video",
+  "etag": "LTCntaqP3P_bRf-LQzVyzgzr7dI",
+  "id": "Dxxnv47NV44",
+  "snippet": {
+    "publishedAt": "2015-02-13T12:48:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF-ICICI Prudential Value Discovery Fund",
+    "description": "ICICI Prudential Value Discovery Fund gives you the chance to invest in good companies at discounted prices.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Dxxnv47NV44/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Dxxnv47NV44/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Dxxnv47NV44/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Dxxnv47NV44/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Dxxnv47NV44/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Finance",
+      "Money Market",
+      "Market",
+      "Funds",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF-ICICI Prudential Value Discovery Fund",
+      "description": "ICICI Prudential Value Discovery Fund gives you the chance to invest in good companies at discounted prices."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "54827",
+    "likeCount": "34",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

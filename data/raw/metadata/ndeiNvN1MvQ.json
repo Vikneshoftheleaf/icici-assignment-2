@@ -1,0 +1,70 @@
+{
+  "kind": "youtube#video",
+  "etag": "AMO8JMo5K6v9KVs4eRm_PB1tuY8",
+  "id": "ndeiNvN1MvQ",
+  "snippet": {
+    "publishedAt": "2013-10-30T13:00:44Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - Views on RBI Credit policy October 2013",
+    "description": "Mr. Rahul Goswami shares our views on the October 2013 RBI Credit Policy.\nTo get the latest news and views from ICICI Prudential Mutual Funds visit https://www.icicipruamc.com/ \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ndeiNvN1MvQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ndeiNvN1MvQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ndeiNvN1MvQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ndeiNvN1MvQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "ICICI Prudential Asset Management Company",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Best Mutual Funds",
+      "Top Mutual Funds",
+      "SIP Mutual Funds",
+      "RBI Credit Policy",
+      "Monetary Policy",
+      "Market Outlook"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - Views on RBI Credit policy October 2013",
+      "description": "Mr. Rahul Goswami shares our views on the October 2013 RBI Credit Policy.\nTo get the latest news and views from ICICI Prudential Mutual Funds visit https://www.icicipruamc.com/ \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT7M13S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "431",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

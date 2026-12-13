@@ -1,0 +1,69 @@
+{
+  "kind": "youtube#video",
+  "etag": "s3mZjfnSxLjYED2b7xntlJJkVxA",
+  "id": "_tlhuHaZBys",
+  "snippet": {
+    "publishedAt": "2014-09-08T13:53:54Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF- ICICI Prudential Balanced Advantage Fund",
+    "description": "ICICI Prudential Balanced Advantage Fund is a Fund which strives for growth, balanced with safety as it allocates between different investment options as per changing market conditions.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_tlhuHaZBys/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_tlhuHaZBys/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_tlhuHaZBys/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_tlhuHaZBys/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_tlhuHaZBys/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Investment (Industry)",
+      "Mutual Fund (Industry)",
+      "Finance (Industry)",
+      "Stock Market (Literature Subject)",
+      "ICICI Prudential (Business Operation)",
+      "Market Research (Industry)"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF- ICICI Prudential Balanced Advantage Fund",
+      "description": "ICICI Prudential Balanced Advantage Fund is a Fund which strives for growth, balanced with safety as it allocates between different investment options as per changing market conditions."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3987",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "3NC_jxqqjY7au6iZ2Ec6bWiNUC8",
+  "id": "M9RIMI-Upao",
+  "snippet": {
+    "publishedAt": "2024-03-10T10:30:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day - Y. Anuradha",
+    "description": "Everyone goes through tough times and challenges in their lives, but with right financial habits one can aim to tackle them with ease. Y. Anuradha’s plan for financial freedom is a masterstroke.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/M9RIMI-Upao/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/M9RIMI-Upao/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/M9RIMI-Upao/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/M9RIMI-Upao/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/M9RIMI-Upao/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day - Y. Anuradha",
+      "description": "Everyone goes through tough times and challenges in their lives, but with right financial habits one can aim to tackle them with ease. Y. Anuradha’s plan for financial freedom is a masterstroke.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1084",
+    "likeCount": "22",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

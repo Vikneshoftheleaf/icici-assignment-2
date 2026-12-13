@@ -1,0 +1,61 @@
+{
+  "kind": "youtube#video",
+  "etag": "EksQVYwUctZ7oG2i_Q49TTsA5g0",
+  "id": "JsGKYrSqHsQ",
+  "snippet": {
+    "publishedAt": "2018-02-01T12:16:43Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Tune in to #DecodeYourBudget  with Chintan Haria #ICICIPruMF",
+    "description": "Tune in to #DecodeYourBudget to know more about what #Budget2018 means for you as an investor, and its impact on your investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JsGKYrSqHsQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JsGKYrSqHsQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JsGKYrSqHsQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/JsGKYrSqHsQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/JsGKYrSqHsQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Tune in to #DecodeYourBudget  with Chintan Haria #ICICIPruMF",
+      "description": "Tune in to #DecodeYourBudget to know more about what #Budget2018 means for you as an investor, and its impact on your investments"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT12M8S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "622",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "kind": "youtube#video",
+  "etag": "_rJ_tMNjxz79GjqJcN2nWOP20mM",
+  "id": "adZloNoIId8",
+  "snippet": {
+    "publishedAt": "2018-05-12T08:52:53Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Celebrating Mothers who inspire us!",
+    "description": "Their Right from the very first day of your life, a mother protects, nurtures & guides you. Most importantly, she places you & everyone before herself. On this special day, we celebrate the experts who inspire our expertise.\n\nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/adZloNoIId8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/adZloNoIId8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/adZloNoIId8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/adZloNoIId8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/adZloNoIId8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Mothers",
+      "Mother",
+      "Maa",
+      "Mom",
+      "Mummy",
+      "Mothersday",
+      "HappyMothersDay",
+      "ICICI",
+      "MutualFund",
+      "MF",
+      "MutualFundsSahiHai",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Celebrating Mothers who inspire us!",
+      "description": "Their Right from the very first day of your life, a mother protects, nurtures & guides you. Most importantly, she places you & everyone before herself. On this special day, we celebrate the experts who inspire our expertise.\n\nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M8S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5239",
+    "likeCount": "75",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

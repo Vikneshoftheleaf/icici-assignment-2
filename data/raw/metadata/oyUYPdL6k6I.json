@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "jlTOercp-bb1io5dLSyGsTwqX98",
+  "id": "oyUYPdL6k6I",
+  "snippet": {
+    "publishedAt": "2025-08-10T07:53:54Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "How Fund Managers Manage Market Volatility | Behind The Fund Ep 01 | ICICI Prudential Mutual Fund",
+    "description": "When headlines scream chaos, fund managers stay calm, backed by discipline, data, and decades of experience. In this video, Priyanka Khandelwal, Fund Manager at ICICI Prudential Mutual Fund, breaks down the layered, behind-the-scenes processes that go behind managing the fund. From portfolio rebalancing to risk assessment and market adaptation, discover how they aim to tackle volatility so you don’t have to. \n\nWatch the video to learn more.\n\n#MutualFundsIndia #StayInvested #FinancialDiscipline #LongTermWealth\n#ICICIPrudentialMutualFund #InvestmentGoals #SmartInvesting\n#PortfolioManagement #FundManagerInsights\n#RebalanceAndGrow",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/oyUYPdL6k6I/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/oyUYPdL6k6I/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/oyUYPdL6k6I/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/oyUYPdL6k6I/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/oyUYPdL6k6I/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "How Fund Managers Manage Market Volatility | Behind The Fund Ep 01 | ICICI Prudential Mutual Fund",
+      "description": "When headlines scream chaos, fund managers stay calm, backed by discipline, data, and decades of experience. In this video, Priyanka Khandelwal, Fund Manager at ICICI Prudential Mutual Fund, breaks down the layered, behind-the-scenes processes that go behind managing the fund. From portfolio rebalancing to risk assessment and market adaptation, discover how they aim to tackle volatility so you don’t have to. \n\nWatch the video to learn more.\n\n#MutualFundsIndia #StayInvested #FinancialDiscipline #LongTermWealth\n#ICICIPrudentialMutualFund #InvestmentGoals #SmartInvesting\n#PortfolioManagement #FundManagerInsights\n#RebalanceAndGrow"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "915",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

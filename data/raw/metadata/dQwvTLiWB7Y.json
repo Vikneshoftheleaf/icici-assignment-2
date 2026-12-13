@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Bkdg3vdQ23gC2TOniLdBHl8X3Gg",
+  "id": "dQwvTLiWB7Y",
+  "snippet": {
+    "publishedAt": "2024-11-29T07:54:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Aim to reduce the impact of market swings - ICICI Prudential Equity Minimum Variance Fund",
+    "description": "Market fluctuations can often deter investors from putting money into equity funds. However, focusing on low-variance themes might help reduce the impact of market volatility. Introducing the ICICI Prudential  Equity Minimum Variance Fund, which prioritizes low-volatility stocks and aims to deliver more stable, long-term growth. Watch the video to learn more.\n  \nKnow more: https://bit.ly/3VdhY4A\n\n#ICICIPrudentialMutualFund #NFO #ICICIPrudentialEquityMinimumVarianceFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/dQwvTLiWB7Y/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/dQwvTLiWB7Y/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/dQwvTLiWB7Y/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/dQwvTLiWB7Y/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/dQwvTLiWB7Y/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Aim to reduce the impact of market swings - ICICI Prudential Equity Minimum Variance Fund",
+      "description": "Market fluctuations can often deter investors from putting money into equity funds. However, focusing on low-variance themes might help reduce the impact of market volatility. Introducing the ICICI Prudential  Equity Minimum Variance Fund, which prioritizes low-volatility stocks and aims to deliver more stable, long-term growth. Watch the video to learn more.\n  \nKnow more: https://bit.ly/3VdhY4A\n\n#ICICIPrudentialMutualFund #NFO #ICICIPrudentialEquityMinimumVarianceFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT43S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1049",
+    "likeCount": "49",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

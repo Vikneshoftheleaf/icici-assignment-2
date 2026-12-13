@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "zPHIr5dmZsJ9enVqYyHtJjBSHKE",
+  "id": "Tt8CPZrYArE",
+  "snippet": {
+    "publishedAt": "2022-12-31T14:33:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Start With Investments That Go On With SIP | Happy SIP Year | ICICI Prudential Mutual Fund",
+    "description": "SIP ek aise cheez hai jo aap shuru karo toh it grows! Start your new year right, right here: https://www.icicipruamc.com/resolutions-jo-tike\n\n#ICICIPrudentialMutualFund #ResolutionsJoTikey #HappySIPYear #SIP #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Tt8CPZrYArE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Tt8CPZrYArE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Tt8CPZrYArE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Tt8CPZrYArE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Tt8CPZrYArE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Start With Investments That Go On With SIP | Happy SIP Year | ICICI Prudential Mutual Fund",
+      "description": "SIP ek aise cheez hai jo aap shuru karo toh it grows! Start your new year right, right here: https://www.icicipruamc.com/resolutions-jo-tike\n\n#ICICIPrudentialMutualFund #ResolutionsJoTikey #HappySIPYear #SIP #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1302",
+    "likeCount": "27",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

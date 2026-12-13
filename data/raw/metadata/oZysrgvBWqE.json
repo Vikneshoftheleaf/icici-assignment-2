@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "xPGJJ1I_NDsw8nP-yWTtvSB2V7c",
+  "id": "oZysrgvBWqE",
+  "snippet": {
+    "publishedAt": "2024-12-18T05:36:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Episode 6: Timeless Wealth-Building Strategies - Lessons from History for Modern Investors",
+    "description": "Join Paritosh Anand in this episode of Finance Flashback, as we explore the origins of wealth building strategies and their relevant in modern investments. Unlock the secrets of wealth management from history. From medieval lords generating passive income to Renaissance merchants mastering diversification, and even ancient Egyptians planning for emergencies - discover how these timeless lessons can guide your financial journey today.\n\n#financeflashback #financepodcast #podcast #investment #financialeducation #mutualfunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/oZysrgvBWqE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/oZysrgvBWqE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/oZysrgvBWqE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/oZysrgvBWqE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/oZysrgvBWqE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Episode 6: Timeless Wealth-Building Strategies - Lessons from History for Modern Investors",
+      "description": "Join Paritosh Anand in this episode of Finance Flashback, as we explore the origins of wealth building strategies and their relevant in modern investments. Unlock the secrets of wealth management from history. From medieval lords generating passive income to Renaissance merchants mastering diversification, and even ancient Egyptians planning for emergencies - discover how these timeless lessons can guide your financial journey today.\n\n#financeflashback #financepodcast #podcast #investment #financialeducation #mutualfunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT6M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5593",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

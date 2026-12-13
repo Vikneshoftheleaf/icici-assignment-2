@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "cBYmxViSVpMGfF3FY0j6G9AdFEM",
+  "id": "BAvEWC_WUHY",
+  "snippet": {
+    "publishedAt": "2020-02-28T12:15:57Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ದಿ ಎಸ್‌ಐಪಿ ಹಾಪ್ ಸಾಂಗ್",
+    "description": "ನಿನಗೆ ಜಾಣ ರೀತಿಯಲ್ಲಿ ವಿನಿಯೋಜಿಸಲು ಪ್ರೋತ್ಸಾಹಿಸಲು  ಮತ್ತು ನಿನ್ನ ಆರ್ಥಿಕ ಗುರಿಗಳನ್ನು ಶೀಘ್ರವಾಗಿ  ತಲುಪಲು ಇಲ್ಲಿದೆ  ಒಂದು ರಾಪ್.  ಇದನ್ನು ನಿಜವಾಗಿಸು. ಈಗ ಹೆಚ್ಚು ಯೋಚನೆ ಮಾಡಬೇಡ, ನಡೆ ಏನಾದರೂ ಸ್ಮಾರ್ಟ್ ಆದುದನ್ನು ಮಾಡು, ಎಸ್‌ಐಪಿ ಸ್ಮಾರ್ಟ್ ಮಾಡು ! ನಿನ್ನ ಕನಸುಗಳಿಗಾಗಿ ಪ್ಲಾನ್ ಮಾಡಲು ಸಹಾಯ ಮ ಮಾಡಲು ಎಸ್‌ಐಪಿಯ ಮೂಲಕ ವಿನಿಯೋಜಿಸುವ ಬಗ್ಗೆ ಹೆಚ್ಚು ತಿಳಿದುಕೊಳ್ಳುವ ಲುವಾಗಿ ಲಿಂಕ್‌ನ್ನು ಪಾಲೋ ಮಾಡು - http://bit.ly/SIP-Hop",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/BAvEWC_WUHY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/BAvEWC_WUHY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/BAvEWC_WUHY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/BAvEWC_WUHY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/BAvEWC_WUHY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "kn",
+    "localized": {
+      "title": "ದಿ ಎಸ್‌ಐಪಿ ಹಾಪ್ ಸಾಂಗ್",
+      "description": "ನಿನಗೆ ಜಾಣ ರೀತಿಯಲ್ಲಿ ವಿನಿಯೋಜಿಸಲು ಪ್ರೋತ್ಸಾಹಿಸಲು  ಮತ್ತು ನಿನ್ನ ಆರ್ಥಿಕ ಗುರಿಗಳನ್ನು ಶೀಘ್ರವಾಗಿ  ತಲುಪಲು ಇಲ್ಲಿದೆ  ಒಂದು ರಾಪ್.  ಇದನ್ನು ನಿಜವಾಗಿಸು. ಈಗ ಹೆಚ್ಚು ಯೋಚನೆ ಮಾಡಬೇಡ, ನಡೆ ಏನಾದರೂ ಸ್ಮಾರ್ಟ್ ಆದುದನ್ನು ಮಾಡು, ಎಸ್‌ಐಪಿ ಸ್ಮಾರ್ಟ್ ಮಾಡು ! ನಿನ್ನ ಕನಸುಗಳಿಗಾಗಿ ಪ್ಲಾನ್ ಮಾಡಲು ಸಹಾಯ ಮ ಮಾಡಲು ಎಸ್‌ಐಪಿಯ ಮೂಲಕ ವಿನಿಯೋಜಿಸುವ ಬಗ್ಗೆ ಹೆಚ್ಚು ತಿಳಿದುಕೊಳ್ಳುವ ಲುವಾಗಿ ಲಿಂಕ್‌ನ್ನು ಪಾಲೋ ಮಾಡು - http://bit.ly/SIP-Hop"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "329805",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

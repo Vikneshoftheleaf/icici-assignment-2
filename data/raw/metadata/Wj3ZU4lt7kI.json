@@ -1,0 +1,68 @@
+{
+  "kind": "youtube#video",
+  "etag": "Ww43CvFvDaTdaxB0E1778CuxiFk",
+  "id": "Wj3ZU4lt7kI",
+  "snippet": {
+    "publishedAt": "2020-01-01T09:32:03Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Market Outlook 2020 - Think Divergence - ICICI Prudential Mutual Fund",
+    "description": "View S. Naren, ED and CIO, ICICI Prudential Mutual Fund give his outlook for markets in 2020. And his suggestions on how to tread in the current circumstances.\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Wj3ZU4lt7kI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Wj3ZU4lt7kI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Wj3ZU4lt7kI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Wj3ZU4lt7kI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Wj3ZU4lt7kI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICI Prudential Mutual Fund",
+      "Market Outlook",
+      "New Year",
+      "2020"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Market Outlook 2020 - Think Divergence - ICICI Prudential Mutual Fund",
+      "description": "View S. Naren, ED and CIO, ICICI Prudential Mutual Fund give his outlook for markets in 2020. And his suggestions on how to tread in the current circumstances.\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2108",
+    "likeCount": "25",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

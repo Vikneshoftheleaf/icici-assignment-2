@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "WbeEJ6CiLD1jc4ODoKyZREA_eUg",
+  "id": "p7_hGNpY4NM",
+  "snippet": {
+    "publishedAt": "2021-05-12T08:03:43Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#TarakkiTalks presents Launch of ICICI Prudential Healthcare ETF",
+    "description": "Tune in for this session of #TarakkiTalks presents Launch of 'ICICI Prudential Healthcare ETF' on Thursday, 6th May 2021 at 4 PM!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/p7_hGNpY4NM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/p7_hGNpY4NM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/p7_hGNpY4NM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/p7_hGNpY4NM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#TarakkiTalks presents Launch of ICICI Prudential Healthcare ETF",
+      "description": "Tune in for this session of #TarakkiTalks presents Launch of 'ICICI Prudential Healthcare ETF' on Thursday, 6th May 2021 at 4 PM!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT46M25S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "796",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "C_NnyLEdsGBMD5rK1SPRkCbYX_I",
+  "id": "ibVMKZq4F1I",
+  "snippet": {
+    "publishedAt": "2024-05-13T06:33:13Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Shuru karo apne sapno ki kishte iss Mother's Day",
+    "description": "Unwavering love, relentless determination, and the power of investment – witness the heartwarming journey of a mother achieving dreams by not just saving money but also by investing in Mutual Funds.\nHappy Mother’s Day! \n\n#MothersDay #ICICIPrudentialMutualFund  #MutualFund #Investments #SIP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ibVMKZq4F1I/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ibVMKZq4F1I/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ibVMKZq4F1I/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Shuru karo apne sapno ki kishte iss Mother's Day",
+      "description": "Unwavering love, relentless determination, and the power of investment – witness the heartwarming journey of a mother achieving dreams by not just saving money but also by investing in Mutual Funds.\nHappy Mother’s Day! \n\n#MothersDay #ICICIPrudentialMutualFund  #MutualFund #Investments #SIP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4107482",
+    "likeCount": "18",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

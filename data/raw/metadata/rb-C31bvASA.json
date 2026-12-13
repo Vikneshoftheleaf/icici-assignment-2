@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "dKadMloGtGGNUOAfyxNCZjCm2K0",
+  "id": "rb-C31bvASA",
+  "snippet": {
+    "publishedAt": "2025-10-25T04:30:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest Like a Pro: Adapt to Market Conditions with ICICI Prudential Business Cycle Fund",
+    "description": "Ever noticed how the pitch can change a cricket match? ⚡ Some pitches call for aggression, others for caution. What if your investments could adapt the same way to changing economic conditions? Introducing ICICI Prudential Business Cycle Fund, a smart investment strategy designed to respond to the shifts in business cycles. It identifies early market signals and aims to align your portfolio with emerging opportunities, no matter the market conditions. \nWatch the video to learn more!\n\n#ICICIPrudentialMutualFund #BusinessCycleFund #SmartInvesting #MutualFundsIndia #InvestmentStrategy #MarketAdaptation",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/rb-C31bvASA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/rb-C31bvASA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/rb-C31bvASA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/rb-C31bvASA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/rb-C31bvASA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest Like a Pro: Adapt to Market Conditions with ICICI Prudential Business Cycle Fund",
+      "description": "Ever noticed how the pitch can change a cricket match? ⚡ Some pitches call for aggression, others for caution. What if your investments could adapt the same way to changing economic conditions? Introducing ICICI Prudential Business Cycle Fund, a smart investment strategy designed to respond to the shifts in business cycles. It identifies early market signals and aims to align your portfolio with emerging opportunities, no matter the market conditions. \nWatch the video to learn more!\n\n#ICICIPrudentialMutualFund #BusinessCycleFund #SmartInvesting #MutualFundsIndia #InvestmentStrategy #MarketAdaptation"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7752",
+    "likeCount": "58",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

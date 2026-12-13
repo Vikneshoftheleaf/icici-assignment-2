@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "apTsh2eWsCSl6plQmZUYIB8tPhE",
+  "id": "OKo5smkx6zI",
+  "snippet": {
+    "publishedAt": "2023-05-09T13:55:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Maa Ke Saath Investment Ki Baat | ICICI Prudential Mutual Fund",
+    "description": "This Mother's Day, let’s express gratitude to the incredible women who have shaped us into who we are today through their invaluable teachings. \nMummy ki suno, invest in SIPs of various Mutual Fund schemes and diversify your portfolio to reduce overall risks.\nWait no more and turn your dreams into reality by investing in Mutual Funds. \n\nClick here to know more: https://bit.ly/3VJS7An\n\n#InvestInYourDreams #MothersDay #MutualFunds #SIPs #FinancialFreedom#MaakeSathInvestmentKiBaat #BestAdvice #MomKnowsItAll #MaaKiSeekh",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/OKo5smkx6zI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/OKo5smkx6zI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/OKo5smkx6zI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/OKo5smkx6zI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/OKo5smkx6zI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Maa Ke Saath Investment Ki Baat | ICICI Prudential Mutual Fund",
+      "description": "This Mother's Day, let’s express gratitude to the incredible women who have shaped us into who we are today through their invaluable teachings. \nMummy ki suno, invest in SIPs of various Mutual Fund schemes and diversify your portfolio to reduce overall risks.\nWait no more and turn your dreams into reality by investing in Mutual Funds. \n\nClick here to know more: https://bit.ly/3VJS7An\n\n#InvestInYourDreams #MothersDay #MutualFunds #SIPs #FinancialFreedom#MaakeSathInvestmentKiBaat #BestAdvice #MomKnowsItAll #MaaKiSeekh"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3661046",
+    "likeCount": "82",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

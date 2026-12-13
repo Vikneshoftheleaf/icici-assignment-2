@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "YynPcIpTQgPjnxoYPvsPKf46UKs",
+  "id": "5cCJwmXgx0w",
+  "snippet": {
+    "publishedAt": "2022-06-29T12:44:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Do Away With the Confusion | ICICI Prudential Asset Allocator Fund (FOF)",
+    "description": "Grab your opportunity and try to grow your wealth by aiming at the right time with the right asset, and right allocation even in a changing market!\n\nClick on the link for more - https://bit.ly/3OTgYNv\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/5cCJwmXgx0w/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/5cCJwmXgx0w/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/5cCJwmXgx0w/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Do Away With the Confusion | ICICI Prudential Asset Allocator Fund (FOF)",
+      "description": "Grab your opportunity and try to grow your wealth by aiming at the right time with the right asset, and right allocation even in a changing market!\n\nClick on the link for more - https://bit.ly/3OTgYNv\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1650",
+    "likeCount": "48",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "7ZbY9JhDn9C0Vwptjz2vsIFxkBQ",
+  "id": "JGrHtj3wW4w",
+  "snippet": {
+    "publishedAt": "2024-11-30T10:04:43Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Market outlook and the way forward with Mr. S Naren",
+    "description": "Embark on an insightful journey into the world of investment with Mr. Adit Kapoor – Customer Engagement, ICICI Prudential AMC as he engages in an enriching conversation with Mr. S. Naren, Executive Director & Chief Investment Officer - ICICI Prudential AMC. In this exclusive discussion, Mr. Naren shares his expert market outlook and delves into the strategies behind the launch of prominent funds. \n\nWatch the video to learn more.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JGrHtj3wW4w/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JGrHtj3wW4w/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JGrHtj3wW4w/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/JGrHtj3wW4w/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/JGrHtj3wW4w/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Market outlook and the way forward with Mr. S Naren",
+      "description": "Embark on an insightful journey into the world of investment with Mr. Adit Kapoor – Customer Engagement, ICICI Prudential AMC as he engages in an enriching conversation with Mr. S. Naren, Executive Director & Chief Investment Officer - ICICI Prudential AMC. In this exclusive discussion, Mr. Naren shares his expert market outlook and delves into the strategies behind the launch of prominent funds. \n\nWatch the video to learn more."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36M25S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "21498",
+    "likeCount": "456",
+    "favoriteCount": "0",
+    "commentCount": "36"
+  }
+}

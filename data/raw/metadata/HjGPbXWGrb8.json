@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "fSLINI8Ia0kx38QDG4_lLG0v1Bo",
+  "id": "HjGPbXWGrb8",
+  "snippet": {
+    "publishedAt": "2026-07-01T10:30:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Best Financial Ratios for Stock Selection | Ft. Mr. Lalit Kumar | Fund Manager Series",
+    "description": "According to Mr. Lalit Kumar, Senior Fund Manager, MF Equity at ICICI Prudential AMC, metrics like PEG (Price-to-Earnings-to-Growth) and ROE (Return on Equity) can help investors evaluate companies. Comparing these ratios with industry benchmarks may offer valuable insights into a company's relative attractiveness.\n\n🎥Click the link here, to watch the full video! https://bit.ly/4xOcmPO\n\n#StockSelection #PEGRatio #ROE #CommodityInvesting #PortfolioAllocation #WealthCreationIndia #FinancialPlanning #MultiCapFund #MidCapFund #InvestmentStrategy #WealthCreation #MutualFunds #LongTermInvesting #EquityInvesting #PersonalFinance #StockMarketIndia #PortfolioManagement #ICICIPrudentialAMC #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/HjGPbXWGrb8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/HjGPbXWGrb8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/HjGPbXWGrb8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/HjGPbXWGrb8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/HjGPbXWGrb8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Best Financial Ratios for Stock Selection | Ft. Mr. Lalit Kumar | Fund Manager Series",
+      "description": "According to Mr. Lalit Kumar, Senior Fund Manager, MF Equity at ICICI Prudential AMC, metrics like PEG (Price-to-Earnings-to-Growth) and ROE (Return on Equity) can help investors evaluate companies. Comparing these ratios with industry benchmarks may offer valuable insights into a company's relative attractiveness.\n\n🎥Click the link here, to watch the full video! https://bit.ly/4xOcmPO\n\n#StockSelection #PEGRatio #ROE #CommodityInvesting #PortfolioAllocation #WealthCreationIndia #FinancialPlanning #MultiCapFund #MidCapFund #InvestmentStrategy #WealthCreation #MutualFunds #LongTermInvesting #EquityInvesting #PersonalFinance #StockMarketIndia #PortfolioManagement #ICICIPrudentialAMC #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "201924",
+    "likeCount": "413",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

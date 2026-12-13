@@ -1,0 +1,73 @@
+{
+  "kind": "youtube#video",
+  "etag": "88mBqoeclsF2tejUcBIkmv8TYrQ",
+  "id": "6blbPRK-lkE",
+  "snippet": {
+    "publishedAt": "2013-09-18T05:01:59Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF- What Does A Burnt Aloo Paratha Teach Us? (English)",
+    "description": "Don't let the fate of your investments in Mutual Funds be the same as that of a burnt aloo paratha. Understand why it makes sense to seek guidance from an expert on what the right investment avenues are for you, based on your financial goals, risk appetite, investment time period.\nTo know more, visit https://www.icicipruamc.com/ \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/6blbPRK-lkE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/6blbPRK-lkE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/6blbPRK-lkE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/6blbPRK-lkE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "ICICI Prudential Asset Management Company",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Best Mutual Funds",
+      "Top Mutual Funds",
+      "SIP Mutual Funds",
+      "mutual funds investment",
+      "best investment options",
+      "financial Advisor",
+      "Mutual Fund advisor",
+      "Right Investment Advice",
+      "Financial Planning"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF- What Does A Burnt Aloo Paratha Teach Us? (English)",
+      "description": "Don't let the fate of your investments in Mutual Funds be the same as that of a burnt aloo paratha. Understand why it makes sense to seek guidance from an expert on what the right investment avenues are for you, based on your financial goals, risk appetite, investment time period.\nTo know more, visit https://www.icicipruamc.com/ \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M9S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3132",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

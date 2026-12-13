@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "5qO-s4amBQHuEfDi2yFSbGHFhbo",
+  "id": "jiDtlH0sRY0",
+  "snippet": {
+    "publishedAt": "2024-03-10T11:30:31Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day -  Simple Shah",
+    "description": "Here’s Simple Shah’s personal story on how smaller savings can become significant investments for life. We believe, her story has several learnings for the investors of today.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jiDtlH0sRY0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jiDtlH0sRY0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jiDtlH0sRY0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jiDtlH0sRY0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jiDtlH0sRY0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day -  Simple Shah",
+      "description": "Here’s Simple Shah’s personal story on how smaller savings can become significant investments for life. We believe, her story has several learnings for the investors of today.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "981",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

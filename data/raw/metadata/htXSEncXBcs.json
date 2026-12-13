@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "D-NwCYrsUbM4mSJZCODnh-JXo_0",
+  "id": "htXSEncXBcs",
+  "snippet": {
+    "publishedAt": "2023-12-22T05:47:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Inka Paisa #KisneKhaya? Mutual Funds Hai Savings Ka Naya Tareeka | ICICI Prudential Mutual Fund",
+    "description": "The QR mystery is finally solved! Now you know, inka paisa #KisneKhaya \nMost of us often resort to savings, but forget that inflation always co-exists. As and when inflation rises, the value of money keeps going down. Hence to beat inflation, your money needs to grow at a rate faster than the rate of inflation. This can be possible by saving your money in Mutual Funds.\n\nSo next time onwards, beware of such scams, and invest wisely :)\n\n#SavingsKaNayaTareeka #ICICIPrudentialMutualFund #Investment #MutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/htXSEncXBcs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/htXSEncXBcs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/htXSEncXBcs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/htXSEncXBcs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/htXSEncXBcs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Inka Paisa #KisneKhaya? Mutual Funds Hai Savings Ka Naya Tareeka | ICICI Prudential Mutual Fund",
+      "description": "The QR mystery is finally solved! Now you know, inka paisa #KisneKhaya \nMost of us often resort to savings, but forget that inflation always co-exists. As and when inflation rises, the value of money keeps going down. Hence to beat inflation, your money needs to grow at a rate faster than the rate of inflation. This can be possible by saving your money in Mutual Funds.\n\nSo next time onwards, beware of such scams, and invest wisely :)\n\n#SavingsKaNayaTareeka #ICICIPrudentialMutualFund #Investment #MutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2904019",
+    "likeCount": "180",
+    "favoriteCount": "0",
+    "commentCount": "13"
+  }
+}

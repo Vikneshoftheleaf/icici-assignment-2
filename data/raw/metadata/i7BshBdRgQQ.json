@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "dkEFeQ6b0wFWbRI4ZThQ-nig0QQ",
+  "id": "i7BshBdRgQQ",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:29:54Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI PRUDENTIAL BLUECHIP FUND - Watch in Kannada",
+    "description": "Embark your journey of investing in large-cap companies with ICICI Prudential Bluechip Fund. A fund that invests in the top 100 companies of the market. As the fund follows a buy and hold approach, it is recommended for those who wish to invest for the long term.\n\nWatch the video to understand the potential of ICICI Prudential Bluechip Fund!\n\n#ICICIPrudentialBluechipFund #ICICIPrudentialMutualFund #Investments #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/i7BshBdRgQQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/i7BshBdRgQQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/i7BshBdRgQQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/i7BshBdRgQQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/i7BshBdRgQQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI PRUDENTIAL BLUECHIP FUND - Watch in Kannada",
+      "description": "Embark your journey of investing in large-cap companies with ICICI Prudential Bluechip Fund. A fund that invests in the top 100 companies of the market. As the fund follows a buy and hold approach, it is recommended for those who wish to invest for the long term.\n\nWatch the video to understand the potential of ICICI Prudential Bluechip Fund!\n\n#ICICIPrudentialBluechipFund #ICICIPrudentialMutualFund #Investments #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M24S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "96357",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

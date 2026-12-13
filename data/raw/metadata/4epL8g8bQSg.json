@@ -1,0 +1,91 @@
+{
+  "kind": "youtube#video",
+  "etag": "FgY8RtOTsELFtdeBEDSmuLzRv1U",
+  "id": "4epL8g8bQSg",
+  "snippet": {
+    "publishedAt": "2018-12-20T10:34:45Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Here's why celebrating 'Happy SIP Year' can be good for you, mentions S. Naren",
+    "description": "Sankaran Naren, ED & CIO, ICICI Prudential AMC, throws light on how to tackle volatility in the upcoming election year and wishes investors and partners a Happy SIP Year!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/4epL8g8bQSg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/4epL8g8bQSg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/4epL8g8bQSg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/4epL8g8bQSg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/4epL8g8bQSg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "naren",
+      "s naren",
+      "ed",
+      "cio",
+      "icici",
+      "prudential",
+      "amc",
+      "mutual",
+      "fund",
+      "sip",
+      "systematic",
+      "investment",
+      "plan",
+      "happy",
+      "year",
+      "new year",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Here's why celebrating 'Happy SIP Year' can be good for you, mentions S. Naren",
+      "description": "Sankaran Naren, ED & CIO, ICICI Prudential AMC, throws light on how to tackle volatility in the upcoming election year and wishes investors and partners a Happy SIP Year!"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4303",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

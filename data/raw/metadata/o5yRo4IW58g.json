@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "0vAdg-HMAmEdAOJqyfGwxBofycU",
+  "id": "o5yRo4IW58g",
+  "snippet": {
+    "publishedAt": "2022-06-01T15:54:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Get ready for lift off! | ICICI Prudential Booster SIP",
+    "description": "Don’t just wait for the right opportunity, create it yourself! With the ICICI Prudential Booster SIP that’s launching today!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/o5yRo4IW58g/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/o5yRo4IW58g/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/o5yRo4IW58g/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/o5yRo4IW58g/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/o5yRo4IW58g/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Get ready for lift off! | ICICI Prudential Booster SIP",
+      "description": "Don’t just wait for the right opportunity, create it yourself! With the ICICI Prudential Booster SIP that’s launching today!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT19S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2229",
+    "likeCount": "43",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

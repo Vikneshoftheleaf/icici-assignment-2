@@ -1,0 +1,71 @@
+{
+  "kind": "youtube#video",
+  "etag": "CSeIHXXDsWqVFRh0qxmlKaU-YcA",
+  "id": "K9PW9_xD-lk",
+  "snippet": {
+    "publishedAt": "2015-12-08T07:05:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF-Tax Savings with Equity Linked Savings Schemes, (ELSS) - Hindi",
+    "description": "WHAT ARE EQUITY LINKED SAVINGS SCHEMES, ELSS?\n\nWhile tax planning may seem to be a difficult process, Mutual Funds offer you a simple way to get tax benefits, while aiming to make the most of the potential of the equity markets. \n\nAn Equity Linked Savings Scheme, ELSS is an open-ended Equity Mutual Fund that doesn't just help you save tax, but also gives you an opportunity to grow your money. It qualifies for tax exemptions under section u/s 80C of the Indian Income Tax Act,1961",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/K9PW9_xD-lk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/K9PW9_xD-lk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/K9PW9_xD-lk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/K9PW9_xD-lk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/K9PW9_xD-lk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "TaxSavings",
+      "TaxPlanning",
+      "Investments",
+      "LongTermPlanning",
+      "Investment (Industry)",
+      "Saving (Literature Subject)",
+      "Tax (Literature Subject)",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF-Tax Savings with Equity Linked Savings Schemes, (ELSS) - Hindi",
+      "description": "WHAT ARE EQUITY LINKED SAVINGS SCHEMES, ELSS?\n\nWhile tax planning may seem to be a difficult process, Mutual Funds offer you a simple way to get tax benefits, while aiming to make the most of the potential of the equity markets. \n\nAn Equity Linked Savings Scheme, ELSS is an open-ended Equity Mutual Fund that doesn't just help you save tax, but also gives you an opportunity to grow your money. It qualifies for tax exemptions under section u/s 80C of the Indian Income Tax Act,1961"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1416",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

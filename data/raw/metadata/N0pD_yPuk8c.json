@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "A31IvlR-7LuchkjC1_k672knpwA",
+  "id": "N0pD_yPuk8c",
+  "snippet": {
+    "publishedAt": "2024-03-10T12:30:13Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day - Veena Malgaonkar & Neepa Khatri",
+    "description": "Investing can come with it’s own challenges. Gender Biases and other obstacles can even make the journey harder for women. But here’s Veena Malgaonkar & Neepa Khatri telling us how can we pass these challenges to shine bright in our financial endeavours.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/N0pD_yPuk8c/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/N0pD_yPuk8c/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/N0pD_yPuk8c/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/N0pD_yPuk8c/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/N0pD_yPuk8c/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day - Veena Malgaonkar & Neepa Khatri",
+      "description": "Investing can come with it’s own challenges. Gender Biases and other obstacles can even make the journey harder for women. But here’s Veena Malgaonkar & Neepa Khatri telling us how can we pass these challenges to shine bright in our financial endeavours.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M45S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "870",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

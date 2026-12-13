@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "yKdTzUL9WD_NmGuOVCe2iRxdtKo",
+  "id": "KPYicfz5ui8",
+  "snippet": {
+    "publishedAt": "2026-01-12T06:30:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "SIF FAQs Explained: Eligibility, Taxation, Liquidity, Risks & Fees",
+    "description": "Special Investment Funds (SIFs) introduce a new way of approaching investments, combining mutual fund structures with advanced strategies. As this SEBI-defined category takes shape, understanding how SIFs work in practice becomes essential.\n\nThis video answers the most common questions around SIFs — who can participate, how liquidity and redemptions work, portfolio construction, taxation, fees, permitted strategies, and the role of risk bands. We bring everything together in one place to help you understand the framework clearly and evaluate how SIFs function as an investment approach.\n\nWatch now to get familiar with the SIF ecosystem and what sets it apart.\n\n#SIFExplained #SpecialInvestmentFunds #FAQ #SmartInvesting #MutualFundsIndia #InvestmentEducation #WealthBuilding #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/KPYicfz5ui8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/KPYicfz5ui8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/KPYicfz5ui8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/KPYicfz5ui8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/KPYicfz5ui8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "SIF FAQs Explained: Eligibility, Taxation, Liquidity, Risks & Fees",
+      "description": "Special Investment Funds (SIFs) introduce a new way of approaching investments, combining mutual fund structures with advanced strategies. As this SEBI-defined category takes shape, understanding how SIFs work in practice becomes essential.\n\nThis video answers the most common questions around SIFs — who can participate, how liquidity and redemptions work, portfolio construction, taxation, fees, permitted strategies, and the role of risk bands. We bring everything together in one place to help you understand the framework clearly and evaluate how SIFs function as an investment approach.\n\nWatch now to get familiar with the SIF ecosystem and what sets it apart.\n\n#SIFExplained #SpecialInvestmentFunds #FAQ #SmartInvesting #MutualFundsIndia #InvestmentEducation #WealthBuilding #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M8S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3870",
+    "likeCount": "35",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

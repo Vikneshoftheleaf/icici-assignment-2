@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZeU4AqN6IccAKQmog1CdlU7xBx4",
+  "id": "WvbL_hthVXQ",
+  "snippet": {
+    "publishedAt": "2020-11-27T16:14:26Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What do ETFs generally cover? | ICICI Prudential Mutual Fund",
+    "description": "Exchange Traded Funds or #ETFs are passively managed funds that track the underlying market index. Watch this short video where Mubina Kapasi from ET Now explains what Exchange traded Funds invests in and its advantages. #WorldInvestorWeek\n\nIn our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds for you. Stay tuned for more such educational videos.\n\nKnow More Here: https://bit.ly/All-About-ETF\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/WvbL_hthVXQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/WvbL_hthVXQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/WvbL_hthVXQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/WvbL_hthVXQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/WvbL_hthVXQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What do ETFs generally cover? | ICICI Prudential Mutual Fund",
+      "description": "Exchange Traded Funds or #ETFs are passively managed funds that track the underlying market index. Watch this short video where Mubina Kapasi from ET Now explains what Exchange traded Funds invests in and its advantages. #WorldInvestorWeek\n\nIn our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds for you. Stay tuned for more such educational videos.\n\nKnow More Here: https://bit.ly/All-About-ETF\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "49705",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

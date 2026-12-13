@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "LpyzAglZ0y86pse_Gw9NrC8ehEw",
+  "id": "vo95jBMTvTw",
+  "snippet": {
+    "publishedAt": "2021-07-09T15:32:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund presents Flexicap Fund",
+    "description": "Introducing the ICICI Prudential Flexicap fund, a scheme that dynamically invests in opportunities across the market cap spectrum thereby leading to diversification and risk mitigation. Get in touch with your financial advisor to know more! \nLink: https://bit.ly/2TNtdUP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/vo95jBMTvTw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/vo95jBMTvTw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/vo95jBMTvTw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/vo95jBMTvTw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund presents Flexicap Fund",
+      "description": "Introducing the ICICI Prudential Flexicap fund, a scheme that dynamically invests in opportunities across the market cap spectrum thereby leading to diversification and risk mitigation. Get in touch with your financial advisor to know more! \nLink: https://bit.ly/2TNtdUP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT16S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1264",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

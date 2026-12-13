@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "igpwHRe_uBW-JRukLFv0HEdpv6A",
+  "id": "xgqny_tLgEE",
+  "snippet": {
+    "publishedAt": "2022-10-18T04:00:33Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Be a part of the advancement | ICICI Prudential Transportation and Logistics Fund | 2 DAYS TO GO!",
+    "description": "Transportation is at the centre of everything we do in our daily lives. The transport industry plays a vital role when it comes to the Indian economy, it is helping the economy flourish. So, take the opportunity to accelerate your portfolio and invest with the #ICICIPrudentialTransportationAndLogisticsFund. \n\nTo know more, click the link here: http://bitly.ws/v6Pm\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #IndianEconomy #Transport #Logistics",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xgqny_tLgEE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xgqny_tLgEE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xgqny_tLgEE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xgqny_tLgEE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xgqny_tLgEE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Be a part of the advancement | ICICI Prudential Transportation and Logistics Fund | 2 DAYS TO GO!",
+      "description": "Transportation is at the centre of everything we do in our daily lives. The transport industry plays a vital role when it comes to the Indian economy, it is helping the economy flourish. So, take the opportunity to accelerate your portfolio and invest with the #ICICIPrudentialTransportationAndLogisticsFund. \n\nTo know more, click the link here: http://bitly.ws/v6Pm\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #IndianEconomy #Transport #Logistics"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "790",
+    "likeCount": "19",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

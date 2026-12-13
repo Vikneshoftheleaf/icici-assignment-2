@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "2ua-zXLtJN0ZLS7621eQ0y4qFVw",
+  "id": "xm870trWWjE",
+  "snippet": {
+    "publishedAt": "2025-10-14T05:55:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest in India’s top 50 companies I ICICI Prudential Nifty 50 Index Fund - Watch In Hindi",
+    "description": "Want a simple way to invest in India’s growth story?\nThe ICICI Prudential NIFTY 50 Index Fund mirrors India’s flagship index, giving you easy access to 50 large-cap leaders, without tracking individual stocks. \nWatch the video to know more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xm870trWWjE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xm870trWWjE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xm870trWWjE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xm870trWWjE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xm870trWWjE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest in India’s top 50 companies I ICICI Prudential Nifty 50 Index Fund - Watch In Hindi",
+      "description": "Want a simple way to invest in India’s growth story?\nThe ICICI Prudential NIFTY 50 Index Fund mirrors India’s flagship index, giving you easy access to 50 large-cap leaders, without tracking individual stocks. \nWatch the video to know more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "755",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

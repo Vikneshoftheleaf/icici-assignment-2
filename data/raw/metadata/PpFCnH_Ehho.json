@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "Q5MOOYFgQrkPKEPoccdgfInv3WI",
+  "id": "PpFCnH_Ehho",
+  "snippet": {
+    "publishedAt": "2026-07-06T10:25:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Fixed Income Outlook July 2026 | What’s Next for Debt Markets? | Mr. Manish Banthia",
+    "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Outlook on Fixed Income for July 2026. The video covers recent yield movements, easing risk premiums, RBI's policy outlook, and opportunities across select fixed income categories. Watch the full video to understand what these market developments could mean for investors.\n\n#FixedIncomeOutlook #DebtMarketIndia #RBI #InterestRates #BondMarket #FixedIncomeInvesting #CorporateBonds #FloatingRateFunds #LowDurationFunds #IndiaEconomy #InvestmentStrategy #MutualFunds #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/PpFCnH_Ehho/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/PpFCnH_Ehho/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/PpFCnH_Ehho/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Fixed Income Outlook July 2026 | What’s Next for Debt Markets? | Mr. Manish Banthia",
+      "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Outlook on Fixed Income for July 2026. The video covers recent yield movements, easing risk premiums, RBI's policy outlook, and opportunities across select fixed income categories. Watch the full video to understand what these market developments could mean for investors.\n\n#FixedIncomeOutlook #DebtMarketIndia #RBI #InterestRates #BondMarket #FixedIncomeInvesting #CorporateBonds #FloatingRateFunds #LowDurationFunds #IndiaEconomy #InvestmentStrategy #MutualFunds #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "996",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "youtube#video",
+  "etag": "OAks5-KLNOhh3KKCXZRcNhjTI6g",
+  "id": "fZ525r59aXA",
+  "snippet": {
+    "publishedAt": "2026-03-18T06:30:12Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is a Folio Number? | ICICI Prudential Mutual Fund",
+    "description": "A folio number is a unique ID assigned by the mutual fund house when you invest in one of their schemes - similar to a bank account number. It's used to track your transaction history and investment details. This video explains how folio numbers work.\n  \n  Come join our community, follow us on:\n  Facebook: https://bit.ly/2H8D15G\n  Instagram: https://bit.ly/2IRKQ05\n  Twitter: https://bit.ly/2HpGQmM\n  Quora: https://bit.ly/37jCAQy\n  LinkedIn: https://bit.ly/2IKzxqc\n  \n  #FolioNumber #MutualFundCorner #ICICIPrudentialMutualFund #MutualFunds #Investments #SIP\"",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fZ525r59aXA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fZ525r59aXA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fZ525r59aXA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fZ525r59aXA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fZ525r59aXA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "what is folio number",
+      "mutual fund folio number explained",
+      "mutual fund account number",
+      "track mutual fund investments",
+      "ICICI Prudential Mutual Fund",
+      "folio number",
+      "mutual fund folio",
+      "icici prudential mutual fund",
+      "mutual fund for beginners",
+      "folio number meaning",
+      "how to find folio number",
+      "lump sum investment",
+      "pan card for mutual fund",
+      "investor education",
+      "unique folio number",
+      "bank account for mutual fund",
+      "mutual fund customer care",
+      "financial planning",
+      "icici pru mf"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is a Folio Number? | ICICI Prudential Mutual Fund",
+      "description": "A folio number is a unique ID assigned by the mutual fund house when you invest in one of their schemes - similar to a bank account number. It's used to track your transaction history and investment details. This video explains how folio numbers work.\n  \n  Come join our community, follow us on:\n  Facebook: https://bit.ly/2H8D15G\n  Instagram: https://bit.ly/2IRKQ05\n  Twitter: https://bit.ly/2HpGQmM\n  Quora: https://bit.ly/37jCAQy\n  LinkedIn: https://bit.ly/2IKzxqc\n  \n  #FolioNumber #MutualFundCorner #ICICIPrudentialMutualFund #MutualFunds #Investments #SIP\""
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M45S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "28423",
+    "likeCount": "9832",
+    "favoriteCount": "0",
+    "commentCount": "12"
+  }
+}

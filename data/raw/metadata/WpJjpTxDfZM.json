@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "4QFv3c6wCl3zlX7RxJJPXBtMfEA",
+  "id": "WpJjpTxDfZM",
+  "snippet": {
+    "publishedAt": "2026-01-02T11:57:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Annual Outlook on Fixed Income | 2026: The Journey from Uncertainty to Stability",
+    "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Annual Outlook on Fixed Income for 2026, showcasing the shift in theme from uncertainty to stability. Discover how last year’s macro events shaped volatility, and why 2026 could mark a more stable phase for growth, inflation—along with what it may mean for your debt portfolio and asset allocation. Learn how to position your fixed income investments for the year ahead with clear, actionable insights, straight from the man himself.\n\n#FixedIncome #InvestmentInsights #MarketUpdate #InflationIndia #InterestRates #FinancialPlanning #WealthManagement #MutualFundsIndia #InvestorEducation #ICICIPrudentialMutualFund #Outlook2026",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/WpJjpTxDfZM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/WpJjpTxDfZM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/WpJjpTxDfZM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/WpJjpTxDfZM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/WpJjpTxDfZM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Annual Outlook on Fixed Income | 2026: The Journey from Uncertainty to Stability",
+      "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Annual Outlook on Fixed Income for 2026, showcasing the shift in theme from uncertainty to stability. Discover how last year’s macro events shaped volatility, and why 2026 could mark a more stable phase for growth, inflation—along with what it may mean for your debt portfolio and asset allocation. Learn how to position your fixed income investments for the year ahead with clear, actionable insights, straight from the man himself.\n\n#FixedIncome #InvestmentInsights #MarketUpdate #InflationIndia #InterestRates #FinancialPlanning #WealthManagement #MutualFundsIndia #InvestorEducation #ICICIPrudentialMutualFund #Outlook2026"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT5M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2874",
+    "likeCount": "15",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

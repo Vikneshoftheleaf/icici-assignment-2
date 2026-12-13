@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Fr5zxLsd4KvqIcQa3Z-b08qmYd8",
+  "id": "ALkwXbdo5RA",
+  "snippet": {
+    "publishedAt": "2022-12-19T13:35:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Now That’s Some Good News! | ICICI Prudential Market Buzz | December 2022",
+    "description": "While the Indian economy has a strong core there is opportunity to increase its potential to be the star of the current market scenario. Here’s an expansive look at the possibilities.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ALkwXbdo5RA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ALkwXbdo5RA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ALkwXbdo5RA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ALkwXbdo5RA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ALkwXbdo5RA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Now That’s Some Good News! | ICICI Prudential Market Buzz | December 2022",
+      "description": "While the Indian economy has a strong core there is opportunity to increase its potential to be the star of the current market scenario. Here’s an expansive look at the possibilities.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT5M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2383",
+    "likeCount": "58",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

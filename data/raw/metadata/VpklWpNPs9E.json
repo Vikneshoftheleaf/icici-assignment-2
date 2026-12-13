@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "AEu5RNCYKxNZOYdQB3SYssJV-QA",
+  "id": "VpklWpNPs9E",
+  "snippet": {
+    "publishedAt": "2021-05-08T10:30:00Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#Quest2InvestForMum | ICICI Prudential Mutual Fund",
+    "description": "This Mother’s Day, make your money work towards getting her something that’ll help her in the long run and invest for a gift that she could use for years to come.\nBegin your #Quest2InvestForMum with a SIP. \nKnow more: http://bit.ly/Q2I_03yt",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/VpklWpNPs9E/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/VpklWpNPs9E/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/VpklWpNPs9E/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/VpklWpNPs9E/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/VpklWpNPs9E/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#Quest2InvestForMum | ICICI Prudential Mutual Fund",
+      "description": "This Mother’s Day, make your money work towards getting her something that’ll help her in the long run and invest for a gift that she could use for years to come.\nBegin your #Quest2InvestForMum with a SIP. \nKnow more: http://bit.ly/Q2I_03yt"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "916",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

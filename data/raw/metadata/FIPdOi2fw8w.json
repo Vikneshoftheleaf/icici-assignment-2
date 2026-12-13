@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "IkAwcgaKuMbg2olG07RBRa1WM88",
+  "id": "FIPdOi2fw8w",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:13:17Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Value Investing? - Watch in Tamil | ICICI Prudential Mutual Fund |  #MutualFundCorner",
+    "description": "Invest in companies that are available on a discounted price so that you can gain when they reach their true potential! With a range of value funds available in the market, you can let experts do the research for you.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #ValueInvesting #Investments #MutualFundCorner",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/FIPdOi2fw8w/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/FIPdOi2fw8w/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/FIPdOi2fw8w/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/FIPdOi2fw8w/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/FIPdOi2fw8w/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Value Investing? - Watch in Tamil | ICICI Prudential Mutual Fund |  #MutualFundCorner",
+      "description": "Invest in companies that are available on a discounted price so that you can gain when they reach their true potential! With a range of value funds available in the market, you can let experts do the research for you.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #ValueInvesting #Investments #MutualFundCorner"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7186",
+    "likeCount": "28",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

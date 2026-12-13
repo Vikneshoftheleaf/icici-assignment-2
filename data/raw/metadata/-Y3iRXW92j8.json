@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Lg2fvM98NNJ3LU3sPlcbSJtuum8",
+  "id": "-Y3iRXW92j8",
+  "snippet": {
+    "publishedAt": "2023-02-08T03:00:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Budget Decoded | ICICI Prudential Mutual Fund",
+    "description": "Watch this video to understand how the government is controlling its finances and allocating resources to various sectors of the economy. Find out what sectors will be impacted and how the market will be affected. \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#Budget2023 #MutualFunds #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/-Y3iRXW92j8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/-Y3iRXW92j8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/-Y3iRXW92j8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/-Y3iRXW92j8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/-Y3iRXW92j8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Budget Decoded | ICICI Prudential Mutual Fund",
+      "description": "Watch this video to understand how the government is controlling its finances and allocating resources to various sectors of the economy. Find out what sectors will be impacted and how the market will be affected. \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#Budget2023 #MutualFunds #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36M56S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5654",
+    "likeCount": "118",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

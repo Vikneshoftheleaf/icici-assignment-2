@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "N5dwRyvA-BZ4UfpCfbd6dtxZeLI",
+  "id": "qnHrExsJJl4",
+  "snippet": {
+    "publishedAt": "2025-10-08T04:37:50Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Fixed Income Outlook : October 2025 - Mr. Manish Banthia, CIO - Fixed Income, ICICI prudential AMC",
+    "description": "Welcome to the Fixed Income Outlook - October 2025 with Manish Banthia, Chief Investment Officer - Fixed Income. In this month's update we discuss key events of the last month -  the Monetary Policy of the RBI, G-sec and SDL borrowing calendar and the recent GST reforms - and discuss their impact on fixed income portfolios. Watch the full video for expert insights and strategies to navigate the Fixed Income Landscape. \n\n#FixedIncomeOutlook #October2025 #BondFunds #MutualFundsIndia #InvestmentOutlook  #CorporateBonds #BankingAndPSUBonds #ShortTermBondFunds #ManishBanthia #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/qnHrExsJJl4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/qnHrExsJJl4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/qnHrExsJJl4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/qnHrExsJJl4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/qnHrExsJJl4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Fixed Income Outlook : October 2025 - Mr. Manish Banthia, CIO - Fixed Income, ICICI prudential AMC",
+      "description": "Welcome to the Fixed Income Outlook - October 2025 with Manish Banthia, Chief Investment Officer - Fixed Income. In this month's update we discuss key events of the last month -  the Monetary Policy of the RBI, G-sec and SDL borrowing calendar and the recent GST reforms - and discuss their impact on fixed income portfolios. Watch the full video for expert insights and strategies to navigate the Fixed Income Landscape. \n\n#FixedIncomeOutlook #October2025 #BondFunds #MutualFundsIndia #InvestmentOutlook  #CorporateBonds #BankingAndPSUBonds #ShortTermBondFunds #ManishBanthia #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M49S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "729",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

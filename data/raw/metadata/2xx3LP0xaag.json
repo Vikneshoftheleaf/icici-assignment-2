@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZgBHU0bX079oUvA-u6AqChEIVl4",
+  "id": "2xx3LP0xaag",
+  "snippet": {
+    "publishedAt": "2026-04-08T06:59:36Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Make Idle Money Work, Even for a Day | ICICI Prudential Overnight Fund",
+    "description": "Have money lying idle for a few days?\n\nInstead of leaving it in your account, you could keep it working. Overnight funds invest in relatively low-risk money market instruments like treasury bills and overnight securities, while still offering easy access to your money.\n\nExplore how ICICI Prudential Overnight Fund can help you make better use of short-term funds. Watch now.\n\nHashtags\n#ICICIPrudentialovernightfund#ICICIPrudentialMF #OvernightFund #MoneyMarket #Liquidity #IdleMoney #SmartInvesting",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/2xx3LP0xaag/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/2xx3LP0xaag/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/2xx3LP0xaag/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/2xx3LP0xaag/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/2xx3LP0xaag/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Make Idle Money Work, Even for a Day | ICICI Prudential Overnight Fund",
+      "description": "Have money lying idle for a few days?\n\nInstead of leaving it in your account, you could keep it working. Overnight funds invest in relatively low-risk money market instruments like treasury bills and overnight securities, while still offering easy access to your money.\n\nExplore how ICICI Prudential Overnight Fund can help you make better use of short-term funds. Watch now.\n\nHashtags\n#ICICIPrudentialovernightfund#ICICIPrudentialMF #OvernightFund #MoneyMarket #Liquidity #IdleMoney #SmartInvesting"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3945",
+    "likeCount": "22",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

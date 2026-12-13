@@ -1,0 +1,76 @@
+{
+  "kind": "youtube#video",
+  "etag": "ktl6hw4U3Pbdv92HjaqHwq2k1wY",
+  "id": "lLqlhnu-c1o",
+  "snippet": {
+    "publishedAt": "2016-06-15T07:11:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPRUMF - Start your SIP  with a Top-Up",
+    "description": "Systematic Investment Plans or SIP are a smart way of investing in Mutual Funds. They help you invest your money through calculated monthly installments and periodically increase your investments over time. Read more about how a SIP Top-Up can help you achieve your goals by visiting http://www.icicipruamc.com/InvestCorrectly/Basics-of-Mutual-Funds/whats-your-number or consulting your Financial Advisor.\n\n\nWhat is SIP?\nSIP Plans\nSIP\nSIP Mutual fund\nSystematic Investment Plan",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/lLqlhnu-c1o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/lLqlhnu-c1o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/lLqlhnu-c1o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/lLqlhnu-c1o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/lLqlhnu-c1o/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "SIP calculator",
+      "best mutual funds for SIP",
+      "SIP Mutual Fund",
+      "sip top up",
+      "iciciprumf",
+      "how to invest in SIP",
+      "how to start SIP",
+      "Money",
+      "Invesment",
+      "Sip?",
+      "Mutual Fund",
+      "Asset managment",
+      "SIP Plans"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPRUMF - Start your SIP  with a Top-Up",
+      "description": "Systematic Investment Plans or SIP are a smart way of investing in Mutual Funds. They help you invest your money through calculated monthly installments and periodically increase your investments over time. Read more about how a SIP Top-Up can help you achieve your goals by visiting http://www.icicipruamc.com/InvestCorrectly/Basics-of-Mutual-Funds/whats-your-number or consulting your Financial Advisor.\n\n\nWhat is SIP?\nSIP Plans\nSIP\nSIP Mutual fund\nSystematic Investment Plan"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7922",
+    "likeCount": "25",
+    "favoriteCount": "0",
+    "commentCount": "9"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "_N3XjbtXB71C-_cQqVz1u_DohhQ",
+  "id": "8vnV7VbdvLY",
+  "snippet": {
+    "publishedAt": "2025-10-14T05:07:26Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest in India’s top 50 companies I ICICI Prudential Nifty 50 Index Fund - Watch In Telugu",
+    "description": "Want a simple way to invest in India’s growth story?\nThe ICICI Prudential NIFTY 50 Index Fund mirrors India’s flagship index, giving you easy access to 50 large-cap leaders, without tracking individual stocks. \nWatch the video to know more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/8vnV7VbdvLY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/8vnV7VbdvLY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/8vnV7VbdvLY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/8vnV7VbdvLY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/8vnV7VbdvLY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest in India’s top 50 companies I ICICI Prudential Nifty 50 Index Fund - Watch In Telugu",
+      "description": "Want a simple way to invest in India’s growth story?\nThe ICICI Prudential NIFTY 50 Index Fund mirrors India’s flagship index, giving you easy access to 50 large-cap leaders, without tracking individual stocks. \nWatch the video to know more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "339",
+    "likeCount": "1",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

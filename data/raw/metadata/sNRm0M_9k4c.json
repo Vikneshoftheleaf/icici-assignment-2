@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "gITw3_fM3sYvbQIpagy6Cyvx-5M",
+  "id": "sNRm0M_9k4c",
+  "snippet": {
+    "publishedAt": "2020-11-26T16:14:55Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Quant Fund NFO - Explainer Video",
+    "description": "Limit human bias, giving a systematic approach to investing with ICICI Prudential Quant Fund which helps diversify your portfolio.\nNow aim to build wealth by following a rule-based investing approach. Watch the video to know more about the fund.\nRead More: https://bit.ly/quant_fund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/sNRm0M_9k4c/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/sNRm0M_9k4c/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/sNRm0M_9k4c/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/sNRm0M_9k4c/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/sNRm0M_9k4c/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Quant Fund NFO - Explainer Video",
+      "description": "Limit human bias, giving a systematic approach to investing with ICICI Prudential Quant Fund which helps diversify your portfolio.\nNow aim to build wealth by following a rule-based investing approach. Watch the video to know more about the fund.\nRead More: https://bit.ly/quant_fund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1539",
+    "likeCount": "26",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

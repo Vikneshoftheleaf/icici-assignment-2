@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "aWbsmpGgqeOUVM7ha5ociIQY3Hc",
+  "id": "JkiUYr30m-M",
+  "snippet": {
+    "publishedAt": "2023-08-21T14:23:46Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Confused about investments? #SunoSabkiKaroMulti #Travel #Finance",
+    "description": "From travel plans ✈️ to buying cars 🚘 and financial moves 💰, advice pours in from every direction, leaving us puzzled. Just like picking a travel destination, maintaining a diet, or navigating financial options, finding the balance is key. 🌐📊 Learn the art of listening to all, but approaching decisions with a multi-dimensional mindset. With Multi-Asset Allocation Funds, aim to achieve equilibrium in your investments, just like you would in your travel plans or health goals. 🚀📈 \n\nExplore more through the link: https://bit.ly/3DN11oy \n#SunoSabkiKaroMulti #Travel #Finance #LongTermInvestments #FinancialGrowth #MultiAssetAllocationFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JkiUYr30m-M/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JkiUYr30m-M/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JkiUYr30m-M/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/JkiUYr30m-M/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/JkiUYr30m-M/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Confused about investments? #SunoSabkiKaroMulti #Travel #Finance",
+      "description": "From travel plans ✈️ to buying cars 🚘 and financial moves 💰, advice pours in from every direction, leaving us puzzled. Just like picking a travel destination, maintaining a diet, or navigating financial options, finding the balance is key. 🌐📊 Learn the art of listening to all, but approaching decisions with a multi-dimensional mindset. With Multi-Asset Allocation Funds, aim to achieve equilibrium in your investments, just like you would in your travel plans or health goals. 🚀📈 \n\nExplore more through the link: https://bit.ly/3DN11oy \n#SunoSabkiKaroMulti #Travel #Finance #LongTermInvestments #FinancialGrowth #MultiAssetAllocationFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2049",
+    "likeCount": "81",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

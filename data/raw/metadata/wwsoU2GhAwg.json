@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "w3YCVD6ZsgmcH7UrPvrjSrgfJx8",
+  "id": "wwsoU2GhAwg",
+  "snippet": {
+    "publishedAt": "2025-04-10T08:28:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Finance Makeover Show | Ep 4 - An ICICI Prudential Mutual Fund Initiative",
+    "description": "Worried about your financial future? Ready to take control of your money? Tune in to ICICI Prudential Mutual Fund presents \"The Finance Makeover\" in partnership with ET Now. Learn how to become finance savvy and make better financial decisions for a better future. \n\nJoin us for an insightful conversation on collective efforts towards achieving financial freedom.\n\n#FinancialFreedom #Investments #MutualFunds #FinancialFuture",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/wwsoU2GhAwg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/wwsoU2GhAwg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/wwsoU2GhAwg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/wwsoU2GhAwg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/wwsoU2GhAwg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Finance Makeover Show | Ep 4 - An ICICI Prudential Mutual Fund Initiative",
+      "description": "Worried about your financial future? Ready to take control of your money? Tune in to ICICI Prudential Mutual Fund presents \"The Finance Makeover\" in partnership with ET Now. Learn how to become finance savvy and make better financial decisions for a better future. \n\nJoin us for an insightful conversation on collective efforts towards achieving financial freedom.\n\n#FinancialFreedom #Investments #MutualFunds #FinancialFuture"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT17M54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "968",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

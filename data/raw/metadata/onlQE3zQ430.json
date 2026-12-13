@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Ly6I20dxw5f6Tp_0v_lPH7LUBFk",
+  "id": "onlQE3zQ430",
+  "snippet": {
+    "publishedAt": "2022-08-30T15:05:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Join The Public Movement | NFO Launch | ICICI Prudential PSU Equity Fund",
+    "description": "Aim to treat market volatility as an opportunity and join the development of Indian economy with the improving movement of the public sector.\nAim to take advantage of that with ICICI Prudential PSU Equity Fund NFO that opened on August 23rd and closes on September 6th. \n\nHurry! Click here: https://bit.ly/3PV7YYl\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/onlQE3zQ430/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/onlQE3zQ430/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/onlQE3zQ430/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/onlQE3zQ430/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/onlQE3zQ430/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Join The Public Movement | NFO Launch | ICICI Prudential PSU Equity Fund",
+      "description": "Aim to treat market volatility as an opportunity and join the development of Indian economy with the improving movement of the public sector.\nAim to take advantage of that with ICICI Prudential PSU Equity Fund NFO that opened on August 23rd and closes on September 6th. \n\nHurry! Click here: https://bit.ly/3PV7YYl\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M19S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1293",
+    "likeCount": "35",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

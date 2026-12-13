@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "dZbX2YhRa1UD0LKRGp_vGdl77tw",
+  "id": "CU2HcKumYpA",
+  "snippet": {
+    "publishedAt": "2026-01-09T03:30:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "7 Investment Strategies in Specialized Investment Funds (SIF) Explained",
+    "description": "One of the biggest advantages of a Specialized Investment Fund (SIF) is that it doesn’t follow a one-size-fits-all approach. Instead, SIFs offer seven distinct investment strategies, each designed for different market conditions and investor needs.\n\nThese include Equity Long–Short strategies that aim to stay invested while managing risk, Ex-Top 100 Long–Short strategies that look beyond large-cap stocks for opportunities, and Sector Rotation strategies where exposure shifts based on the fund manager’s conviction. For investors seeking relatively higher stability, SIFs also offer Debt Long–Short and Debt Sectoral strategies. In addition, Hybrid Long–Short and Active Asset Allocation strategies blend equity, debt, and derivatives to adapt dynamically across market cycles. Each strategy is launched separately, giving investors clarity and the flexibility to choose what best aligns with their portfolio goals. Watch the video to understand how these SIF strategies work and which one may suit your investment approach.\n\n#SpecializedInvestmentFund #SIFExplained #InvestmentStrategies #EquityLongShort #SectorRotation #DebtStrategies #HybridInvesting #ActiveAssetAllocation #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/CU2HcKumYpA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/CU2HcKumYpA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/CU2HcKumYpA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/CU2HcKumYpA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/CU2HcKumYpA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "7 Investment Strategies in Specialized Investment Funds (SIF) Explained",
+      "description": "One of the biggest advantages of a Specialized Investment Fund (SIF) is that it doesn’t follow a one-size-fits-all approach. Instead, SIFs offer seven distinct investment strategies, each designed for different market conditions and investor needs.\n\nThese include Equity Long–Short strategies that aim to stay invested while managing risk, Ex-Top 100 Long–Short strategies that look beyond large-cap stocks for opportunities, and Sector Rotation strategies where exposure shifts based on the fund manager’s conviction. For investors seeking relatively higher stability, SIFs also offer Debt Long–Short and Debt Sectoral strategies. In addition, Hybrid Long–Short and Active Asset Allocation strategies blend equity, debt, and derivatives to adapt dynamically across market cycles. Each strategy is launched separately, giving investors clarity and the flexibility to choose what best aligns with their portfolio goals. Watch the video to understand how these SIF strategies work and which one may suit your investment approach.\n\n#SpecializedInvestmentFund #SIFExplained #InvestmentStrategies #EquityLongShort #SectorRotation #DebtStrategies #HybridInvesting #ActiveAssetAllocation #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "9728",
+    "likeCount": "52",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

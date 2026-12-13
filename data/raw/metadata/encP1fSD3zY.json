@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "m5oxnyV5-ktRg5P1R307agNKQSM",
+  "id": "encP1fSD3zY",
+  "snippet": {
+    "publishedAt": "2024-03-08T13:30:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day - Antika Arora",
+    "description": "Completing your education, starting a business or travelling the world, financial independence is the key to it! And women like Antika are inspiring hundred others to walk their way to financial freedom.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/encP1fSD3zY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/encP1fSD3zY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/encP1fSD3zY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/encP1fSD3zY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/encP1fSD3zY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day - Antika Arora",
+      "description": "Completing your education, starting a business or travelling the world, financial independence is the key to it! And women like Antika are inspiring hundred others to walk their way to financial freedom.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "683",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

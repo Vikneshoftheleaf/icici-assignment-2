@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "239vBHBMbm8qEgYcPCW7G9Roj9s",
+  "id": "6q_ZwwaPoDM",
+  "snippet": {
+    "publishedAt": "2021-06-02T16:05:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Smallcap Fund",
+    "description": "A smallcap fund is an open-ended equity scheme predominantly investing in smallcap stocks.\nHere’s everything you need to know about ICICI Prudential Smallcap Fund: https://bit.ly/3ipjLkD",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/6q_ZwwaPoDM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/6q_ZwwaPoDM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/6q_ZwwaPoDM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/6q_ZwwaPoDM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/6q_ZwwaPoDM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Smallcap Fund",
+      "description": "A smallcap fund is an open-ended equity scheme predominantly investing in smallcap stocks.\nHere’s everything you need to know about ICICI Prudential Smallcap Fund: https://bit.ly/3ipjLkD"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M23S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4651",
+    "likeCount": "53",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

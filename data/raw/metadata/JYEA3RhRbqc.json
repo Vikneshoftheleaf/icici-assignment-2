@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "3mHsBoaSDYGbjcA4h07-YKWlniI",
+  "id": "JYEA3RhRbqc",
+  "snippet": {
+    "publishedAt": "2021-05-11T15:13:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Presenting ICICI Prudential Healthcare ETF - NFO 6th - 14th May 2021",
+    "description": "A good healthcare sector is the need of the hour and it’s time we invested in it. Start today with ICICI Prudential Healthcare ETF. \nTo know more head to https://bit.ly/2SHXovP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JYEA3RhRbqc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JYEA3RhRbqc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JYEA3RhRbqc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/JYEA3RhRbqc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/JYEA3RhRbqc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Presenting ICICI Prudential Healthcare ETF - NFO 6th - 14th May 2021",
+      "description": "A good healthcare sector is the need of the hour and it’s time we invested in it. Start today with ICICI Prudential Healthcare ETF. \nTo know more head to https://bit.ly/2SHXovP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "967",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

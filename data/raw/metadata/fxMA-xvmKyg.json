@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "u6F-bqfSCd5kr85ohZ5QfvMs6CA",
+  "id": "fxMA-xvmKyg",
+  "snippet": {
+    "publishedAt": "2024-01-24T07:54:57Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Annual Outlook 2024 | S. Naren | Manish Banthia",
+    "description": "Hosted by Mr. Manish R, Lead - Product, with our esteemed speakers S. Naren, ED & CIO along with, Manish Banthia, CIO Fixed Income; delve into the deep insights for the year on equity markets and fixed income. Join us to take a look at this coming year's financial overview!\n\n#ICICIPrudentialMutualFund #AnnualOutlook2024",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fxMA-xvmKyg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fxMA-xvmKyg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fxMA-xvmKyg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fxMA-xvmKyg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fxMA-xvmKyg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Annual Outlook 2024 | S. Naren | Manish Banthia",
+      "description": "Hosted by Mr. Manish R, Lead - Product, with our esteemed speakers S. Naren, ED & CIO along with, Manish Banthia, CIO Fixed Income; delve into the deep insights for the year on equity markets and fixed income. Join us to take a look at this coming year's financial overview!\n\n#ICICIPrudentialMutualFund #AnnualOutlook2024"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT54M4S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4349",
+    "likeCount": "75",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

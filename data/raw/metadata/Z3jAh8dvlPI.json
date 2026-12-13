@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "uG-Fp2BaQRZUtjCAcwxwtTRXe4I",
+  "id": "Z3jAh8dvlPI",
+  "snippet": {
+    "publishedAt": "2024-07-08T09:34:24Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Nifty Oil & Gas ETF | NFO Opens Today",
+    "description": "Launching today: ICICI Prudential Nifty Oil & Gas ETF NFO!\n\nBuild your portfolio with the workhorses of the growing economy, currently seeing a resurgence in global interest.   \n\nGet exposure to well-established oil & gas companies by investing today. \n\nClick to know more: https://bit.ly/4bzKEtX\n\n#ICICIETF #OilAndGas #NFO #NewLaunch",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Z3jAh8dvlPI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Z3jAh8dvlPI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Z3jAh8dvlPI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Z3jAh8dvlPI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Z3jAh8dvlPI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Nifty Oil & Gas ETF | NFO Opens Today",
+      "description": "Launching today: ICICI Prudential Nifty Oil & Gas ETF NFO!\n\nBuild your portfolio with the workhorses of the growing economy, currently seeing a resurgence in global interest.   \n\nGet exposure to well-established oil & gas companies by investing today. \n\nClick to know more: https://bit.ly/4bzKEtX\n\n#ICICIETF #OilAndGas #NFO #NewLaunch"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5828",
+    "likeCount": "82",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

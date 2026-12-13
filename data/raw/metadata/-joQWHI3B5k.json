@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "Iogsm8vNWAQPDQ8j1r69dG4oCPI",
+  "id": "-joQWHI3B5k",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:02:46Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI PRUDENTIAL BALANCED ADVANTAGE FUND - Watch in Hindi",
+    "description": "Implementing  dynamic asset allocation since 2006, this hybrid scheme combines debt and equity investments, ensuring a balanced approach to risk and reward. The ICICI Prudential Balanced Advantage Fund is a choice for investors with a high risk appetite and a horizon of 3+ years!\n\nTake a look at the video to understand its potential.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialBalancedAdvantageFund #MutualFunds #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/-joQWHI3B5k/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/-joQWHI3B5k/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/-joQWHI3B5k/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/-joQWHI3B5k/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/-joQWHI3B5k/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/-joQWHI3B5k/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI PRUDENTIAL BALANCED ADVANTAGE FUND - Watch in Hindi",
+      "description": "Implementing  dynamic asset allocation since 2006, this hybrid scheme combines debt and equity investments, ensuring a balanced approach to risk and reward. The ICICI Prudential Balanced Advantage Fund is a choice for investors with a high risk appetite and a horizon of 3+ years!\n\nTake a look at the video to understand its potential.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialBalancedAdvantageFund #MutualFunds #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "684160",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

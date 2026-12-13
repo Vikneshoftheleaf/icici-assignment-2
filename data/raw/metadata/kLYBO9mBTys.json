@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "OfLwFdaMhOcRKkRKQKGHHoOWSYo",
+  "id": "kLYBO9mBTys",
+  "snippet": {
+    "publishedAt": "2020-06-11T15:52:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "FreedomSWP on the #IPRUTOUCH App - ICICI Prudential Mutual Fund",
+    "description": "Notice your expenses increasing month after month?\nDon’t let that dampen your lifestyle. Just select the #FreedomSWP option on the #IPRUTOUCH App and we can take care of the rest!\nDownload #IPRUTOUCH: bit.ly/iprutouch\nKnow more on FreedomSWP: https://bit.ly/37acahO\n#StayInvested #TarakkiKarein",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/kLYBO9mBTys/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/kLYBO9mBTys/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/kLYBO9mBTys/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/kLYBO9mBTys/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/kLYBO9mBTys/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "FreedomSWP on the #IPRUTOUCH App - ICICI Prudential Mutual Fund",
+      "description": "Notice your expenses increasing month after month?\nDon’t let that dampen your lifestyle. Just select the #FreedomSWP option on the #IPRUTOUCH App and we can take care of the rest!\nDownload #IPRUTOUCH: bit.ly/iprutouch\nKnow more on FreedomSWP: https://bit.ly/37acahO\n#StayInvested #TarakkiKarein"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT50S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "982",
+    "likeCount": "15",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

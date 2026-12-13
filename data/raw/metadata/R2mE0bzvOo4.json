@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "xF9inaIZEU_yoJZyltJDvySxgKQ",
+  "id": "R2mE0bzvOo4",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:12:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Inflation? - Watch in Tamil | ICICI Prudential Mutual Fund | #MutualFundCorner",
+    "description": "If prices of daily goods have skyrocketed, then it is likely that the market is undergoing inflation.Watch the video to understand how inflation impacts your purchasing power!\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Inflation #Investments #MutualFundCorner",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/R2mE0bzvOo4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/R2mE0bzvOo4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/R2mE0bzvOo4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/R2mE0bzvOo4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/R2mE0bzvOo4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Inflation? - Watch in Tamil | ICICI Prudential Mutual Fund | #MutualFundCorner",
+      "description": "If prices of daily goods have skyrocketed, then it is likely that the market is undergoing inflation.Watch the video to understand how inflation impacts your purchasing power!\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Inflation #Investments #MutualFundCorner"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "14023",
+    "likeCount": "53",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

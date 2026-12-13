@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "-5VvmLYv6TGXW2BpjSFE1-s9F6E",
+  "id": "3B81XpglwHA",
+  "snippet": {
+    "publishedAt": "2025-12-16T06:58:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Auto Stocks on Fire? ICICI Prudential Nifty Auto Index Fund Explained! - Watch In Bengali",
+    "description": "The ICICI Prudential Nifty Auto Index Fund is gaining speed as the automotive sector shifts gears with EV revolution, demand surge & rapid innovation. In this video, learn why auto could be the fast-moving sector in the coming years and how index investing can capture the growth momentum. Perfect for long-term investors & sector believers.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3B81XpglwHA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3B81XpglwHA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3B81XpglwHA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3B81XpglwHA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3B81XpglwHA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Auto Stocks on Fire? ICICI Prudential Nifty Auto Index Fund Explained! - Watch In Bengali",
+      "description": "The ICICI Prudential Nifty Auto Index Fund is gaining speed as the automotive sector shifts gears with EV revolution, demand surge & rapid innovation. In this video, learn why auto could be the fast-moving sector in the coming years and how index investing can capture the growth momentum. Perfect for long-term investors & sector believers."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M57S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "91",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

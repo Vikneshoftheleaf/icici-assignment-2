@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "aAi2iFXMUeXba85SSg70Kjlh3kM",
+  "id": "DZIx3V1cYA4",
+  "snippet": {
+    "publishedAt": "2020-08-04T16:53:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Alpha Low Vol 30 ETF",
+    "description": "Mr. Chintan Haria, Head of Product Development & Strategy - ICICI Prudential Mutual Fund explains how ICICI Prudential Alpha Low Vol 30 ETF aims for growth and stability a combination of the two which can provide diversification benefits to investors along with a smooth investment experience.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DZIx3V1cYA4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DZIx3V1cYA4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DZIx3V1cYA4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DZIx3V1cYA4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Alpha Low Vol 30 ETF",
+      "description": "Mr. Chintan Haria, Head of Product Development & Strategy - ICICI Prudential Mutual Fund explains how ICICI Prudential Alpha Low Vol 30 ETF aims for growth and stability a combination of the two which can provide diversification benefits to investors along with a smooth investment experience."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT10M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1139",
+    "likeCount": "20",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

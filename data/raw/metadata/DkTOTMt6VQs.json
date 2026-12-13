@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "fdaxi_J0L8YV-x3oRGh84xg8ANM",
+  "id": "DkTOTMt6VQs",
+  "snippet": {
+    "publishedAt": "2026-02-23T06:54:51Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Large Cap Fund - Watch in Telugu",
+    "description": "Embark your journey of investing in large-cap companies with ICICI Prudential Large Cap Fund. A fund that invests in the top 100 companies of the market. As the fund follows a buy and hold approach, it is recommended for those who wish to invest for the long term.\n\nWatch the video to understand the potential of ICICI Prudential Large Cap Fund!\n\n#ICICIPrudentialLargeCapFund #ICICIPrudentialMutualFund #Investments #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DkTOTMt6VQs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DkTOTMt6VQs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DkTOTMt6VQs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DkTOTMt6VQs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/DkTOTMt6VQs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/DkTOTMt6VQs/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Large Cap Fund - Watch in Telugu",
+      "description": "Embark your journey of investing in large-cap companies with ICICI Prudential Large Cap Fund. A fund that invests in the top 100 companies of the market. As the fund follows a buy and hold approach, it is recommended for those who wish to invest for the long term.\n\nWatch the video to understand the potential of ICICI Prudential Large Cap Fund!\n\n#ICICIPrudentialLargeCapFund #ICICIPrudentialMutualFund #Investments #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M24S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "199",
+    "likeCount": "1",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

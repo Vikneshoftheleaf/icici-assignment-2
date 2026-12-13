@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "pz3L0wvxPQpCVIgJasqJmYgsRr8",
+  "id": "J5e4BDrI9Cg",
+  "snippet": {
+    "publishedAt": "2022-02-15T05:15:44Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Add banking to your portfolio!",
+    "description": "The ICICI Prudential Nifty Bank Index Fund is designed to help you harness the growth of the banking sector, which is the lifeline of the economy. Plan your investment to leverage the rise of banking for long term wealth creation. Know more here - https://bit.ly/3sIdT9y\n\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/J5e4BDrI9Cg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/J5e4BDrI9Cg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/J5e4BDrI9Cg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/J5e4BDrI9Cg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/J5e4BDrI9Cg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Add banking to your portfolio!",
+      "description": "The ICICI Prudential Nifty Bank Index Fund is designed to help you harness the growth of the banking sector, which is the lifeline of the economy. Plan your investment to leverage the rise of banking for long term wealth creation. Know more here - https://bit.ly/3sIdT9y\n\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "517",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

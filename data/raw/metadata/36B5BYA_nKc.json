@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "5M46nqEPPurZlE3kaZmJ3qDkoKw",
+  "id": "36B5BYA_nKc",
+  "snippet": {
+    "publishedAt": "2020-07-25T06:47:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Safety, Liquidity, Returns: Credit Investing with ICICI Prudential Mutual Fund | Hindi",
+    "description": "अपने निवेशों का आसान कैच ना छोड़ें जब आप गूग़्ली डाल सकते है। आप इन तरीक़ों से टेस्ट मैच जैसा अनुशासन अपने निवेश में लाए और पाइए सेफ़्टी लिक्विडिटी और रेटर्ंज़ विभिन्न फ़िक्स्ट इंकम स्कीम्ज़ में।\nऔर जानिए:https://bit.ly/32KKccm",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/36B5BYA_nKc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/36B5BYA_nKc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/36B5BYA_nKc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "hi",
+    "localized": {
+      "title": "Safety, Liquidity, Returns: Credit Investing with ICICI Prudential Mutual Fund | Hindi",
+      "description": "अपने निवेशों का आसान कैच ना छोड़ें जब आप गूग़्ली डाल सकते है। आप इन तरीक़ों से टेस्ट मैच जैसा अनुशासन अपने निवेश में लाए और पाइए सेफ़्टी लिक्विडिटी और रेटर्ंज़ विभिन्न फ़िक्स्ट इंकम स्कीम्ज़ में।\nऔर जानिए:https://bit.ly/32KKccm"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M37S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "334",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

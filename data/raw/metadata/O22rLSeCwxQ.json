@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Bsn4y6hUw2Df2_iDNr9u71eSURI",
+  "id": "O22rLSeCwxQ",
+  "snippet": {
+    "publishedAt": "2020-05-19T14:00:51Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Safety, Liquidity, Returns: Credit Investing with ICICI Prudential Mutual Fund",
+    "description": "Don’t drop a dolly with your investments when you can bowl a googly.\n\nHere's how we adopt a Test Match-like discipline to aim to deliver Safety, Liquidity, and Returns for our investors in a variety of fixed income schemes. \n\n#StaySafe #StayInvested\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf\nLearn more: https://www.icicipruamc.com/mutual-fund-calculators/wealth-through-sip",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/O22rLSeCwxQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/O22rLSeCwxQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/O22rLSeCwxQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/O22rLSeCwxQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/O22rLSeCwxQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Safety, Liquidity, Returns: Credit Investing with ICICI Prudential Mutual Fund",
+      "description": "Don’t drop a dolly with your investments when you can bowl a googly.\n\nHere's how we adopt a Test Match-like discipline to aim to deliver Safety, Liquidity, and Returns for our investors in a variety of fixed income schemes. \n\n#StaySafe #StayInvested\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf\nLearn more: https://www.icicipruamc.com/mutual-fund-calculators/wealth-through-sip"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "422",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

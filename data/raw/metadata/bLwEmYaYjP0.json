@@ -1,0 +1,81 @@
+{
+  "kind": "youtube#video",
+  "etag": "agd-9KOI7wC8TDRh9hqWMisJnlQ",
+  "id": "bLwEmYaYjP0",
+  "snippet": {
+    "publishedAt": "2018-06-21T05:47:21Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Sankaran Naren on ICICI Prudential Pharma, Healthcare and Diagnostics (P.H.D) Fund",
+    "description": "Sankaran Naren, Executive Director & CIO, ICICI Prudential AMC, expresses his views on the upcoming New Fund Offer (NFO) of ICICI Prudential Pharma, Healthcare and Diagnostics (P.H.D) Fund. \n\nAn avenue to turn India's improving health opportunities into wealth creation opportunities. \nNFO opens on June 25, 2018\n\nLook at this space for more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/bLwEmYaYjP0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/bLwEmYaYjP0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/bLwEmYaYjP0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/bLwEmYaYjP0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/bLwEmYaYjP0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "MutualFund",
+      "MutualFunds Investment",
+      "Pharma",
+      "Health",
+      "Healthcare",
+      "MF",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Sankaran Naren on ICICI Prudential Pharma, Healthcare and Diagnostics (P.H.D) Fund",
+      "description": "Sankaran Naren, Executive Director & CIO, ICICI Prudential AMC, expresses his views on the upcoming New Fund Offer (NFO) of ICICI Prudential Pharma, Healthcare and Diagnostics (P.H.D) Fund. \n\nAn avenue to turn India's improving health opportunities into wealth creation opportunities. \nNFO opens on June 25, 2018\n\nLook at this space for more!"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT3M20S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7651",
+    "likeCount": "51",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

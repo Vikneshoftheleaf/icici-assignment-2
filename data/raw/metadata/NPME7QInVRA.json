@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "i2r28hasDqw1WX_na_RFWhW0rJ0",
+  "id": "NPME7QInVRA",
+  "snippet": {
+    "publishedAt": "2022-03-30T11:53:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "An opportunity for long term investments | Expert Speak with S Naren | ICICI Prudential AMC",
+    "description": "Hear why Mr.S.Naren, Executive Director and Chief Investment Officer, ICICI Prudential AMC, believes that the housing market will be a good long term investment. To know more, watch the video!\n\nKnow more here: https://bit.ly/3DpcZUj\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/NPME7QInVRA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/NPME7QInVRA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/NPME7QInVRA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/NPME7QInVRA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/NPME7QInVRA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "An opportunity for long term investments | Expert Speak with S Naren | ICICI Prudential AMC",
+      "description": "Hear why Mr.S.Naren, Executive Director and Chief Investment Officer, ICICI Prudential AMC, believes that the housing market will be a good long term investment. To know more, watch the video!\n\nKnow more here: https://bit.ly/3DpcZUj\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M50S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "680",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

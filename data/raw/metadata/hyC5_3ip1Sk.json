@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZhZs4ZxLeQsazS1CTQXnQv4BYHQ",
+  "id": "hyC5_3ip1Sk",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:13:54Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Infrastructure Fund | ICICI Prudential Mutual Fund - Punjabi",
+    "description": "Who knew, smoother roads could lead to strong portfolios!\nICICI Prudential Infrastructure Fund invests in the growing infrastructure of the country by selecting the stocks that are behind this growth.\n\nWatch the video to know all about it and aim to benefit from the growth story.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #Infrastructure",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hyC5_3ip1Sk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hyC5_3ip1Sk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hyC5_3ip1Sk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hyC5_3ip1Sk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hyC5_3ip1Sk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Infrastructure Fund | ICICI Prudential Mutual Fund - Punjabi",
+      "description": "Who knew, smoother roads could lead to strong portfolios!\nICICI Prudential Infrastructure Fund invests in the growing infrastructure of the country by selecting the stocks that are behind this growth.\n\nWatch the video to know all about it and aim to benefit from the growth story.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #Infrastructure"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M38S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "132",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

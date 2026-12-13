@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "D6RbDJSejkK6pn0LU4fwbFoHktA",
+  "id": "LspTuz0IbJw",
+  "snippet": {
+    "publishedAt": "2024-10-30T09:24:00Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "How to Update Nominee Details | ICICI Prudential Mutual Fund",
+    "description": "Welcome to ICICI Prudential Mutual Fund's #WatchHow Series! In this video we take you through a step-by-step guide on updating Nominee details if you have not added or if you want to update. Updating your nominee ensures that your investments are transferred smoothly to your intended beneficiaries. Keep your records accurate and up-to-date with ease! \nIf you found this tutorial helpful, please like, share, and subscribe to our channel for more expert financial advice and guides! \n\n#ICICIPrudentialMutualFund #Nominee #KYC #Update \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/LspTuz0IbJw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/LspTuz0IbJw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/LspTuz0IbJw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/LspTuz0IbJw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/LspTuz0IbJw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "How to Update Nominee Details | ICICI Prudential Mutual Fund",
+      "description": "Welcome to ICICI Prudential Mutual Fund's #WatchHow Series! In this video we take you through a step-by-step guide on updating Nominee details if you have not added or if you want to update. Updating your nominee ensures that your investments are transferred smoothly to your intended beneficiaries. Keep your records accurate and up-to-date with ease! \nIf you found this tutorial helpful, please like, share, and subscribe to our channel for more expert financial advice and guides! \n\n#ICICIPrudentialMutualFund #Nominee #KYC #Update \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M25S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "15160",
+    "likeCount": "113",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

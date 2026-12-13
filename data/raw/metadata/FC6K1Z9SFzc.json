@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "w1mAoiEi28XO-ZJgnqTT9yP_tqo",
+  "id": "FC6K1Z9SFzc",
+  "snippet": {
+    "publishedAt": "2026-09-12T09:30:17Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What Makes Flexi Cap Funds Flexible?",
+    "description": "Just like a strong cricket team needs the right balance, a portfolio can benefit from exposure across large-cap, mid-cap and small-cap companies. 🏏📈\n\nFlexi Cap Funds give fund managers the flexibility to allocate across different market capitalisations, in line with the fund’s investment objective and strategy.\n\nWant to understand Flexi Cap Funds better? Explore how flexibility across market caps works.\n\nDisclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/FC6K1Z9SFzc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/FC6K1Z9SFzc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/FC6K1Z9SFzc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/FC6K1Z9SFzc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/FC6K1Z9SFzc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/FC6K1Z9SFzc/sardefault.jpg",
+        "width": 720,
+        "height": 1280
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What Makes Flexi Cap Funds Flexible?",
+      "description": "Just like a strong cricket team needs the right balance, a portfolio can benefit from exposure across large-cap, mid-cap and small-cap companies. 🏏📈\n\nFlexi Cap Funds give fund managers the flexibility to allocate across different market capitalisations, in line with the fund’s investment objective and strategy.\n\nWant to understand Flexi Cap Funds better? Explore how flexibility across market caps works.\n\nDisclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "853",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

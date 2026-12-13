@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Yv8r0WzSvzPFP8fEDxh1kRhDXUs",
+  "id": "zzKZISt3ySk",
+  "snippet": {
+    "publishedAt": "2025-11-06T12:48:20Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What Investors Think vs What Fund Managers Know| Behind The Fund Ep 03| ICICI Prudential Mutual Fund",
+    "description": "When markets get noisy, everyone has an opinion.\nWhat feels right emotionally often isn’t logical and it’s easy to get caught up in fear, excitement, or the rush to act. Fund managers, however, see things differently.\n\nMarket swings are part of the journey. Instead of reacting to every move, Fund Managers focus on what isn’t always visible in the moment — process, diversification, and data that guide long-term investing decisions.\nThis video explores the difference between what investors usually think and how fund managers aim to stay steady through uncertainty. Because, while emotions shift with every market turn, perspective and discipline are what build lasting results.\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zzKZISt3ySk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zzKZISt3ySk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zzKZISt3ySk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zzKZISt3ySk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zzKZISt3ySk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What Investors Think vs What Fund Managers Know| Behind The Fund Ep 03| ICICI Prudential Mutual Fund",
+      "description": "When markets get noisy, everyone has an opinion.\nWhat feels right emotionally often isn’t logical and it’s easy to get caught up in fear, excitement, or the rush to act. Fund managers, however, see things differently.\n\nMarket swings are part of the journey. Instead of reacting to every move, Fund Managers focus on what isn’t always visible in the moment — process, diversification, and data that guide long-term investing decisions.\nThis video explores the difference between what investors usually think and how fund managers aim to stay steady through uncertainty. Because, while emotions shift with every market turn, perspective and discipline are what build lasting results.\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1430",
+    "likeCount": "662",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

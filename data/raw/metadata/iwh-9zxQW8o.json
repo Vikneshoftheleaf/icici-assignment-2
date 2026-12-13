@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "6_gHn8Zcl-aAQ72fzHhyLxZdnwI",
+  "id": "iwh-9zxQW8o",
+  "snippet": {
+    "publishedAt": "2025-05-09T12:36:11Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#SunoSabkiKaroMulti | Multi-Asset Allocation Funds",
+    "description": "Confused about whether to invest in Equity, Debt or Gold? Invest in all 3 with the Multi Asset Allocation Funds and aim to diversify your portfolio!\n\nKnow More: https://bit.ly/3AUbLkl\n\n#SunoSabkiKaroMulti #ICICIPrudentialMutualFund #MultiAssetAllocationFunds\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/iwh-9zxQW8o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/iwh-9zxQW8o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/iwh-9zxQW8o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/iwh-9zxQW8o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#SunoSabkiKaroMulti | Multi-Asset Allocation Funds",
+      "description": "Confused about whether to invest in Equity, Debt or Gold? Invest in all 3 with the Multi Asset Allocation Funds and aim to diversify your portfolio!\n\nKnow More: https://bit.ly/3AUbLkl\n\n#SunoSabkiKaroMulti #ICICIPrudentialMutualFund #MultiAssetAllocationFunds\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "539",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "lAjtXpQLum0IOs9JXaeRzoUn5nM",
+  "id": "AxR10NQV9tI",
+  "snippet": {
+    "publishedAt": "2026-09-15T11:53:37Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The '90s mistake investors are repeating",
+    "description": "Mr. S Naren, ED & CIO, ICICI Prudential AMC, decodes a pattern the market has seen before. When investors buy stocks at 50 or 60 times earnings, or back new-age companies without earnings at all, and some of them do extremely well, the comfort only grows to back a few more.\n\nBut he draws a parallel from the '92 to '95 cycle, when a wave of IPOs came and the earnings did not follow. When they didn't, investors saw a fair amount of losses, and what followed was a lost decade for investors.\n\n#SankaranNaren #ICICIPrudentialAMC #MarketCycles #IPO #InvestorAwareness",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/AxR10NQV9tI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/AxR10NQV9tI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/AxR10NQV9tI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/AxR10NQV9tI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/AxR10NQV9tI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/AxR10NQV9tI/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The '90s mistake investors are repeating",
+      "description": "Mr. S Naren, ED & CIO, ICICI Prudential AMC, decodes a pattern the market has seen before. When investors buy stocks at 50 or 60 times earnings, or back new-age companies without earnings at all, and some of them do extremely well, the comfort only grows to back a few more.\n\nBut he draws a parallel from the '92 to '95 cycle, when a wave of IPOs came and the earnings did not follow. When they didn't, investors saw a fair amount of losses, and what followed was a lost decade for investors.\n\n#SankaranNaren #ICICIPrudentialAMC #MarketCycles #IPO #InvestorAwareness"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT49S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "21775",
+    "likeCount": "100",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

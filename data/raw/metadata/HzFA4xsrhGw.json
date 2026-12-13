@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "WrL1OTMEfw_mXS_WQzIGros6l14",
+  "id": "HzFA4xsrhGw",
+  "snippet": {
+    "publishedAt": "2024-09-01T14:18:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest to grow with India - ICICI Prudential Manufacturing Fund",
+    "description": "The growing manufacturing sectors are going to play a huge role in India's quest to become the world's 3rd largest economy and you can aim to be a part of this growth story with the ICICI Prudential Manufacturing Fund, which invests in the major manufacturing sectors like cement, construction, petrochemical, defense, etc and seek to get long-term financial growth. Watch the video to learn more!\n\nClick here for more information : https://bit.ly/3XbGTpv\n\n#ICICIPrudentialManufacturingFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/HzFA4xsrhGw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/HzFA4xsrhGw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/HzFA4xsrhGw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/HzFA4xsrhGw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/HzFA4xsrhGw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest to grow with India - ICICI Prudential Manufacturing Fund",
+      "description": "The growing manufacturing sectors are going to play a huge role in India's quest to become the world's 3rd largest economy and you can aim to be a part of this growth story with the ICICI Prudential Manufacturing Fund, which invests in the major manufacturing sectors like cement, construction, petrochemical, defense, etc and seek to get long-term financial growth. Watch the video to learn more!\n\nClick here for more information : https://bit.ly/3XbGTpv\n\n#ICICIPrudentialManufacturingFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1058",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

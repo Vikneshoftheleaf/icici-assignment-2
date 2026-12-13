@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "x2dS7ltVATT5MADvaZNaZL_wz6c",
+  "id": "w7e0IsAc9XI",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:20:32Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "SIP vs Lumpsum in Mutual Funds - Watch in Malayalam #MutualFundCorner | ICICI Prudential Mutual Fund",
+    "description": "SIP enables you to invest a fixed amount of money on a regular basis whereas lumpsum is a one-time investment in a Mutual Fund scheme. Watch the video to understand the benefits of each and what mode of investment would work best for you. \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MFCorner #FinShorts #SIPvsLumpsum",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/w7e0IsAc9XI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/w7e0IsAc9XI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/w7e0IsAc9XI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/w7e0IsAc9XI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/w7e0IsAc9XI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "SIP vs Lumpsum in Mutual Funds - Watch in Malayalam #MutualFundCorner | ICICI Prudential Mutual Fund",
+      "description": "SIP enables you to invest a fixed amount of money on a regular basis whereas lumpsum is a one-time investment in a Mutual Fund scheme. Watch the video to understand the benefits of each and what mode of investment would work best for you. \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MFCorner #FinShorts #SIPvsLumpsum"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "12361",
+    "likeCount": "31",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

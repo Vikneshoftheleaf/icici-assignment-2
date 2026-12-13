@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "C2-yWlYw_ZaPO_f9KCdhGscm-Fk",
+  "id": "0Oglzc4j0Ko",
+  "snippet": {
+    "publishedAt": "2024-03-21T05:36:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Plan your future with ICICI Prudential Retirement Fund",
+    "description": "We often have different dreams for retirement, but how easy is it to achieve them? Plan your retirement with some smart investment decisions. Ask yourself these 3 questions discussed in the video to curate your action plan.\n\nICICI Prudential Retirement Fund can be a good choice for those looking at a smooth retirement. Check out the intricacies of this scheme in this video.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #RetirementPlanning #RetirementFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/0Oglzc4j0Ko/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/0Oglzc4j0Ko/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/0Oglzc4j0Ko/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/0Oglzc4j0Ko/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/0Oglzc4j0Ko/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Plan your future with ICICI Prudential Retirement Fund",
+      "description": "We often have different dreams for retirement, but how easy is it to achieve them? Plan your retirement with some smart investment decisions. Ask yourself these 3 questions discussed in the video to curate your action plan.\n\nICICI Prudential Retirement Fund can be a good choice for those looking at a smooth retirement. Check out the intricacies of this scheme in this video.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #RetirementPlanning #RetirementFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1537",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

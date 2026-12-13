@@ -1,0 +1,85 @@
+{
+  "kind": "youtube#video",
+  "etag": "9_A4Fqq4OsgGJfZzl_xFHoXGLUI",
+  "id": "3g9eqAS3hzA",
+  "snippet": {
+    "publishedAt": "2018-09-21T13:06:59Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "S. Naren's views on ICICI Prudential Manufacture in India Fund",
+    "description": "S. Naren, ED & CIO, ICICI Prudential Mutual Fund shares his views on the ICICI Prudential Manufacture in India Fund.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3g9eqAS3hzA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3g9eqAS3hzA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3g9eqAS3hzA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3g9eqAS3hzA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3g9eqAS3hzA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "mutual fund",
+      "manufacture",
+      "india",
+      "manufacture in india",
+      "mutual",
+      "fund",
+      "nfo",
+      "new",
+      "offer",
+      "new fund offer",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "S. Naren's views on ICICI Prudential Manufacture in India Fund",
+      "description": "S. Naren, ED & CIO, ICICI Prudential Mutual Fund shares his views on the ICICI Prudential Manufacture in India Fund."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT3M28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2832",
+    "likeCount": "27",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "kind": "youtube#video",
+  "etag": "KbrkuW7cw2Vjk1HMR92XsoMezj4",
+  "id": "dmbdZU2egJg",
+  "snippet": {
+    "publishedAt": "2018-03-07T12:14:52Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Celebrating the women who help #BalanceEveryDay",
+    "description": "It takes planning to get through life’s ups and downs. This year, we celebrate women who help us get through life's ups  and downs with a smile on our and their faces. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp  Mutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/dmbdZU2egJg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/dmbdZU2egJg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/dmbdZU2egJg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/dmbdZU2egJg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/dmbdZU2egJg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "womens",
+      "womensday",
+      "mutual funds",
+      "best mutual funds",
+      "icici prudential",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Celebrating the women who help #BalanceEveryDay",
+      "description": "It takes planning to get through life’s ups and downs. This year, we celebrate women who help us get through life's ups  and downs with a smile on our and their faces. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp  Mutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "108070",
+    "likeCount": "186",
+    "favoriteCount": "0",
+    "commentCount": "15"
+  }
+}

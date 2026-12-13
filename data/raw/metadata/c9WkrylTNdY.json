@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Y1t7ORWUbDxM6x2SH0dr37MsOyI",
+  "id": "c9WkrylTNdY",
+  "snippet": {
+    "publishedAt": "2023-08-14T14:56:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Can I Change Source/Target Schemes & Tenures? | Freedom SIP Decoded | ICICI Prudential Freedom SIP",
+    "description": "When you start, you carefully choose Source/Target Schemes, set the tenure and let it work it’s magic! But you are always free to register different Freedom SIPs as per your convenience! To know more, click here: bit.ly/3QB6cPW\n\n#ICICIPrudentialMutualFund #FreedomSIP #FreedomSIPDecoded #SIP #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/c9WkrylTNdY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/c9WkrylTNdY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/c9WkrylTNdY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/c9WkrylTNdY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/c9WkrylTNdY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Can I Change Source/Target Schemes & Tenures? | Freedom SIP Decoded | ICICI Prudential Freedom SIP",
+      "description": "When you start, you carefully choose Source/Target Schemes, set the tenure and let it work it’s magic! But you are always free to register different Freedom SIPs as per your convenience! To know more, click here: bit.ly/3QB6cPW\n\n#ICICIPrudentialMutualFund #FreedomSIP #FreedomSIPDecoded #SIP #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1490",
+    "likeCount": "13",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

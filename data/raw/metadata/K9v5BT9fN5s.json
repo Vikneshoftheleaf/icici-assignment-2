@@ -1,0 +1,89 @@
+{
+  "kind": "youtube#video",
+  "etag": "6rjMCQH3mJeQfFy6eV8OjH8ek90",
+  "id": "K9v5BT9fN5s",
+  "snippet": {
+    "publishedAt": "2025-07-01T10:29:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Mutual Funds ka ABC: School Kids Take on a Finance Challenge!",
+    "description": "Two Brothers. One watch. One money challenge.\n\nWhen little brother demands his watch back, big brother throws down the ultimate challenge. Watch as these school kids turn everyday sibling drama into a crash course in investment planning. Who will save smart, plan smarter, and walk away with the watch?\n\nMutual Funds Ka ABC, coming soon!\n\nDon’t forget to like, share & comment who YOU think should win the watch!\n\n#MoneyLessons #ICICIPrudentialMutualFund #MoneyTalks #MutualFundsKaABC",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/K9v5BT9fN5s/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/K9v5BT9fN5s/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/K9v5BT9fN5s/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/K9v5BT9fN5s/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/K9v5BT9fN5s/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/K9v5BT9fN5s/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "mutual funds",
+      "mutual funds ka abc",
+      "icici prudential mutual fund",
+      "finance challenge",
+      "money management",
+      "personal finance basics",
+      "kids finance challenge",
+      "smart money tips",
+      "investing for beginners",
+      "financial literacy",
+      "how to grow money",
+      "money planning",
+      "savings vs investing",
+      "smart investment plan",
+      "beginner investing tips",
+      "sip investment",
+      "finance education",
+      "mutual fund basics",
+      "money habits",
+      "youth finance"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Mutual Funds ka ABC: School Kids Take on a Finance Challenge!",
+      "description": "Two Brothers. One watch. One money challenge.\n\nWhen little brother demands his watch back, big brother throws down the ultimate challenge. Watch as these school kids turn everyday sibling drama into a crash course in investment planning. Who will save smart, plan smarter, and walk away with the watch?\n\nMutual Funds Ka ABC, coming soon!\n\nDon’t forget to like, share & comment who YOU think should win the watch!\n\n#MoneyLessons #ICICIPrudentialMutualFund #MoneyTalks #MutualFundsKaABC"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT47S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "99978",
+    "likeCount": "105",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

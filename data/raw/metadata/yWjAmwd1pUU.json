@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "PehwK6iy6N73n_FqGnMfKir2k04",
+  "id": "yWjAmwd1pUU",
+  "snippet": {
+    "publishedAt": "2023-02-24T17:20:44Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Don't fear Market Fluctuations!",
+    "description": "To know more, visit: http://bit.ly/3IQNOOE\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/yWjAmwd1pUU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/yWjAmwd1pUU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/yWjAmwd1pUU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/yWjAmwd1pUU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/yWjAmwd1pUU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Don't fear Market Fluctuations!",
+      "description": "To know more, visit: http://bit.ly/3IQNOOE\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT24S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "673",
+    "likeCount": "17",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "kAkA-ikCZfv30sTwX3RFQ0rFVkE",
+  "id": "swylVA4JeHc",
+  "snippet": {
+    "publishedAt": "2023-11-10T13:00:11Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Celebrating 21 Years of Wealth Creation | S. Naren | Komal Narang | ICICI Prudential Mutual Fund",
+    "description": "Tune in to this insightful conversation between Komal Narang | Head - Customer Engagement, ICICI Prudential Mutual Fund, and S. Naren | ED & CIO, ICICI Prudential AMC, as they talk about the 21 year journey of ICICI Prudential's Multi-Asset Fund\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #MultiAssetFund #21Years",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/swylVA4JeHc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/swylVA4JeHc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/swylVA4JeHc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/swylVA4JeHc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/swylVA4JeHc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Celebrating 21 Years of Wealth Creation | S. Naren | Komal Narang | ICICI Prudential Mutual Fund",
+      "description": "Tune in to this insightful conversation between Komal Narang | Head - Customer Engagement, ICICI Prudential Mutual Fund, and S. Naren | ED & CIO, ICICI Prudential AMC, as they talk about the 21 year journey of ICICI Prudential's Multi-Asset Fund\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #MultiAssetFund #21Years"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT35M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2667",
+    "likeCount": "37",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

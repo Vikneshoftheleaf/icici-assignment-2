@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "30P7q_5oqvO7NMyyuIFBKTo18_8",
+  "id": "q6JHivT1vpo",
+  "snippet": {
+    "publishedAt": "2020-06-10T08:57:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund | The key to wealth creation",
+    "description": "Don’t miss out on an opportunity that could maximize the value of your investment. Historically, staying invested through volatility has proven more effective than trying to time the market. So #StayInvested in Mutual Funds for the long term and you can make your money work for you.\nTo know more: https://bit.ly/37acahO\n#KeepDreamsAlive",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/q6JHivT1vpo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/q6JHivT1vpo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/q6JHivT1vpo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund | The key to wealth creation",
+      "description": "Don’t miss out on an opportunity that could maximize the value of your investment. Historically, staying invested through volatility has proven more effective than trying to time the market. So #StayInvested in Mutual Funds for the long term and you can make your money work for you.\nTo know more: https://bit.ly/37acahO\n#KeepDreamsAlive"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT56S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1994",
+    "likeCount": "41",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

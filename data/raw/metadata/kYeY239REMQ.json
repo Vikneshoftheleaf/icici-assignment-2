@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "u3Ix5sN4epOz2a3W-Y6dZ7IVedo",
+  "id": "kYeY239REMQ",
+  "snippet": {
+    "publishedAt": "2020-06-05T16:05:20Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest in your dreams with ICICI Prudential Mutual Fund  #KeepYourDreamsAlive",
+    "description": "Investing money is a good habit but consistently investing for a long period is a better habit.\nUnlock your dreams by staying invested in Mutual Funds and you can benefit from market volatility.\nKnow More: https://bit.ly/3dEOqoD\n#StayInvested #KeepYourDreamsAlive\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/kYeY239REMQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/kYeY239REMQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/kYeY239REMQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/kYeY239REMQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/kYeY239REMQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest in your dreams with ICICI Prudential Mutual Fund  #KeepYourDreamsAlive",
+      "description": "Investing money is a good habit but consistently investing for a long period is a better habit.\nUnlock your dreams by staying invested in Mutual Funds and you can benefit from market volatility.\nKnow More: https://bit.ly/3dEOqoD\n#StayInvested #KeepYourDreamsAlive\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "358",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

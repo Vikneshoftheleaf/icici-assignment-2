@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "X3ha5FT8ahSv0ROCeQooWrhQHI8",
+  "id": "FuCIOvg3_YM",
+  "snippet": {
+    "publishedAt": "2024-02-26T10:41:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Explore ICICI Prudential LargeCap Fund with Mr. Anish Tawakley, Deputy CIO Equity & Head of Research",
+    "description": "With a  history spanning over 15 years, the ICICI Prudential Large Cap Fund has been instrumental in the wealth creation journeys. Mr. Anish Tawakley, with over 5 years of experience, has been pivotal in managing the fund's dynamics. Join us as he delves into the various facets of the fund.\n\nWatch the full video to uncover the potential of the ICICI Prudential Large Cap Fund.\n\n#ICICIPrudentialMutualFund #LargeCapFund #Investments #MutualFunds #SIP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/FuCIOvg3_YM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/FuCIOvg3_YM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/FuCIOvg3_YM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/FuCIOvg3_YM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/FuCIOvg3_YM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Explore ICICI Prudential LargeCap Fund with Mr. Anish Tawakley, Deputy CIO Equity & Head of Research",
+      "description": "With a  history spanning over 15 years, the ICICI Prudential Large Cap Fund has been instrumental in the wealth creation journeys. Mr. Anish Tawakley, with over 5 years of experience, has been pivotal in managing the fund's dynamics. Join us as he delves into the various facets of the fund.\n\nWatch the full video to uncover the potential of the ICICI Prudential Large Cap Fund.\n\n#ICICIPrudentialMutualFund #LargeCapFund #Investments #MutualFunds #SIP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M20S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1275",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

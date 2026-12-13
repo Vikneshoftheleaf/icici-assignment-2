@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZtI9OGW2yck1Tpe6fJnFOGXBDmI",
+  "id": "4_PlbUhDz68",
+  "snippet": {
+    "publishedAt": "2020-08-13T12:40:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential IT ETF",
+    "description": "Watch how you can reprogram your portfolio, and be a part of the digital revolution with ICICI Prudential IT ETF, that aims to capitalize on growth of Nifty IT Index.\nKnow More: https://bit.ly/ICICIMFNFO\n\nNote:Applications received wherein subscription/purchase amount is credited to the designated bank account on or before 1:00 PM on Aug 17, 2020 shall be considered; applications received post 1:00 PM on Aug 17, 2020 shall not be accepted.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/4_PlbUhDz68/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/4_PlbUhDz68/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/4_PlbUhDz68/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/4_PlbUhDz68/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#ETF #WhereToInvest #SmartInvestment #ICICIPrudential #MutualFunds #Investments #GrowMoney"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential IT ETF",
+      "description": "Watch how you can reprogram your portfolio, and be a part of the digital revolution with ICICI Prudential IT ETF, that aims to capitalize on growth of Nifty IT Index.\nKnow More: https://bit.ly/ICICIMFNFO\n\nNote:Applications received wherein subscription/purchase amount is credited to the designated bank account on or before 1:00 PM on Aug 17, 2020 shall be considered; applications received post 1:00 PM on Aug 17, 2020 shall not be accepted."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1533",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

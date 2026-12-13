@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "SNdmhA0L-ZHKwYfqdpugvnFwgxA",
+  "id": "EiFwfaKR9bw",
+  "snippet": {
+    "publishedAt": "2024-03-08T12:56:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day - Pooja Thaker",
+    "description": "Investment talks and jargons aren't just for men! Many women, like Pooja Thaker, are already acing their investment journeys.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/EiFwfaKR9bw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/EiFwfaKR9bw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/EiFwfaKR9bw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/EiFwfaKR9bw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/EiFwfaKR9bw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day - Pooja Thaker",
+      "description": "Investment talks and jargons aren't just for men! Many women, like Pooja Thaker, are already acing their investment journeys.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "832",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

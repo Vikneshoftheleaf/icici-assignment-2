@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "slNTO5XYCdlRE85Imj6shGXILjM",
+  "id": "094B_hujdwM",
+  "snippet": {
+    "publishedAt": "2022-08-04T12:38:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Be Part of the Digital Transformation | Presenting ICICI Prudential Nifty IT Index Fund",
+    "description": "Benefit from Innovation as well as the Development of the Technology and Reprogram your Portfolio Today! Presenting ICICI Prudential Nifty IT Index Fund.\n\nNFO (New Fund Offer) closes on 11th August 2022. Invest Now!\n\nTo know more: https://bit.ly/3Qk8VtH\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/094B_hujdwM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/094B_hujdwM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/094B_hujdwM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/094B_hujdwM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/094B_hujdwM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Be Part of the Digital Transformation | Presenting ICICI Prudential Nifty IT Index Fund",
+      "description": "Benefit from Innovation as well as the Development of the Technology and Reprogram your Portfolio Today! Presenting ICICI Prudential Nifty IT Index Fund.\n\nNFO (New Fund Offer) closes on 11th August 2022. Invest Now!\n\nTo know more: https://bit.ly/3Qk8VtH\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2311",
+    "likeCount": "32",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

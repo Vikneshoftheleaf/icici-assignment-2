@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "xbia4tdOJ2qY5D1R54vh3BIgMq8",
+  "id": "8w4DF8RrPS8",
+  "snippet": {
+    "publishedAt": "2021-06-28T10:58:31Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Tarakki Talks Presents Launch Of ICICI Prudential Flexicap Fund",
+    "description": "",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/8w4DF8RrPS8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/8w4DF8RrPS8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/8w4DF8RrPS8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Tarakki Talks Presents Launch Of ICICI Prudential Flexicap Fund",
+      "description": ""
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT27M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "593243",
+    "likeCount": "26",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

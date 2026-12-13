@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "3i_fVaMSoJMw2OOiT5oYylrTN-Q",
+  "id": "Q-CgKt7mm-E",
+  "snippet": {
+    "publishedAt": "2026-07-29T08:30:22Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Did you know about 8th wonder of the the world?",
+    "description": "Investing isn't about knowing everything. It's about knowing the right things.\nTune in to Paiso Ki Pathshaala for lessons that can help you become a more informed investor.\n\n#Investment #MutualFunds #SIP #FinancialLiteracy #Contest #WealthCreation #PersonalFinance #InvestingForBeginners #MoneyManagement #SmartInvesting #FinancialPlanning #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Q-CgKt7mm-E/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Q-CgKt7mm-E/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Q-CgKt7mm-E/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Q-CgKt7mm-E/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Q-CgKt7mm-E/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/Q-CgKt7mm-E/sardefault.jpg",
+        "width": 900,
+        "height": 1600
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Did you know about 8th wonder of the the world?",
+      "description": "Investing isn't about knowing everything. It's about knowing the right things.\nTune in to Paiso Ki Pathshaala for lessons that can help you become a more informed investor.\n\n#Investment #MutualFunds #SIP #FinancialLiteracy #Contest #WealthCreation #PersonalFinance #InvestingForBeginners #MoneyManagement #SmartInvesting #FinancialPlanning #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3177",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

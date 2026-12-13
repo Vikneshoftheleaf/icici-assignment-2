@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "pMFXGMJ2zSoVNOuYL3AFeKAMewk",
+  "id": "66Z3scDIEzI",
+  "snippet": {
+    "publishedAt": "2024-03-21T09:38:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Give your child the right care with ICICI Prudential Child Care Fund (Gift Plan)",
+    "description": "Giving your child what they deserve is every parent's dream. And why not? Don't let financial obstacles block you on the way. Set a correct investment plan in place to give them a bright future.\n\nCheckout the ICICI Prudential Child Care Plan (Gift Plan), that can help you build a corpus in the long run. Watch the video to know more!\n\n#ICICIPrudentialMutualFund #MutualFunds #ChildcareFundGiftPlan #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/66Z3scDIEzI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/66Z3scDIEzI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/66Z3scDIEzI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/66Z3scDIEzI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/66Z3scDIEzI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Give your child the right care with ICICI Prudential Child Care Fund (Gift Plan)",
+      "description": "Giving your child what they deserve is every parent's dream. And why not? Don't let financial obstacles block you on the way. Set a correct investment plan in place to give them a bright future.\n\nCheckout the ICICI Prudential Child Care Plan (Gift Plan), that can help you build a corpus in the long run. Watch the video to know more!\n\n#ICICIPrudentialMutualFund #MutualFunds #ChildcareFundGiftPlan #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M13S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1892",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

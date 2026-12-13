@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "OMCmtRoT6ONBVISynTx1kLQIQRg",
+  "id": "jk2T8_eTmmw",
+  "snippet": {
+    "publishedAt": "2025-06-09T15:57:21Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Dividend Yield Equity Fund | ICICI Prudential Mutual Fund - Kannada",
+    "description": "If you're an investor who loves dividend yielding stocks, then this could be the Scheme of your choice. \n\nICICI Prudential Dividend Yield Equity Fund is one such Scheme that invests in stocks that not only yield returns but also dividends!\n\nCheck out the complete video on ICICI Prudential Dividend Yield Equity Fund now!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #Dividend #Equity",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jk2T8_eTmmw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jk2T8_eTmmw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jk2T8_eTmmw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jk2T8_eTmmw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jk2T8_eTmmw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Dividend Yield Equity Fund | ICICI Prudential Mutual Fund - Kannada",
+      "description": "If you're an investor who loves dividend yielding stocks, then this could be the Scheme of your choice. \n\nICICI Prudential Dividend Yield Equity Fund is one such Scheme that invests in stocks that not only yield returns but also dividends!\n\nCheck out the complete video on ICICI Prudential Dividend Yield Equity Fund now!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #Dividend #Equity"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M35S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "65",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

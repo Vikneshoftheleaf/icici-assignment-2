@@ -1,0 +1,87 @@
+{
+  "kind": "youtube#video",
+  "etag": "mjSZW_JWdSN3l5fREAGCJW3k9d0",
+  "id": "ZxQCg0M94Rs",
+  "snippet": {
+    "publishedAt": "2018-12-20T07:35:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Naren's take on ICICI Prudential India Opportunities Fund New Fund Offer",
+    "description": "S Naren, ED & CIO, ICICI Prudential AMC provides his inputs on the much-awaited New Fund Offer, ICICI Prudential India Opportunities Fund.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZxQCg0M94Rs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZxQCg0M94Rs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZxQCg0M94Rs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZxQCg0M94Rs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZxQCg0M94Rs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "naren",
+      "nfo",
+      "india",
+      "opportunities",
+      "fund",
+      "mutual",
+      "equity",
+      "new",
+      "offer",
+      "icici",
+      "prudential",
+      "amc",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Naren's take on ICICI Prudential India Opportunities Fund New Fund Offer",
+      "description": "S Naren, ED & CIO, ICICI Prudential AMC provides his inputs on the much-awaited New Fund Offer, ICICI Prudential India Opportunities Fund."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M10S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "11281",
+    "likeCount": "85",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

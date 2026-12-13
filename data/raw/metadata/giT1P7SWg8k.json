@@ -1,0 +1,82 @@
+{
+  "kind": "youtube#video",
+  "etag": "78SavlPUPheqEvCY8XZuzCPoRqY",
+  "id": "giT1P7SWg8k",
+  "snippet": {
+    "publishedAt": "2018-10-16T07:11:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Sankaran Naren on Yeh Diwali SIP Wali",
+    "description": "The journey of a 1000 miles, begins with a single step... Mutual Fund's Systematic Investment Plans (SIPs) work on the same philosophy. \nSankaran Naren, Executive Director and Chief Investment Officer, ICICI Prudential AMC,  shares his views on the benefits of SIPs and how they can be a good investment decision this Diwali! \n\nLet's all aim to spread the light of Financial Prudence and together celebrate #YehDiwaliSIPwali",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/giT1P7SWg8k/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/giT1P7SWg8k/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/giT1P7SWg8k/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/giT1P7SWg8k/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/giT1P7SWg8k/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "sip",
+      "mutual funds",
+      "mutualfunds",
+      "MFsahihai",
+      "naren",
+      "sankaran",
+      "yehdiwaliSIPwali",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Sankaran Naren on Yeh Diwali SIP Wali",
+      "description": "The journey of a 1000 miles, begins with a single step... Mutual Fund's Systematic Investment Plans (SIPs) work on the same philosophy. \nSankaran Naren, Executive Director and Chief Investment Officer, ICICI Prudential AMC,  shares his views on the benefits of SIPs and how they can be a good investment decision this Diwali! \n\nLet's all aim to spread the light of Financial Prudence and together celebrate #YehDiwaliSIPwali"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3471",
+    "likeCount": "20",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "d4WUkWJ01A-xeDbYZFhq6O91dwA",
+  "id": "pfM5GJSyHmU",
+  "snippet": {
+    "publishedAt": "2024-04-18T06:24:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Decoding Digital Rupee: India's Journey into CBDC",
+    "description": "Step into the future of finance with our latest video, as we demystify India's Digital Rupee – the cutting-edge Central Bank Digital Currency (CBDC) paving the way for a cashless economy. From its inception to its potential impact on everyday transactions, we unravel the significance of this innovative currency. Discover how the Digital Rupee simplifies payments, reduces costs, and fosters financial inclusion, all while revolutionizing the way we handle money. Join us as we explore the journey from paper cash to digital currency, and why the digital rupee marks a significant milestone for India's financial landscape. Subscribe now for more insightful content and stay ahead in the digital revolution! #DigitalRupee #CBDC #India",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/pfM5GJSyHmU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/pfM5GJSyHmU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/pfM5GJSyHmU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/pfM5GJSyHmU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/pfM5GJSyHmU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Decoding Digital Rupee: India's Journey into CBDC",
+      "description": "Step into the future of finance with our latest video, as we demystify India's Digital Rupee – the cutting-edge Central Bank Digital Currency (CBDC) paving the way for a cashless economy. From its inception to its potential impact on everyday transactions, we unravel the significance of this innovative currency. Discover how the Digital Rupee simplifies payments, reduces costs, and fosters financial inclusion, all while revolutionizing the way we handle money. Join us as we explore the journey from paper cash to digital currency, and why the digital rupee marks a significant milestone for India's financial landscape. Subscribe now for more insightful content and stay ahead in the digital revolution! #DigitalRupee #CBDC #India"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "798",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

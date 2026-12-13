@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "6Gaj62RAptbVWxgLB8sNKltMLlA",
+  "id": "OrmaUfjga90",
+  "snippet": {
+    "publishedAt": "2024-03-04T14:17:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Shuru karo apne sapno ki kishte - ICICI Prudential Mutual Fund",
+    "description": "Unwavering love, relentless determination, and the power of investment – witness the heartwarming journey of a woman achieving her dreams by not just saving money but also by investing in Mutual Funds.\nHappy Women’s Day! \n\n#HappyWomensDay #SapnoKiKishte #InvestInDreams #ICICIPrudentialMutualFund #Investorawareness \n\nKnow More: https://bit.ly/3T4Xklc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/OrmaUfjga90/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/OrmaUfjga90/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/OrmaUfjga90/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/OrmaUfjga90/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/OrmaUfjga90/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Shuru karo apne sapno ki kishte - ICICI Prudential Mutual Fund",
+      "description": "Unwavering love, relentless determination, and the power of investment – witness the heartwarming journey of a woman achieving her dreams by not just saving money but also by investing in Mutual Funds.\nHappy Women’s Day! \n\n#HappyWomensDay #SapnoKiKishte #InvestInDreams #ICICIPrudentialMutualFund #Investorawareness \n\nKnow More: https://bit.ly/3T4Xklc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M49S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1439506",
+    "likeCount": "1145",
+    "favoriteCount": "0",
+    "commentCount": "42"
+  }
+}

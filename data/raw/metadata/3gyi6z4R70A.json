@@ -1,0 +1,88 @@
+{
+  "kind": "youtube#video",
+  "etag": "3ap9GPeenK-4jVAGmnPq5DJZHwA",
+  "id": "3gyi6z4R70A",
+  "snippet": {
+    "publishedAt": "2017-08-16T11:23:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF - Independence Day 2017",
+    "description": "At the stroke of the midnight hour, pledge to step out from the old to the new. This Independence day, choose to invest in Mutual Funds and take a step to achieve #FinancialFreedom!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3gyi6z4R70A/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3gyi6z4R70A/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3gyi6z4R70A/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3gyi6z4R70A/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3gyi6z4R70A/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "investment",
+      "mutual fund",
+      "financial freedom",
+      "freedom",
+      "finance",
+      "ICICIPRUMF",
+      "ICICI Prudential Mutual Fund",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Investing",
+      "Investments",
+      "Mutual Funds sahi hai",
+      "Best Mutual Funds",
+      "Top mutual funds",
+      "SIP",
+      "Systematic Investment Plans",
+      "ICICIPRUAMC",
+      "ICICI Prudential asset management company",
+      "market volatility",
+      "volatlity",
+      "balanced advantage fund",
+      "balanced",
+      "equity",
+      "debt",
+      "equity and debt"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF - Independence Day 2017",
+      "description": "At the stroke of the midnight hour, pledge to step out from the old to the new. This Independence day, choose to invest in Mutual Funds and take a step to achieve #FinancialFreedom!"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT57S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "813",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

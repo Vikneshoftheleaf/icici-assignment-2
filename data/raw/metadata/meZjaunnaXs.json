@@ -1,0 +1,61 @@
+{
+  "kind": "youtube#video",
+  "etag": "nwDVOmYtxu1_-609nDG-ATjDZik",
+  "id": "meZjaunnaXs",
+  "snippet": {
+    "publishedAt": "2019-02-01T12:23:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "A budget directs your money to where it needs to be - Get an in-depth analysis of Budget 2019",
+    "description": "",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/meZjaunnaXs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/meZjaunnaXs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/meZjaunnaXs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/meZjaunnaXs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/meZjaunnaXs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "A budget directs your money to where it needs to be - Get an in-depth analysis of Budget 2019",
+      "description": ""
+    }
+  },
+  "contentDetails": {
+    "duration": "PT17M34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "623",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

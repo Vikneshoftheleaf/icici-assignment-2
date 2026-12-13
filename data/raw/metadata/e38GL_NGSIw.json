@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "VGKkffW2IagEOjdLs4wIolEfubE",
+  "id": "e38GL_NGSIw",
+  "snippet": {
+    "publishedAt": "2024-04-18T11:57:53Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Focused Equity Fund | ICICI Prudential Mutual Fund",
+    "description": "Too many options to choose from? Don't let confusion block your path to wealth generation!\n\nICICI Prudential Focused Equity Fund helps you focus your investments on a few selected stocks.This is a scheme that invests in a portfolio of upto 30 companies. \n\nWatch this video to know more!\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #Equity #FocusedEquityFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/e38GL_NGSIw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/e38GL_NGSIw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/e38GL_NGSIw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/e38GL_NGSIw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/e38GL_NGSIw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Focused Equity Fund | ICICI Prudential Mutual Fund",
+      "description": "Too many options to choose from? Don't let confusion block your path to wealth generation!\n\nICICI Prudential Focused Equity Fund helps you focus your investments on a few selected stocks.This is a scheme that invests in a portfolio of upto 30 companies. \n\nWatch this video to know more!\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #Equity #FocusedEquityFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M45S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1561034",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

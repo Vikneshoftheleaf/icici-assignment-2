@@ -1,0 +1,56 @@
+{
+  "kind": "youtube#video",
+  "etag": "vmHMeXot2ZNe1xehW-DEewa1ffc",
+  "id": "26Sv82ceiEE",
+  "snippet": {
+    "publishedAt": "2017-02-01T13:21:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#DecodeYourBudget - LIVE on YouTube & Facebook",
+    "description": "Chintan Haria\nFund Manager & Head Product Development & Strategy, ICICI Prudential AMC",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/26Sv82ceiEE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/26Sv82ceiEE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/26Sv82ceiEE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/26Sv82ceiEE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#DecodeYourBudget - LIVE on YouTube & Facebook",
+      "description": "Chintan Haria\nFund Manager & Head Product Development & Strategy, ICICI Prudential AMC"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT21M16S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "783",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

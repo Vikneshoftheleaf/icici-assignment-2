@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "fngApM9-QYTApXGgfE494vciLaE",
+  "id": "wl_vH5yxEyk",
+  "snippet": {
+    "publishedAt": "2024-03-09T12:30:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day - Shifali Satsangi",
+    "description": "Financial Freedom not only empowers women but puts them as a role model for many others around them. Just like Shifali, you can also aim to unlock the world of possibilities with right investment choices.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/wl_vH5yxEyk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/wl_vH5yxEyk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/wl_vH5yxEyk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/wl_vH5yxEyk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/wl_vH5yxEyk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day - Shifali Satsangi",
+      "description": "Financial Freedom not only empowers women but puts them as a role model for many others around them. Just like Shifali, you can also aim to unlock the world of possibilities with right investment choices.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "999",
+    "likeCount": "13",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

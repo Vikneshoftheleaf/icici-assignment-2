@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "AWmE6OsvOMpAdGjIri0sUHZ1i1A",
+  "id": "JM61Zskp6ig",
+  "snippet": {
+    "publishedAt": "2025-07-17T04:06:31Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Active Momentum Fund",
+    "description": "Aim to catch the trend and ride the signal. \nMomentum isn’t guesswork; it’s a calculated play across sectors and caps, driven by data, not hype. Momentum may move fast, but ICICI Prudential Active Momentum Fund aims to move smart. \nInvest now!  NFO closes: 22nd July 2025\n \n#ICICIPrudentialActiveMomentumFund #MomentumInvesting #MutualFundsIndia #NFO2025 #NFOAlert #SmartInvesting #ICICIPrudentialMutualFund\n #MomentumInvesting #ICICIPrudentialMutulaFund #ActiveMomentumFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JM61Zskp6ig/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JM61Zskp6ig/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JM61Zskp6ig/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/JM61Zskp6ig/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/JM61Zskp6ig/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Active Momentum Fund",
+      "description": "Aim to catch the trend and ride the signal. \nMomentum isn’t guesswork; it’s a calculated play across sectors and caps, driven by data, not hype. Momentum may move fast, but ICICI Prudential Active Momentum Fund aims to move smart. \nInvest now!  NFO closes: 22nd July 2025\n \n#ICICIPrudentialActiveMomentumFund #MomentumInvesting #MutualFundsIndia #NFO2025 #NFOAlert #SmartInvesting #ICICIPrudentialMutualFund\n #MomentumInvesting #ICICIPrudentialMutulaFund #ActiveMomentumFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7523",
+    "likeCount": "35",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

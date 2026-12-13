@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "jQwhfCqa_BFhrFpD4eDnkzNiwEY",
+  "id": "N6VGIzstkrU",
+  "snippet": {
+    "publishedAt": "2025-07-20T03:30:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Tracks momentum. Moves with the market | ICICI Prudential Active Momentum Fund.",
+    "description": "Stay in sync with the evolving trends and changing markets with ICICI Prudential Active Momentum Fund. It tracks momentum and switches gears when the market does. Explore it now!\n\nNFO closes on July 22.\nCatch the momentum now: https://bit.ly/4kvh5xT\n\n#ICICIPrudentialMutualFund #MomentumFund #NFOClosingSoon  #MutualFundsIndia #ActiveInvesting #InvestmentOpportunity",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/N6VGIzstkrU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/N6VGIzstkrU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/N6VGIzstkrU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/N6VGIzstkrU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/N6VGIzstkrU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Tracks momentum. Moves with the market | ICICI Prudential Active Momentum Fund.",
+      "description": "Stay in sync with the evolving trends and changing markets with ICICI Prudential Active Momentum Fund. It tracks momentum and switches gears when the market does. Explore it now!\n\nNFO closes on July 22.\nCatch the momentum now: https://bit.ly/4kvh5xT\n\n#ICICIPrudentialMutualFund #MomentumFund #NFOClosingSoon  #MutualFundsIndia #ActiveInvesting #InvestmentOpportunity"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT25S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "25427",
+    "likeCount": "141",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

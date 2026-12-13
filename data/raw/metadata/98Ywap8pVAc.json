@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "WMjqgunYO5KOW-QCeOIWvrE5l5o",
+  "id": "98Ywap8pVAc",
+  "snippet": {
+    "publishedAt": "2025-07-11T14:05:22Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "If your cart’s updated, your portfolio should be too | ICICI Prudential Active Momentum Fund",
+    "description": "You update your shopping cart with what’s trending, why not your portfolio? The ICICI Prudential Active Momentum Fund adapts just like you do, adding what’s working, dropping what’s not.\n \nThe NFO is live. Time to add momentum to your investments.\n\n🗓️ NFO: July 8 – July 22, 2025\n\n#ICICIPrudentialActiveMomentumFund #MomentumInvesting #MutualFundsIndia #NFO2025 #NFOAlert #SmartInvesting #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/98Ywap8pVAc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/98Ywap8pVAc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/98Ywap8pVAc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/98Ywap8pVAc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/98Ywap8pVAc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "If your cart’s updated, your portfolio should be too | ICICI Prudential Active Momentum Fund",
+      "description": "You update your shopping cart with what’s trending, why not your portfolio? The ICICI Prudential Active Momentum Fund adapts just like you do, adding what’s working, dropping what’s not.\n \nThe NFO is live. Time to add momentum to your investments.\n\n🗓️ NFO: July 8 – July 22, 2025\n\n#ICICIPrudentialActiveMomentumFund #MomentumInvesting #MutualFundsIndia #NFO2025 #NFOAlert #SmartInvesting #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT57S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4550",
+    "likeCount": "21",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

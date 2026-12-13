@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "UbQoZcAONSTOx2GlPYPy6PS3R4s",
+  "id": "m6vIV8YF47o",
+  "snippet": {
+    "publishedAt": "2024-03-14T05:28:55Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day - Vasudha Jain",
+    "description": "Do you also think that investing is not a woman’s cup of tea? Then Vasudha Jain is here to shatter this thought, and break-free the society from the stereotypes related to women investors. Get ready to be captivated by her financial wisdom as she shares some hard numbers and facts.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/m6vIV8YF47o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/m6vIV8YF47o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/m6vIV8YF47o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/m6vIV8YF47o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/m6vIV8YF47o/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day - Vasudha Jain",
+      "description": "Do you also think that investing is not a woman’s cup of tea? Then Vasudha Jain is here to shatter this thought, and break-free the society from the stereotypes related to women investors. Get ready to be captivated by her financial wisdom as she shares some hard numbers and facts.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M48S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "524",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "W3trNe-TScE3vnhno6UsESU8cIo",
+  "id": "sLzI_c96L8M",
+  "snippet": {
+    "publishedAt": "2025-10-16T04:14:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "India’s Growth Story & The Role of Capital Investments",
+    "description": "India’s economy is shifting gears from consumption-led to investment-driven growth, with government capital expenditure more than doubling from ₹3.3 lakh crore in FY20 to over ₹8 lakh crore in FY24. This surge in spending on infrastructure like roads, railways, defense, and digital assets is laying a solid foundation for long-term economic momentum. Discover how public and private investments together are shaping a new growth phase and what sectors and companies stand to benefit. For long-term investors, this could be a key theme to watch.\n\nWatch the video to explore India’s new growth engine!\n\n#IndiaGrowth #CapitalExpenditure #Infrastructure #Investment #MutualFunds #EconomicGrowth",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/sLzI_c96L8M/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/sLzI_c96L8M/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/sLzI_c96L8M/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/sLzI_c96L8M/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/sLzI_c96L8M/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "India’s Growth Story & The Role of Capital Investments",
+      "description": "India’s economy is shifting gears from consumption-led to investment-driven growth, with government capital expenditure more than doubling from ₹3.3 lakh crore in FY20 to over ₹8 lakh crore in FY24. This surge in spending on infrastructure like roads, railways, defense, and digital assets is laying a solid foundation for long-term economic momentum. Discover how public and private investments together are shaping a new growth phase and what sectors and companies stand to benefit. For long-term investors, this could be a key theme to watch.\n\nWatch the video to explore India’s new growth engine!\n\n#IndiaGrowth #CapitalExpenditure #Infrastructure #Investment #MutualFunds #EconomicGrowth"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M23S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "106",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "youtube#video",
+  "etag": "gHwjRMJXP0vO5TWUai_80yAiYBU",
+  "id": "bIQImRFEgL4",
+  "snippet": {
+    "publishedAt": "2026-10-13T12:47:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Coupon and YTM are not the same thing | Ft. Mr. Ritesh Lunawat | Fund Manager Series",
+    "description": "Coupon is the interest a bond pays every year on its face value.\n\nYield to maturity (YTM) is different. It depends on the price at which the bond is bought today, so the two numbers do not always match.\n\nMr. Ritesh Lunawat, Senior Fund Manager, Fixed Income, ICICI Prudential AMC, explains this in the latest episode of the Fund Manager Series.\n\nWatch the full episode:  https://bit.ly/4hEsFZE\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DebtFunds #FixedIncome",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/bIQImRFEgL4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/bIQImRFEgL4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/bIQImRFEgL4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/bIQImRFEgL4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/bIQImRFEgL4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/bIQImRFEgL4/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "icici prudential mutual fund",
+      "retirement planning",
+      "investing for beginners",
+      "money management",
+      "financial freedom",
+      "financial literacy mutual funds",
+      "financial planning",
+      "wealth creation",
+      "what is sip",
+      "investment tips",
+      "nav",
+      "icici prudential amc",
+      "sip investment",
+      "debt mutual funds",
+      "tax saving mutual funds",
+      "equity mutual funds",
+      "sip",
+      "mutual fund",
+      "mutual fund india",
+      "icici mf",
+      "hybrid funds",
+      "systematic investment plan",
+      "s naren latest interview"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Coupon and YTM are not the same thing | Ft. Mr. Ritesh Lunawat | Fund Manager Series",
+      "description": "Coupon is the interest a bond pays every year on its face value.\n\nYield to maturity (YTM) is different. It depends on the price at which the bond is bought today, so the two numbers do not always match.\n\nMr. Ritesh Lunawat, Senior Fund Manager, Fixed Income, ICICI Prudential AMC, explains this in the latest episode of the Fund Manager Series.\n\nWatch the full episode:  https://bit.ly/4hEsFZE\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DebtFunds #FixedIncome"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1644",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

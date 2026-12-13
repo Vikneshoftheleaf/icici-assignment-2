@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZJWw_pY_hTKEWgZqp4J63A34wAQ",
+  "id": "ZsBqqxLMpKA",
+  "snippet": {
+    "publishedAt": "2020-12-10T08:15:33Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund presents #TarakkiTalks with Mr. Chintan Haria",
+    "description": "Watch Chintan Haria (Head of Product Development and Strategy, ICICI Prudential Mutual Fund) talk about the upcoming challenges of the market and its outlook. Also learn about the top sectors that are likely to bounce back with the economy, only on #TarakkiTalks. (June 2020)\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZsBqqxLMpKA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZsBqqxLMpKA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZsBqqxLMpKA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZsBqqxLMpKA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund presents #TarakkiTalks with Mr. Chintan Haria",
+      "description": "Watch Chintan Haria (Head of Product Development and Strategy, ICICI Prudential Mutual Fund) talk about the upcoming challenges of the market and its outlook. Also learn about the top sectors that are likely to bounce back with the economy, only on #TarakkiTalks. (June 2020)\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT15M15S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "541",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

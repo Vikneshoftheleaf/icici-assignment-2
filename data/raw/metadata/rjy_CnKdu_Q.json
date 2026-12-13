@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "A-pGIstVOcFpbv-LndbEhau6YZk",
+  "id": "rjy_CnKdu_Q",
+  "snippet": {
+    "publishedAt": "2024-03-09T04:30:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day - Nidhi Rungta",
+    "description": "Nothing beats the joy of returns, isn’t it? Here’s Nidhi Rungta, sharing her investment journey from piggy bank to a financial instrument. She’s here to share the confidence of sound investing with us.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/rjy_CnKdu_Q/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/rjy_CnKdu_Q/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/rjy_CnKdu_Q/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/rjy_CnKdu_Q/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/rjy_CnKdu_Q/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day - Nidhi Rungta",
+      "description": "Nothing beats the joy of returns, isn’t it? Here’s Nidhi Rungta, sharing her investment journey from piggy bank to a financial instrument. She’s here to share the confidence of sound investing with us.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "744",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

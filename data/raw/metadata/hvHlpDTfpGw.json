@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "7hfchcYi2FooAFllBTUUNugtkLQ",
+  "id": "hvHlpDTfpGw",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:25:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Flexicap Fund - Watch in Tamil | ICICI Prudential Mutual Fund",
+    "description": "ICICI Prudential Flexicap Fund invests across market caps so that your portfolio may keep up with the ever-changing market conditions! Watch the video to know more.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FlexicapFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hvHlpDTfpGw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hvHlpDTfpGw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hvHlpDTfpGw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hvHlpDTfpGw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hvHlpDTfpGw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Flexicap Fund - Watch in Tamil | ICICI Prudential Mutual Fund",
+      "description": "ICICI Prudential Flexicap Fund invests across market caps so that your portfolio may keep up with the ever-changing market conditions! Watch the video to know more.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FlexicapFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "105",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "youtube#video",
+  "etag": "jG-_zcyGuvkGLC9WZmmER5bVMa4",
+  "id": "wxTtuR0GGsg",
+  "snippet": {
+    "publishedAt": "2016-05-02T14:58:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Financial Advisor- ICICIPruMF-Consult your Financial Advisor to make an informed investment decision",
+    "description": "Your expert mother makes the best aloo paratha, in the same way expert financial advisor helps you optimize your mutual fund investments.\n\nWho doesn't love an aloo paratha? \n\nA yummy/spicy, masaledaar paratha with the right amount of filling, and made the way you like it.\n\nAnd the best parathas are made by experts, our mothers.\n\nSimilarly, who doesn't like to make money!\nBut if you don't know the perfect way to make it, you can easily go wrong with it.\n\nSo why not let an expert decide it? A financial advisor who knows your taste and need, your best interests.\n\nTell us what you want and our financial advisors will make you a customized plan and make the best of your money, probably as good as your mother's Aloo Paratha.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/wxTtuR0GGsg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/wxTtuR0GGsg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/wxTtuR0GGsg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/wxTtuR0GGsg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/wxTtuR0GGsg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "iciciprumf",
+      "Best Financial Advisor",
+      "Best SIP Plan For 2017",
+      "Best SIP PLAN FOR 2017",
+      "mutual funds",
+      "best mutual fund",
+      "mutual fund returns",
+      "sip mutual fund",
+      "Mutual Fund",
+      "mutual fund",
+      "investment",
+      "financial planning"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Financial Advisor- ICICIPruMF-Consult your Financial Advisor to make an informed investment decision",
+      "description": "Your expert mother makes the best aloo paratha, in the same way expert financial advisor helps you optimize your mutual fund investments.\n\nWho doesn't love an aloo paratha? \n\nA yummy/spicy, masaledaar paratha with the right amount of filling, and made the way you like it.\n\nAnd the best parathas are made by experts, our mothers.\n\nSimilarly, who doesn't like to make money!\nBut if you don't know the perfect way to make it, you can easily go wrong with it.\n\nSo why not let an expert decide it? A financial advisor who knows your taste and need, your best interests.\n\nTell us what you want and our financial advisors will make you a customized plan and make the best of your money, probably as good as your mother's Aloo Paratha."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2049",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

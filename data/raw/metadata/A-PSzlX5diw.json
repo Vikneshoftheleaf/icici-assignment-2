@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "4sOw2kMdtpCbTeARm8ZWzDAP8gs",
+  "id": "A-PSzlX5diw",
+  "snippet": {
+    "publishedAt": "2020-08-06T14:42:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential ETF | Understand how to Grow & Stabilize your portfolio",
+    "description": "ETFs are gaining popularity amongst investors, but what exactly are they?\nKnow how ETFs benefit your portfolio and invest in ICICI Prudential Alpha Low Vol 30 ETF which aims for growth and stability a combination of the two which can provide you with diversification benefits along with a smooth investment experience.\nKnow More: bit.ly/ICICIMFNFO",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/A-PSzlX5diw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/A-PSzlX5diw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/A-PSzlX5diw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/A-PSzlX5diw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential ETF | Understand how to Grow & Stabilize your portfolio",
+      "description": "ETFs are gaining popularity amongst investors, but what exactly are they?\nKnow how ETFs benefit your portfolio and invest in ICICI Prudential Alpha Low Vol 30 ETF which aims for growth and stability a combination of the two which can provide you with diversification benefits along with a smooth investment experience.\nKnow More: bit.ly/ICICIMFNFO"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M43S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "960",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

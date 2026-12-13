@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "m38sZPf4u4O5qKlWPU7rSom1kFE",
+  "id": "ioGQb3CKntE",
+  "snippet": {
+    "publishedAt": "2020-12-22T11:38:22Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ETF Simplified Live Event 2 | ICICI Prudential Mutual Fund",
+    "description": "We are back with our #ETFSimplified event!\n\nIn this live session, Mr. Chintan Haria, Head of Product Development and Strategy, ICICI Prudential Mutual Fund, will be explaining the working of Exchange Traded Funds or #ETFs, its various types, advantages of investing in this cost-effective investment option, what Smart Beta ETFs are and much more!\n\nWatch this video to get some insights and learn more about ETFs.\n\nThe session starts at - 1:05\n\nIn our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds for you. \nStay tuned for more such educational videos and sessions.\n\nKnow More Here: http://bit.ly/ETF_Live_2\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ioGQb3CKntE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ioGQb3CKntE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ioGQb3CKntE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ioGQb3CKntE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ETF Simplified Live Event 2 | ICICI Prudential Mutual Fund",
+      "description": "We are back with our #ETFSimplified event!\n\nIn this live session, Mr. Chintan Haria, Head of Product Development and Strategy, ICICI Prudential Mutual Fund, will be explaining the working of Exchange Traded Funds or #ETFs, its various types, advantages of investing in this cost-effective investment option, what Smart Beta ETFs are and much more!\n\nWatch this video to get some insights and learn more about ETFs.\n\nThe session starts at - 1:05\n\nIn our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds for you. \nStay tuned for more such educational videos and sessions.\n\nKnow More Here: http://bit.ly/ETF_Live_2\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT43M41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "356",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

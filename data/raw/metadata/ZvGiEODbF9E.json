@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "2VhJrwyiWtORGtCpDrqxQijb79k",
+  "id": "ZvGiEODbF9E",
+  "snippet": {
+    "publishedAt": "2025-06-09T15:59:59Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Large Cap Fund #FunWithFunds - Watch in Kannada | ICICI Prudential Mutual Fund",
+    "description": "Invest in the biggest companies that lead the market and aim to reap the benefit of their growth! ICICI Prudential Large Cap Fund invests in stocks of companies which are well-established, stable and have quality management. Watch the video to know more! \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #FunWithFunds #LargeCapFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZvGiEODbF9E/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZvGiEODbF9E/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZvGiEODbF9E/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZvGiEODbF9E/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZvGiEODbF9E/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Large Cap Fund #FunWithFunds - Watch in Kannada | ICICI Prudential Mutual Fund",
+      "description": "Invest in the biggest companies that lead the market and aim to reap the benefit of their growth! ICICI Prudential Large Cap Fund invests in stocks of companies which are well-established, stable and have quality management. Watch the video to know more! \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #FunWithFunds #LargeCapFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "20107",
+    "likeCount": "78",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

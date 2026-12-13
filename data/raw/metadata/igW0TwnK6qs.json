@@ -1,0 +1,56 @@
+{
+  "kind": "youtube#video",
+  "etag": "gsMJ0CPq4hYlxE0PGXLvR-FAF4M",
+  "id": "igW0TwnK6qs",
+  "snippet": {
+    "publishedAt": "2017-06-29T12:48:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Market Outlook & Road To Potential Wealth Creation Over The Long Term",
+    "description": "Watch our quarterly webinar 'Dhan Ki Baat' with Chintan Haria, Fund Manager & Head-Product Development & Strategy, ICICI Prudential AMC, to get his insights on how you can create wealth in the long term",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/igW0TwnK6qs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/igW0TwnK6qs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/igW0TwnK6qs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/igW0TwnK6qs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Market Outlook & Road To Potential Wealth Creation Over The Long Term",
+      "description": "Watch our quarterly webinar 'Dhan Ki Baat' with Chintan Haria, Fund Manager & Head-Product Development & Strategy, ICICI Prudential AMC, to get his insights on how you can create wealth in the long term"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT44M",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "722",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

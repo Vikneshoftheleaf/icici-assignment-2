@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "XyrGItYUT3rlSI4kB3KjZ5VUFcg",
+  "id": "RgeOKbcIvpg",
+  "snippet": {
+    "publishedAt": "2023-01-05T10:50:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Beginning Of A New Era | ICICI Prudential Mutual Fund",
+    "description": "The beginning of a new era is finally here and we are proud to present the annual outlook for 2023. We continue to recommend investing in multiple assets as each asset class has an important role to play. \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #AnnualOutlook2023",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/RgeOKbcIvpg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/RgeOKbcIvpg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/RgeOKbcIvpg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/RgeOKbcIvpg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/RgeOKbcIvpg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Beginning Of A New Era | ICICI Prudential Mutual Fund",
+      "description": "The beginning of a new era is finally here and we are proud to present the annual outlook for 2023. We continue to recommend investing in multiple assets as each asset class has an important role to play. \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #AnnualOutlook2023"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M35S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3020",
+    "likeCount": "46",
+    "favoriteCount": "0",
+    "commentCount": "12"
+  }
+}

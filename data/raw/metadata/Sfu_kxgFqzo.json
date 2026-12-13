@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "LCn48i6LVincGOlgfSNyp4UBQWw",
+  "id": "Sfu_kxgFqzo",
+  "snippet": {
+    "publishedAt": "2025-12-11T05:11:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Fixed Income Outlook | December 2025 RBI's Rate Cuts and How to Navigate Yield Movement Ahead",
+    "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he breaks down December 2025’s key market trends, explaining why the RBI’s rate-cutting cycle may have ended, how India’s economic growth is expected to recover to expansionary trend and the impact of inflation and rising global commodity prices on yield movement. Get expert insights on what this could mean for interest rates and your portfolio, straight from the man himself.\n\n#FixedIncome #InvestmentInsights #RBIrateCut #MarketUpdate #InflationIndia #InterestRates #FinancialPlanning #WealthManagement #MutualFundsIndia #InvestorEducation #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Sfu_kxgFqzo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Sfu_kxgFqzo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Sfu_kxgFqzo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Sfu_kxgFqzo/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Sfu_kxgFqzo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Fixed Income Outlook | December 2025 RBI's Rate Cuts and How to Navigate Yield Movement Ahead",
+      "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he breaks down December 2025’s key market trends, explaining why the RBI’s rate-cutting cycle may have ended, how India’s economic growth is expected to recover to expansionary trend and the impact of inflation and rising global commodity prices on yield movement. Get expert insights on what this could mean for interest rates and your portfolio, straight from the man himself.\n\n#FixedIncome #InvestmentInsights #RBIrateCut #MarketUpdate #InflationIndia #InterestRates #FinancialPlanning #WealthManagement #MutualFundsIndia #InvestorEducation #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1444",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

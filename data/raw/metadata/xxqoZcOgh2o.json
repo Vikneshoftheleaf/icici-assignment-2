@@ -1,0 +1,92 @@
+{
+  "kind": "youtube#video",
+  "etag": "JkCpV2gq1i-x8lucGdumTlaizKE",
+  "id": "xxqoZcOgh2o",
+  "snippet": {
+    "publishedAt": "2017-11-03T07:30:33Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF - Convenience at your fingertips - Mutual Funds",
+    "description": "Watch Abhijit Shah - Head of Marketing, Digital & Customer Experience talk about - \"Convenience at your fingertips - Mutual Funds\" - our webinar held on August 21, 2017.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xxqoZcOgh2o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xxqoZcOgh2o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xxqoZcOgh2o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xxqoZcOgh2o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xxqoZcOgh2o/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "iciciprumf",
+      "icici",
+      "mutual funds",
+      "webinar",
+      "facebook live",
+      "youtube",
+      "investment",
+      "ICICIPRUMF",
+      "ICICI Prudential Mutual Fund",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Investing",
+      "Investments",
+      "Mutual Funds sahi hai",
+      "Best Mutual Funds",
+      "Top mutual funds",
+      "SIP",
+      "Systematic Investment Plans",
+      "ICICIPRUAMC",
+      "ICICI Prudential asset management company",
+      "market volatility",
+      "volatlity",
+      "balanced advantage fund",
+      "balanced",
+      "ups and downs",
+      "utar chadav",
+      "equity",
+      "debt",
+      "equity and debt"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF - Convenience at your fingertips - Mutual Funds",
+      "description": "Watch Abhijit Shah - Head of Marketing, Digital & Customer Experience talk about - \"Convenience at your fingertips - Mutual Funds\" - our webinar held on August 21, 2017."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT10M40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3984",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "qfbbnAXx1xUVJ59cIS4ctQB-pwU",
+  "id": "xoVjgyVMPos",
+  "snippet": {
+    "publishedAt": "2024-01-29T07:27:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "A Crash Course on PMS Investing | ICICI Prudential Alternate Investments",
+    "description": "While navigating through the diverse investing landscape, choosing the right investment tool to achieve your investment goals can be overwhelming. In this video, we look at the intricacies of PMS i.e. Portfolio Management Services and its offerings, for you to determine its suitability for your financial aspirations.\n\nWatch the video to discover the fundamentals of PMS.\n\n#ICICIPrudentialAlternateInvestments #PortfolioManagementServices #PMS #PortfolioManagement",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xoVjgyVMPos/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xoVjgyVMPos/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xoVjgyVMPos/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xoVjgyVMPos/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xoVjgyVMPos/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "A Crash Course on PMS Investing | ICICI Prudential Alternate Investments",
+      "description": "While navigating through the diverse investing landscape, choosing the right investment tool to achieve your investment goals can be overwhelming. In this video, we look at the intricacies of PMS i.e. Portfolio Management Services and its offerings, for you to determine its suitability for your financial aspirations.\n\nWatch the video to discover the fundamentals of PMS.\n\n#ICICIPrudentialAlternateInvestments #PortfolioManagementServices #PMS #PortfolioManagement"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "9905",
+    "likeCount": "102",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

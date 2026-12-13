@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "A1ngHfjkmJD0gjKfXcpmI1v_53g",
+  "id": "T4ZW9uLpt_c",
+  "snippet": {
+    "publishedAt": "2015-03-02T15:07:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF- Tidbits of Union Budget Financial Year 2015-16",
+    "description": "Key-Take ways from Union Budget FY 2015-16 by Mr. S.Naren, CIO ICICI PRUDENTIAL AMC",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/T4ZW9uLpt_c/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/T4ZW9uLpt_c/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/T4ZW9uLpt_c/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/T4ZW9uLpt_c/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/T4ZW9uLpt_c/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#UnionBudget",
+      "#Budget",
+      "#Money",
+      "#MoneyMarket",
+      "#FinancialMarket",
+      "#MarketOutlook",
+      "#Budget2015",
+      "#Fuel",
+      "#Infra",
+      "#Reforms",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF- Tidbits of Union Budget Financial Year 2015-16",
+      "description": "Key-Take ways from Union Budget FY 2015-16 by Mr. S.Naren, CIO ICICI PRUDENTIAL AMC"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1694",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

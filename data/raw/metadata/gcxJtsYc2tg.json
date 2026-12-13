@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "qO5ubZ0_3ivPibRmzeDDGVTRMDQ",
+  "id": "gcxJtsYc2tg",
+  "snippet": {
+    "publishedAt": "2024-03-14T07:55:45Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#FinanceMeetsFeminism this Women’s Day -  Jennifer Mendes",
+    "description": "An important question to ask oneself is where you’ve come and where you wish to go in the journey of life. As Jennifer rightly suggests, SIP can be that investment which may help a woman plan where she wants to go and live that dream. She’s been teaching this way of learning to hundreds of women around her.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/gcxJtsYc2tg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/gcxJtsYc2tg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/gcxJtsYc2tg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/gcxJtsYc2tg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/gcxJtsYc2tg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#FinanceMeetsFeminism this Women’s Day -  Jennifer Mendes",
+      "description": "An important question to ask oneself is where you’ve come and where you wish to go in the journey of life. As Jennifer rightly suggests, SIP can be that investment which may help a woman plan where she wants to go and live that dream. She’s been teaching this way of learning to hundreds of women around her.\n\nCelebrating Women, today and every day! \n\n#ICICIPrudentialMutualFund wishes you a #HappyWomensDay"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "697",
+    "likeCount": "1",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

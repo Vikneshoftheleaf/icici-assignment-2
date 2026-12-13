@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "xFCbPfr0dtI9H3OY9YUv61WSrC8",
+  "id": "8-BeP33ARvg",
+  "snippet": {
+    "publishedAt": "2022-07-25T05:39:51Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Correct Your Course With Market Corrections | NFO Launch | ICICI Prudential Nifty 200 Momentum 30",
+    "description": "Aim to take advantage of  30 securities from top performing Nifty 200 by investing in ICICI Prudential Nifty 200 Momentum 30 ETF & ICICI Prudential Nifty 200 Momentum 30 Index Fund. Offer ends 2nd August, 2022! \n\nTo know more: https://bit.ly/3cAQl25\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/8-BeP33ARvg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/8-BeP33ARvg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/8-BeP33ARvg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/8-BeP33ARvg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/8-BeP33ARvg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Correct Your Course With Market Corrections | NFO Launch | ICICI Prudential Nifty 200 Momentum 30",
+      "description": "Aim to take advantage of  30 securities from top performing Nifty 200 by investing in ICICI Prudential Nifty 200 Momentum 30 ETF & ICICI Prudential Nifty 200 Momentum 30 Index Fund. Offer ends 2nd August, 2022! \n\nTo know more: https://bit.ly/3cAQl25\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M13S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "616",
+    "likeCount": "18",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

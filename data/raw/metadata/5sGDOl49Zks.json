@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "S8jExeuP0H1udLUsd6bSf-DDe9w",
+  "id": "5sGDOl49Zks",
+  "snippet": {
+    "publishedAt": "2026-09-05T03:30:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Teacher’s Day!",
+    "description": "Looking back, our biggest career milestone wasn’t the first job or paycheck. It was the first teacher who said, “You can do it.” 👩‍🏫 A big shout-out to all the teachers who believed in us! \n\n📚 Happy Teacher’s Day! \n\n#TeachersDay #HappyTeachersDay #TeacherAppreciation #LongTermGrowth #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/5sGDOl49Zks/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/5sGDOl49Zks/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/5sGDOl49Zks/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/5sGDOl49Zks/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/5sGDOl49Zks/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/5sGDOl49Zks/sardefault.jpg",
+        "width": 642,
+        "height": 1141
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Teacher’s Day!",
+      "description": "Looking back, our biggest career milestone wasn’t the first job or paycheck. It was the first teacher who said, “You can do it.” 👩‍🏫 A big shout-out to all the teachers who believed in us! \n\n📚 Happy Teacher’s Day! \n\n#TeachersDay #HappyTeachersDay #TeacherAppreciation #LongTermGrowth #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1566",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "hwRhWrIeqYtcBy_7poPOrpgBUuE",
+  "id": "DuDB-29ppOw",
+  "snippet": {
+    "publishedAt": "2024-07-16T12:13:35Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "More power to your portfolio - ICICI Prudential Energy Opportunities Fund",
+    "description": "With the increasing energy demand in India, the Power ancillary companies that ensure a seamless flow of energy to your doorstep are poised for growth. Aim to seize this electrifying opportunity with the ICICI Prudential Energy Opportunities Fund which invests in those sectors and strives to meet your long-term financial goals. So, don't use energy only to power up your bikes and mobiles but also to power up your portfolio. Watch the video to learn more. \n\n#ICICIPrudentialEnergyOpportunitiesFund #PowerAncillaryCompanies #ICICIPrudentialMutualFund #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DuDB-29ppOw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DuDB-29ppOw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DuDB-29ppOw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DuDB-29ppOw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/DuDB-29ppOw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "More power to your portfolio - ICICI Prudential Energy Opportunities Fund",
+      "description": "With the increasing energy demand in India, the Power ancillary companies that ensure a seamless flow of energy to your doorstep are poised for growth. Aim to seize this electrifying opportunity with the ICICI Prudential Energy Opportunities Fund which invests in those sectors and strives to meet your long-term financial goals. So, don't use energy only to power up your bikes and mobiles but also to power up your portfolio. Watch the video to learn more. \n\n#ICICIPrudentialEnergyOpportunitiesFund #PowerAncillaryCompanies #ICICIPrudentialMutualFund #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT50S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2188",
+    "likeCount": "54",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

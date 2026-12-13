@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "H-4cZB1XJ84W1mK9mN9vGhPlBJU",
+  "id": "PauSrpnBI1o",
+  "snippet": {
+    "publishedAt": "2026-07-01T17:13:35Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Value vs. Hype Test",
+    "description": "Are you building your portfolio on hype or on actual value?\n\nChasing short-term market trends might feel exciting, but a truly diversified portfolio requires a disciplined foundation. Real growth comes from spotting fundamentally strong businesses when they are available at attractive valuations.\n\nThat’s where Value Funds come in. By targeting undervalued companies with strong long-term potential, Value Funds help you invest with patience and build wealth that lasts.\n\nShift your perspective from short-term to long-term. Check out the link in bio to know more about Value Funds!\n\n#ICICIPrudentialMutualFund #ValueFunds #MutualFunds #LongTermGrowth #ValueInvesting",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/PauSrpnBI1o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/PauSrpnBI1o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/PauSrpnBI1o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/PauSrpnBI1o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/PauSrpnBI1o/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Value vs. Hype Test",
+      "description": "Are you building your portfolio on hype or on actual value?\n\nChasing short-term market trends might feel exciting, but a truly diversified portfolio requires a disciplined foundation. Real growth comes from spotting fundamentally strong businesses when they are available at attractive valuations.\n\nThat’s where Value Funds come in. By targeting undervalued companies with strong long-term potential, Value Funds help you invest with patience and build wealth that lasts.\n\nShift your perspective from short-term to long-term. Check out the link in bio to know more about Value Funds!\n\n#ICICIPrudentialMutualFund #ValueFunds #MutualFunds #LongTermGrowth #ValueInvesting"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M8S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2767",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

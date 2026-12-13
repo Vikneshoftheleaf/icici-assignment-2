@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "RLnf_xho22tru5Q6Tisr-0Kgqks",
+  "id": "uEA1xRJl-Eo",
+  "snippet": {
+    "publishedAt": "2022-07-26T10:17:07Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "It’s Time For Your Move | NFO Launch | ICICI Prudential Nifty 200 Momentum 30 ETF & Index Fund",
+    "description": "Designed for the Indian market with carefully calculated stock eligibility, we bring to you ICICI Prudential Nifty 200 Momentum 30 ETF & Index Fund with an aim to give momentum to your portfolio with or without a demat account. \n\nTo know more: https://bit.ly/3cDLtsQ\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/uEA1xRJl-Eo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/uEA1xRJl-Eo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/uEA1xRJl-Eo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/uEA1xRJl-Eo/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/uEA1xRJl-Eo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "It’s Time For Your Move | NFO Launch | ICICI Prudential Nifty 200 Momentum 30 ETF & Index Fund",
+      "description": "Designed for the Indian market with carefully calculated stock eligibility, we bring to you ICICI Prudential Nifty 200 Momentum 30 ETF & Index Fund with an aim to give momentum to your portfolio with or without a demat account. \n\nTo know more: https://bit.ly/3cDLtsQ\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "908",
+    "likeCount": "13",
+    "favoriteCount": "0",
+    "commentCount": "10"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "S7K37w0cdMz7ZmZUmxdaV0t9u60",
+  "id": "XNg1N8YA3eU",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:14:57Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "A new investment opportunity in the house - ICICI Prudential Housing Opportunities Fund- Telugu",
+    "description": "Your guide to understanding the ICICI Prudential Housing Opportunities Fund and how it taps into India's growing housing sector. Learn about the scheme's investment strategy and how it aims to provide long-term growth through investment in housing-related industries.\nWatch now to gain insights into this thematic scheme, its growth potential, and whether it fits your portfolio. Don't forget to like, share, and subscribe for more insights into mutual fund investing!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/XNg1N8YA3eU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/XNg1N8YA3eU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/XNg1N8YA3eU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/XNg1N8YA3eU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/XNg1N8YA3eU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "A new investment opportunity in the house - ICICI Prudential Housing Opportunities Fund- Telugu",
+      "description": "Your guide to understanding the ICICI Prudential Housing Opportunities Fund and how it taps into India's growing housing sector. Learn about the scheme's investment strategy and how it aims to provide long-term growth through investment in housing-related industries.\nWatch now to gain insights into this thematic scheme, its growth potential, and whether it fits your portfolio. Don't forget to like, share, and subscribe for more insights into mutual fund investing!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M50S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "281",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

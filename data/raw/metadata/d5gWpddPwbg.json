@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "GiLgjG7206zPZW9Nn17ZX0IFzL4",
+  "id": "d5gWpddPwbg",
+  "snippet": {
+    "publishedAt": "2025-07-07T11:34:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Finance Makeover Show | Ep 6 -  An ICICI Prudential Mutual Fund Initiative",
+    "description": "How much should you really be saving and where should that money go? In this episode of The Finance Makeover, we dive into one individual’s financial journey to understand how smart allocation between SIPs, Fixed Deposits, and Insurance can build a solid foundation for the future.\nPresented by ICICI Prudential Mutual Fund and ET Now, this series simplifies personal finance with real-life examples and expert guidance. Whether you’re just starting out or looking to optimise your savings, this conversation is packed with practical tips to help you take charge of your financial future.\n\nStart your journey to financial freedom today! \n\n#ICICIPrudentialMutualFund#InvestmentOpportunities #FinancialFreedom #Investments #MutualFunds #FinancialFuture #FinancialDecision #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/d5gWpddPwbg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/d5gWpddPwbg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/d5gWpddPwbg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/d5gWpddPwbg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/d5gWpddPwbg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Finance Makeover Show | Ep 6 -  An ICICI Prudential Mutual Fund Initiative",
+      "description": "How much should you really be saving and where should that money go? In this episode of The Finance Makeover, we dive into one individual’s financial journey to understand how smart allocation between SIPs, Fixed Deposits, and Insurance can build a solid foundation for the future.\nPresented by ICICI Prudential Mutual Fund and ET Now, this series simplifies personal finance with real-life examples and expert guidance. Whether you’re just starting out or looking to optimise your savings, this conversation is packed with practical tips to help you take charge of your financial future.\n\nStart your journey to financial freedom today! \n\n#ICICIPrudentialMutualFund#InvestmentOpportunities #FinancialFreedom #Investments #MutualFunds #FinancialFuture #FinancialDecision #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT15M29S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "703",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "kind": "youtube#video",
+  "etag": "25l2QMDNDDHuPrHN4a852SSXuCk",
+  "id": "i8CbjcZD1Bc",
+  "snippet": {
+    "publishedAt": "2018-10-16T07:05:41Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "3 principles of Systematic Investment Plan",
+    "description": "The journey of a 1000 miles, begins with a single step... Mutual Fund's Systematic Investment Plans work on the same philosophy.\n\nRead more here: https://bit.ly/2ygFoM3\n\nCome be a part of #YehDiwaliSIPwali",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/i8CbjcZD1Bc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/i8CbjcZD1Bc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/i8CbjcZD1Bc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/i8CbjcZD1Bc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/i8CbjcZD1Bc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#YehDiwaliSIPwali",
+      "MutualFund",
+      "MutualFunds",
+      "SystematicInvestmentPlans",
+      "SIP",
+      "SIPs",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "3 principles of Systematic Investment Plan",
+      "description": "The journey of a 1000 miles, begins with a single step... Mutual Fund's Systematic Investment Plans work on the same philosophy.\n\nRead more here: https://bit.ly/2ygFoM3\n\nCome be a part of #YehDiwaliSIPwali"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3263",
+    "likeCount": "18",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

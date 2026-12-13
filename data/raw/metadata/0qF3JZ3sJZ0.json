@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#video",
+  "etag": "g206Y2TU1MRsEe3azchZjZlimbw",
+  "id": "0qF3JZ3sJZ0",
+  "snippet": {
+    "publishedAt": "2020-08-13T13:34:18Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund Video KYC - Tutorial for Online KYC Registrations",
+    "description": "Get KYC verified from the comfort and safety of your home.\nWatch the above video to understand the various steps involved in the ICICI Prudential Video KYC process.\nYou can get your eKYC registration done through different digital devices such as a laptop, mobile, etc.\n\nConvenience and paperless identity verification is now just a few steps away!\nKnow More:https://bit.ly/2PZOc16",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/0qF3JZ3sJZ0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/0qF3JZ3sJZ0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/0qF3JZ3sJZ0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Video KYC KYC Mutual Fund Investments ICICI Prudential Investment Grow Money KYC Online KYC"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund Video KYC - Tutorial for Online KYC Registrations",
+      "description": "Get KYC verified from the comfort and safety of your home.\nWatch the above video to understand the various steps involved in the ICICI Prudential Video KYC process.\nYou can get your eKYC registration done through different digital devices such as a laptop, mobile, etc.\n\nConvenience and paperless identity verification is now just a few steps away!\nKnow More:https://bit.ly/2PZOc16"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "13210",
+    "likeCount": "123",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

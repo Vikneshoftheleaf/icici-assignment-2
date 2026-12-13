@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "eC-Zk7R2Hor38rkv_tACaiWLlrw",
+  "id": "LFxeBkdGydE",
+  "snippet": {
+    "publishedAt": "2022-02-08T11:53:52Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are Exchange Traded Funds? | ICICI Prudential Mutual Fund",
+    "description": "Exchange Traded Funds or ETFs invests in a basket of assets (bonds, stocks, gold bars, etc.) that reflects the composition of the underlying market index. These funds trade like stocks on an exchange and investors can easily buy or sell their units at any given point of time throughout the trading day on the stock market. \nAn ETF is represented by a ticker symbol on the stock exchange and its intraday price is easily available to investors who wish to buy or sell their units. To take advantage of this liquidity, an investor would require a Demat (dematerialised) account. Managing these funds too is cost-friendly as there is less daily churn of assets and the investing style is also passive. For these reasons and more, ETFs tend to be favoured by investors and have recently been gaining popularity with investors in India. \nWatch the video to understand what ETFs are and their benefits. #ETFSimplified In our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds. Stay tuned for more such educational videos. \n\nKnow More here: https://bit.ly/2HVOaHo \n\nETF Playlist Link: https://bit.ly/etf-playlist \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/LFxeBkdGydE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/LFxeBkdGydE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/LFxeBkdGydE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/LFxeBkdGydE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/LFxeBkdGydE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are Exchange Traded Funds? | ICICI Prudential Mutual Fund",
+      "description": "Exchange Traded Funds or ETFs invests in a basket of assets (bonds, stocks, gold bars, etc.) that reflects the composition of the underlying market index. These funds trade like stocks on an exchange and investors can easily buy or sell their units at any given point of time throughout the trading day on the stock market. \nAn ETF is represented by a ticker symbol on the stock exchange and its intraday price is easily available to investors who wish to buy or sell their units. To take advantage of this liquidity, an investor would require a Demat (dematerialised) account. Managing these funds too is cost-friendly as there is less daily churn of assets and the investing style is also passive. For these reasons and more, ETFs tend to be favoured by investors and have recently been gaining popularity with investors in India. \nWatch the video to understand what ETFs are and their benefits. #ETFSimplified In our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds. Stay tuned for more such educational videos. \n\nKnow More here: https://bit.ly/2HVOaHo \n\nETF Playlist Link: https://bit.ly/etf-playlist \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT35S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "173822",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

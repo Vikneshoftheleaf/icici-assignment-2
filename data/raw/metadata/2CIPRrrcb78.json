@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "XWQgHmqLVdAEClmNvnj0Qe0mPnI",
+  "id": "2CIPRrrcb78",
+  "snippet": {
+    "publishedAt": "2020-12-04T09:30:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Fund With Benefits - ICICI Prudential Multicap Fund",
+    "description": "ICICI Prudential Multicap Fund is a diversified equity scheme which proposes to invest in a mix of large, mid and small cap stocks. The scheme aims to derive benefit from pickup in domestic demand owing to economic recovery.  \nKnow More: https://bit.ly/multicap-fund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/2CIPRrrcb78/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/2CIPRrrcb78/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/2CIPRrrcb78/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/2CIPRrrcb78/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/2CIPRrrcb78/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Fund With Benefits - ICICI Prudential Multicap Fund",
+      "description": "ICICI Prudential Multicap Fund is a diversified equity scheme which proposes to invest in a mix of large, mid and small cap stocks. The scheme aims to derive benefit from pickup in domestic demand owing to economic recovery.  \nKnow More: https://bit.ly/multicap-fund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1182",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

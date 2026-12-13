@@ -1,0 +1,82 @@
+{
+  "kind": "youtube#video",
+  "etag": "0TeB1V55KNhE6WaTzibSvgGoKqg",
+  "id": "XBs05xhACSU",
+  "snippet": {
+    "publishedAt": "2023-11-02T13:19:53Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Tracking Error | ICICI Prudential Mutual Fund | #FundlyTalks",
+    "description": "What is tracking error in index funds and ETFs? Learn how tracking error works, how to calculate it, and why lower tracking error matters. #TrackingError #IndexFunds #ETFs #MutualFunds #ICICIPrudentialMF\n\n📌 About This Video:\nWhen investing in passive funds like Index Funds or ETFs, matching the benchmark index return is the primary goal. But why do fund returns slightly differ from the benchmark? In this episode of #FundlyTalks, we demystify Tracking Error using a simple analogy.\n\nLearn how tracking error is calculated, what causes deviation from the benchmark index, and why selecting a fund with lower tracking error is crucial for passive investors.\n\n🔍 What You Will Learn:\n• What is tracking error in passive mutual funds and ETFs?\n• The simple GPS & route analogy (Ram vs. Shyam)\n• Why a lower tracking error indicates better benchmark replication\n• How tracking error is computed using standard deviation of daily return differences\n• Key factors causing tracking error (cash drag, expense ratio, rebalancing)\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction: What is Tracking Error?\n00:11 – Formal Definition of Tracking Error\n00:23 – GPS Analogy: Ram vs. Shyam's Journey\n00:49 – Passive Investments & Benchmark Index Tracking\n00:58 – Why Choose Schemes with Lower Tracking Error?\n01:20 – How is Tracking Error Calculated?\n01:36 – Summary & Key Takeaways\n01:45 – Outro & Mandatory Disclaimer\n\n#ICICIPrudentialMutualFund #FundlyTalks #BenchmarkIndex #TrackingError #LowvsHigh #Investment #MutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/XBs05xhACSU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/XBs05xhACSU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/XBs05xhACSU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/XBs05xhACSU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/XBs05xhACSU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "what is tracking error",
+      "tracking error explained",
+      "tracking error in index funds",
+      "tracking error in etf",
+      "how to calculate tracking error",
+      "tracking error mutual funds",
+      "passive investing",
+      "index fund vs etf",
+      "benchmark index returns",
+      "icici prudential mutual fund",
+      "tracking difference vs tracking error",
+      "low tracking error index funds",
+      "passive funds india",
+      "standard deviation tracking error",
+      "mutual fund basics",
+      "investing for beginners",
+      "share market investing",
+      "index funds india"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "What is Tracking Error | ICICI Prudential Mutual Fund | #FundlyTalks",
+      "description": "What is tracking error in index funds and ETFs? Learn how tracking error works, how to calculate it, and why lower tracking error matters. #TrackingError #IndexFunds #ETFs #MutualFunds #ICICIPrudentialMF\n\n📌 About This Video:\nWhen investing in passive funds like Index Funds or ETFs, matching the benchmark index return is the primary goal. But why do fund returns slightly differ from the benchmark? In this episode of #FundlyTalks, we demystify Tracking Error using a simple analogy.\n\nLearn how tracking error is calculated, what causes deviation from the benchmark index, and why selecting a fund with lower tracking error is crucial for passive investors.\n\n🔍 What You Will Learn:\n• What is tracking error in passive mutual funds and ETFs?\n• The simple GPS & route analogy (Ram vs. Shyam)\n• Why a lower tracking error indicates better benchmark replication\n• How tracking error is computed using standard deviation of daily return differences\n• Key factors causing tracking error (cash drag, expense ratio, rebalancing)\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction: What is Tracking Error?\n00:11 – Formal Definition of Tracking Error\n00:23 – GPS Analogy: Ram vs. Shyam's Journey\n00:49 – Passive Investments & Benchmark Index Tracking\n00:58 – Why Choose Schemes with Lower Tracking Error?\n01:20 – How is Tracking Error Calculated?\n01:36 – Summary & Key Takeaways\n01:45 – Outro & Mandatory Disclaimer\n\n#ICICIPrudentialMutualFund #FundlyTalks #BenchmarkIndex #TrackingError #LowvsHigh #Investment #MutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "70635",
+    "likeCount": "984",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

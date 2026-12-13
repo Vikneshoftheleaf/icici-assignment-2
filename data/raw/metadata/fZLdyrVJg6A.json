@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "B1jSS7Rn4MiEcpsK4Zv1e58k2bc",
+  "id": "fZLdyrVJg6A",
+  "snippet": {
+    "publishedAt": "2022-01-16T05:00:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Reasons to invest in ICICI Prudential Silver ETF",
+    "description": "The all new silver ETF gives investors an opportunity to not only diversify their portfolio & reduce risk but also aims to provide liquidity without worrying about the purity of the commodity.\nKnow more here: https://bit.ly/3FxjP9H\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fZLdyrVJg6A/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fZLdyrVJg6A/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fZLdyrVJg6A/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fZLdyrVJg6A/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fZLdyrVJg6A/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Reasons to invest in ICICI Prudential Silver ETF",
+      "description": "The all new silver ETF gives investors an opportunity to not only diversify their portfolio & reduce risk but also aims to provide liquidity without worrying about the purity of the commodity.\nKnow more here: https://bit.ly/3FxjP9H\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1180",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

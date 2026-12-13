@@ -1,0 +1,83 @@
+{
+  "kind": "youtube#video",
+  "etag": "J_VvMaCghCw23HEeBwDZ5L4KIP4",
+  "id": "bddaWezLT10",
+  "snippet": {
+    "publishedAt": "2026-08-31T05:28:51Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Average Maturity, Macaulay Duration and Modified Duration | Fundly Talks",
+    "description": "Welcome to Fundly Talks, where we take a deep dive into the world of finance to help you decode those perplexing mutual fund terms. In this video, we'll break down the concept of Average Maturity, Macaulay Duration and Modified Duration and explain why it's crucial for investors like you and how it impacts your financial journey. So, let's get started on this enlightening financial exploration.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FundlyTalks\n\nDo you have many questions related to mutual funds investing? Then click on the videos below to learn",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/bddaWezLT10/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/bddaWezLT10/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/bddaWezLT10/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/bddaWezLT10/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/bddaWezLT10/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "macaulay duration",
+      "modified duration",
+      "average maturity",
+      "fundly talks",
+      "icici prudential mutual fund",
+      "debt mutual fund concepts",
+      "bond duration explained",
+      "duration in mutual funds",
+      "interest rate risk debt funds",
+      "modified vs macaulay duration",
+      "debt fund metrics",
+      "bond price volatility",
+      "fixed income basics",
+      "debt fund selection",
+      "average maturity vs duration",
+      "mutual funds for beginners india",
+      "debt market concepts",
+      "mutual fund education india",
+      "understanding debt funds"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Average Maturity, Macaulay Duration and Modified Duration | Fundly Talks",
+      "description": "Welcome to Fundly Talks, where we take a deep dive into the world of finance to help you decode those perplexing mutual fund terms. In this video, we'll break down the concept of Average Maturity, Macaulay Duration and Modified Duration and explain why it's crucial for investors like you and how it impacts your financial journey. So, let's get started on this enlightening financial exploration.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FundlyTalks\n\nDo you have many questions related to mutual funds investing? Then click on the videos below to learn"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M7S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "703",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

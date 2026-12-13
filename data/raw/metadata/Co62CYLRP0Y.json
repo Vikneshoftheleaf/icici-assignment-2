@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "4XaRVoyo7zH10cydckdzAfrbnoM",
+  "id": "Co62CYLRP0Y",
+  "snippet": {
+    "publishedAt": "2024-07-04T04:07:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Discover ICICI Prudential Energy Opportunities Fund - Mr. S. Naren, ED & CIO, ICICI Prudential AMC",
+    "description": "India's growth story heavily depends on energy, thinks Mr. S. Naren, ED & CIO, ICICI Prudential AMC, and we couldn't agree more. Watch this video to learn from him, how ICICI Prudential Energy Opportunities Fund aims to tap into the growing opportunities in the energy sectors of India.\n\n#ICICIPrudentialMutualFund #EnergySector #NFO",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Co62CYLRP0Y/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Co62CYLRP0Y/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Co62CYLRP0Y/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Co62CYLRP0Y/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Co62CYLRP0Y/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Discover ICICI Prudential Energy Opportunities Fund - Mr. S. Naren, ED & CIO, ICICI Prudential AMC",
+      "description": "India's growth story heavily depends on energy, thinks Mr. S. Naren, ED & CIO, ICICI Prudential AMC, and we couldn't agree more. Watch this video to learn from him, how ICICI Prudential Energy Opportunities Fund aims to tap into the growing opportunities in the energy sectors of India.\n\n#ICICIPrudentialMutualFund #EnergySector #NFO"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "9171",
+    "likeCount": "137",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

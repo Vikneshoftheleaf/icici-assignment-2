@@ -1,0 +1,70 @@
+{
+  "kind": "youtube#video",
+  "etag": "Dw1uXPgPgzB_o3E4WfeghjDi0BY",
+  "id": "C4SqWS6Dmws",
+  "snippet": {
+    "publishedAt": "2018-03-05T10:01:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The impact of GST on Mutual Fund industry",
+    "description": "Markets and policy changes occur regularly, especially in a growing economy. Watch the video to know about how the implementation of GST impacts your investments and the Mutual Fund industry. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp  Mutual Fund investments are subject to market risks, read all scheme related documents carefully.\nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/C4SqWS6Dmws/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/C4SqWS6Dmws/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/C4SqWS6Dmws/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Mutual Funds",
+      "GST",
+      "SIP",
+      "Investments",
+      "icici prudential",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The impact of GST on Mutual Fund industry",
+      "description": "Markets and policy changes occur regularly, especially in a growing economy. Watch the video to know about how the implementation of GST impacts your investments and the Mutual Fund industry. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp  Mutual Fund investments are subject to market risks, read all scheme related documents carefully.\nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M29S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "888",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

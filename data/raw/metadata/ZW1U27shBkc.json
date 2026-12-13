@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Y6ApOWJTfpZ-cHYKMG1nO8Sj7Us",
+  "id": "ZW1U27shBkc",
+  "snippet": {
+    "publishedAt": "2026-07-07T13:03:55Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest Across Every Market Cap",
+    "description": "Ever wondered how some investors own pieces of companies across all market sizes—large, mid, and small cap—through a single investment approach?\n\nHere’s how it works:\nFlexi Cap strategies let you invest across 1000+ companies with different market capitalizations. This means:\n✅ Exposure to different company sizes\n✅ Not limited to one market segment\n✅ Ability to adjust allocations as markets shift\nUnderstanding how diversification works across company sizes is foundational investing knowledge.\n\n#InvestingEducation #MarketBasics #FinancialLiteracy #FlexicapFunds #ICICIPrudentialMutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZW1U27shBkc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZW1U27shBkc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZW1U27shBkc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZW1U27shBkc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZW1U27shBkc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest Across Every Market Cap",
+      "description": "Ever wondered how some investors own pieces of companies across all market sizes—large, mid, and small cap—through a single investment approach?\n\nHere’s how it works:\nFlexi Cap strategies let you invest across 1000+ companies with different market capitalizations. This means:\n✅ Exposure to different company sizes\n✅ Not limited to one market segment\n✅ Ability to adjust allocations as markets shift\nUnderstanding how diversification works across company sizes is foundational investing knowledge.\n\n#InvestingEducation #MarketBasics #FinancialLiteracy #FlexicapFunds #ICICIPrudentialMutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5244",
+    "likeCount": "21",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

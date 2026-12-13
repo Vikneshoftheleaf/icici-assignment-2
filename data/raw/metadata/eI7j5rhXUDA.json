@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "iImAFs07He8kMYE06EkhAXdc-9M",
+  "id": "eI7j5rhXUDA",
+  "snippet": {
+    "publishedAt": "2026-01-01T02:30:46Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy New Year!",
+    "description": "Step into 2026 with your goals in motion 🚀\nEvery SIP (Systematic Investment Plan), every plan brings your dreams closer to reality ✨\nHappy New Year 2026 🎉🥂\n\n#NewYear2026 #VisionBoard2026 #InvestInYourDreams #FinancialFreedom #SIPInvestment",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/eI7j5rhXUDA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/eI7j5rhXUDA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/eI7j5rhXUDA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/eI7j5rhXUDA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/eI7j5rhXUDA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy New Year!",
+      "description": "Step into 2026 with your goals in motion 🚀\nEvery SIP (Systematic Investment Plan), every plan brings your dreams closer to reality ✨\nHappy New Year 2026 🎉🥂\n\n#NewYear2026 #VisionBoard2026 #InvestInYourDreams #FinancialFreedom #SIPInvestment"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT20S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2992",
+    "likeCount": "13",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

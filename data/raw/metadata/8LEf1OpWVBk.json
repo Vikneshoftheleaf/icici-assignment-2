@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "C_T93MpBhBY6APEwaRFQGEp-noE",
+  "id": "8LEf1OpWVBk",
+  "snippet": {
+    "publishedAt": "2026-02-23T04:28:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Value Fund - Watch in Punjabi",
+    "description": "Take a dive into the world of value investing with ICICI Prudential Value Fund. A fund for the risk taker and a patient investor. Discover the bottom-up approach of the fund that selects stocks with good  potential at low values while also maintaining quality across sectors.\n\nWatch now to explore the essence of value investing!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments \n#ICICIPrudentialValueFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/8LEf1OpWVBk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/8LEf1OpWVBk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/8LEf1OpWVBk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/8LEf1OpWVBk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/8LEf1OpWVBk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Value Fund - Watch in Punjabi",
+      "description": "Take a dive into the world of value investing with ICICI Prudential Value Fund. A fund for the risk taker and a patient investor. Discover the bottom-up approach of the fund that selects stocks with good  potential at low values while also maintaining quality across sectors.\n\nWatch now to explore the essence of value investing!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments \n#ICICIPrudentialValueFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "59",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

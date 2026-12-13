@@ -1,0 +1,92 @@
+{
+  "kind": "youtube#video",
+  "etag": "ySIRz3FHdLTU1AafdYFzB5iw2g4",
+  "id": "defCwB3hlqc",
+  "snippet": {
+    "publishedAt": "2026-10-02T02:30:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Gandhi Jayanti!",
+    "description": "Some dreams take time. Some journeys take courage. This Gandhi Jayanti, let’s remember the value of patience, perseverance and staying committed to our goals.\n\n#GandhiJayanti #MahatmaGandhi #Patience #LongTermCommitment #Freedom #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/defCwB3hlqc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/defCwB3hlqc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/defCwB3hlqc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/defCwB3hlqc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/defCwB3hlqc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/defCwB3hlqc/sardefault.jpg",
+        "width": 642,
+        "height": 1141
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "icici prudential mutual fund",
+      "retirement planning",
+      "investing for beginners",
+      "money management",
+      "financial freedom",
+      "financial literacy mutual funds",
+      "financial planning",
+      "wealth creation",
+      "what is sip",
+      "investment tips",
+      "nav",
+      "icici prudential amc",
+      "sip investment",
+      "debt mutual funds",
+      "tax saving mutual funds",
+      "equity mutual funds",
+      "sip",
+      "mutual fund",
+      "mutual fund india",
+      "icici mf",
+      "hybrid funds",
+      "systematic investment plan",
+      "s naren latest interview"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Gandhi Jayanti!",
+      "description": "Some dreams take time. Some journeys take courage. This Gandhi Jayanti, let’s remember the value of patience, perseverance and staying committed to our goals.\n\n#GandhiJayanti #MahatmaGandhi #Patience #LongTermCommitment #Freedom #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT29S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1887",
+    "likeCount": "19",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

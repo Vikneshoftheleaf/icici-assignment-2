@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "2rp8vSiFAk8wr79uWYgsqoMyccg",
+  "id": "79KJKL5AMMY",
+  "snippet": {
+    "publishedAt": "2024-02-01T09:52:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI PRUDENTIAL INDIA OPPORTUNITIES FUND always on the lookout!",
+    "description": "Constantly on the lookout for opportunities? Then don't forget to add this fund  Scheme to your watchlist. ICICI Prudential India Opportunities Fund keeps looking for the good opportunity to invest in the market.\n\nWatch the full video to understand the nature of the fund.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialIndiaOpporutnitiesFund #Investments #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/79KJKL5AMMY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/79KJKL5AMMY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/79KJKL5AMMY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/79KJKL5AMMY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/79KJKL5AMMY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI PRUDENTIAL INDIA OPPORTUNITIES FUND always on the lookout!",
+      "description": "Constantly on the lookout for opportunities? Then don't forget to add this fund  Scheme to your watchlist. ICICI Prudential India Opportunities Fund keeps looking for the good opportunity to invest in the market.\n\nWatch the full video to understand the nature of the fund.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialIndiaOpporutnitiesFund #Investments #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1775",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

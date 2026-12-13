@@ -1,0 +1,82 @@
+{
+  "kind": "youtube#video",
+  "etag": "NlRlshmK3oTmVlYpB_DiqC1vFkc",
+  "id": "Uj71hvxOvT4",
+  "snippet": {
+    "publishedAt": "2017-11-12T19:31:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "(Hindi) ICICI Prudential Mutual Fund's BHARAT 22 ETF",
+    "description": "22 stocks | 6 core sectors | 4 simple steps | 1 investment - Aim to make the most of an opportunity to own jewels of Corporate India at a discount of 5%. ICICI Prudential Mutual Fund's BHARAT 22 ETF Additional Offering opens and closes on Feb 14, 2019. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Uj71hvxOvT4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Uj71hvxOvT4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Uj71hvxOvT4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Uj71hvxOvT4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Uj71hvxOvT4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "BHARAT 22 ETF",
+      "ETF",
+      "exchange traded funds",
+      "ICICI Prudential",
+      "mutual funds",
+      "iWIN ETFs",
+      "ICICI Prudential ETFs",
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "(Hindi) ICICI Prudential Mutual Fund's BHARAT 22 ETF",
+      "description": "22 stocks | 6 core sectors | 4 simple steps | 1 investment - Aim to make the most of an opportunity to own jewels of Corporate India at a discount of 5%. ICICI Prudential Mutual Fund's BHARAT 22 ETF Additional Offering opens and closes on Feb 14, 2019. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    },
+    "defaultAudioLanguage": "hi"
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "10778",
+    "likeCount": "69",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

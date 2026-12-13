@@ -1,0 +1,61 @@
+{
+  "kind": "youtube#video",
+  "etag": "rcN27czNaRE98w5hkRCJV1D8VOA",
+  "id": "7byHyiSVukQ",
+  "snippet": {
+    "publishedAt": "2018-04-03T12:18:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Everything you need to know about the ICICI Prudential Bharat Consumption Fund - Series 1",
+    "description": "",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/7byHyiSVukQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/7byHyiSVukQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/7byHyiSVukQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/7byHyiSVukQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/7byHyiSVukQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Everything you need to know about the ICICI Prudential Bharat Consumption Fund - Series 1",
+      "description": ""
+    }
+  },
+  "contentDetails": {
+    "duration": "PT11M47S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1249",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

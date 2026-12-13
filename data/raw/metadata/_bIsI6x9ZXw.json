@@ -1,0 +1,82 @@
+{
+  "kind": "youtube#video",
+  "etag": "XHJZb8GcArV0-_CKDTnrEg9p_NA",
+  "id": "_bIsI6x9ZXw",
+  "snippet": {
+    "publishedAt": "2023-10-06T13:32:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Understanding Assets Under Management (AUM) | #FundlyTalks",
+    "description": "Learn what is AUM (Assets Under Management) in mutual funds, how it works, and why it matters for your investment portfolio in this quick guide from ICICI Prudential Mutual Fund.\n\nConfused by financial jargon? In this episode of #FundlyTalks, we break down Assets Under Management (AUM) into simple, everyday concepts. \n\n📌 What You’ll Learn in This Video:\n• What is AUM in Mutual Funds?\n• The role of Asset Management Companies (AMCs) and fund managers\n• How market movements and investor inflows affect total AUM\n• Why AUM shouldn't be the only factor when choosing a mutual fund scheme \n\n⏱️ Timestamps:\n00:00 - Introduction: What is AUM? \n00:16 - The Piggy Bank Analogy (AMC & AUM Explained) \n00:39 - Role of the Fund Manager \n00:48 - Factors That Make AUM Fluctuate \n01:11 - Why AUM Isn't the Only Factor \n01:18 - Outro & Disclaimer\n\nDeMystiFund – Breaking down the myths surrounding mutual funds: https://youtube.com/playlist?list=PLjGzvZb2anmrXdZMUJYYHTF044_EAxGBB&feature=shared\n\nFundly Talks - Simplify all those complicated mutual fund terms in fun way: https://youtube.com/playlist?list=PLjGzvZb2anmqwK4nusV8F4-0xKVF9VhJ4&feature=shared\n\nMutual Fund Basics for Beginners: https://youtube.com/playlist?list=PLjGzvZb2anmqMF_c0SZNHRALpNEsH8LcS&si=bORemHrB6gtLQcjG \n\nThe Evolving Investor's Mutual Fund Guide: https://youtube.com/playlist?list=PLjGzvZb2anmokLQnyKwTlx43erjDcQWPp&si=cRQs0Ce2tM3MpJap",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_bIsI6x9ZXw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_bIsI6x9ZXw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_bIsI6x9ZXw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_bIsI6x9ZXw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_bIsI6x9ZXw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "what is aum in mutual funds",
+      "assets under management explained",
+      "mutual fund basics for beginners",
+      "how mutual funds work",
+      "asset management company amc",
+      "mutual fund investing india",
+      "role of fund manager",
+      "understanding aum",
+      "how to choose mutual funds",
+      "mutual fund terms explained",
+      "beginner guide to mutual funds",
+      "icici prudential mutual fund",
+      "investment education",
+      "financial literacy india",
+      "fundly talks",
+      "asset management explained",
+      "assets under management",
+      "what is aum"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "Understanding Assets Under Management (AUM) | #FundlyTalks",
+      "description": "Learn what is AUM (Assets Under Management) in mutual funds, how it works, and why it matters for your investment portfolio in this quick guide from ICICI Prudential Mutual Fund.\n\nConfused by financial jargon? In this episode of #FundlyTalks, we break down Assets Under Management (AUM) into simple, everyday concepts. \n\n📌 What You’ll Learn in This Video:\n• What is AUM in Mutual Funds?\n• The role of Asset Management Companies (AMCs) and fund managers\n• How market movements and investor inflows affect total AUM\n• Why AUM shouldn't be the only factor when choosing a mutual fund scheme \n\n⏱️ Timestamps:\n00:00 - Introduction: What is AUM? \n00:16 - The Piggy Bank Analogy (AMC & AUM Explained) \n00:39 - Role of the Fund Manager \n00:48 - Factors That Make AUM Fluctuate \n01:11 - Why AUM Isn't the Only Factor \n01:18 - Outro & Disclaimer\n\nDeMystiFund – Breaking down the myths surrounding mutual funds: https://youtube.com/playlist?list=PLjGzvZb2anmrXdZMUJYYHTF044_EAxGBB&feature=shared\n\nFundly Talks - Simplify all those complicated mutual fund terms in fun way: https://youtube.com/playlist?list=PLjGzvZb2anmqwK4nusV8F4-0xKVF9VhJ4&feature=shared\n\nMutual Fund Basics for Beginners: https://youtube.com/playlist?list=PLjGzvZb2anmqMF_c0SZNHRALpNEsH8LcS&si=bORemHrB6gtLQcjG \n\nThe Evolving Investor's Mutual Fund Guide: https://youtube.com/playlist?list=PLjGzvZb2anmokLQnyKwTlx43erjDcQWPp&si=cRQs0Ce2tM3MpJap"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "86339",
+    "likeCount": "766",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

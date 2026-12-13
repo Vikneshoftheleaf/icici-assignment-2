@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "rQHxBQYWN_fUaxMuz0j5XEGPc5g",
+  "id": "LQ-dJZG1ejI",
+  "snippet": {
+    "publishedAt": "2025-08-03T02:30:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Friendship Day!",
+    "description": "Happy FriendSIP Day!\nA Systematic Investment Plan is steady, reliable, and shows up no matter what, through every market high and low.\nIt doesn’t chase trends. It builds trust, one step at a time.\nSend this to the friends who’ve done exactly the same for you. 💛\n\n#ICICIPrudentialMutualFund #HappyFriendshipDay #FriendSIP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/LQ-dJZG1ejI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/LQ-dJZG1ejI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/LQ-dJZG1ejI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/LQ-dJZG1ejI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/LQ-dJZG1ejI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Friendship Day!",
+      "description": "Happy FriendSIP Day!\nA Systematic Investment Plan is steady, reliable, and shows up no matter what, through every market high and low.\nIt doesn’t chase trends. It builds trust, one step at a time.\nSend this to the friends who’ve done exactly the same for you. 💛\n\n#ICICIPrudentialMutualFund #HappyFriendshipDay #FriendSIP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4313",
+    "likeCount": "22",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

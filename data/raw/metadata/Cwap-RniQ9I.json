@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "F-XwfO3EjmoWV7AIUDGsRXJhqpQ",
+  "id": "Cwap-RniQ9I",
+  "snippet": {
+    "publishedAt": "2023-09-21T06:12:37Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Nifty 50? | ETF World | ICICI Prudential Mutual Fund",
+    "description": "A perfect way to start investing safely would be investing in ETFs. The Nifty 50 ETF Schemes bring the advantage of investing in the best 50 companies on the index and the convenience of ETFs together for our investors. Explore how you can make the best of it and watch the full video to learn!\n\n#ICICIPrudentialMutualFund #LongTerm #ETFWorld #ETF #Investment #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Cwap-RniQ9I/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Cwap-RniQ9I/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Cwap-RniQ9I/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Cwap-RniQ9I/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Cwap-RniQ9I/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Nifty 50? | ETF World | ICICI Prudential Mutual Fund",
+      "description": "A perfect way to start investing safely would be investing in ETFs. The Nifty 50 ETF Schemes bring the advantage of investing in the best 50 companies on the index and the convenience of ETFs together for our investors. Explore how you can make the best of it and watch the full video to learn!\n\n#ICICIPrudentialMutualFund #LongTerm #ETFWorld #ETF #Investment #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M22S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2407",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

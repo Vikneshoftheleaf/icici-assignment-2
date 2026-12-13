@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "BCG-nEgLr6BWT9ozmEAYL9sAGb4",
+  "id": "QpAOe-J7bII",
+  "snippet": {
+    "publishedAt": "2023-07-10T10:30:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is an ELSS? - Watch in Malayalam | ICICI Prudential Mutual Fund",
+    "description": "Invest karna hai aur tax bhi bachana hai? ELSS comes to the rescue! Equity Linked Savings Schemes not only help you save on taxes but also have a short lock-in period. Not only that, ELSS gives you long term wealth creation potential as well! \n\nLearn more about it here http://bit.ly/3DSMqZ0\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFundCorner #ELSS #TaxSaving",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/QpAOe-J7bII/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/QpAOe-J7bII/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/QpAOe-J7bII/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/QpAOe-J7bII/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/QpAOe-J7bII/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is an ELSS? - Watch in Malayalam | ICICI Prudential Mutual Fund",
+      "description": "Invest karna hai aur tax bhi bachana hai? ELSS comes to the rescue! Equity Linked Savings Schemes not only help you save on taxes but also have a short lock-in period. Not only that, ELSS gives you long term wealth creation potential as well! \n\nLearn more about it here http://bit.ly/3DSMqZ0\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFundCorner #ELSS #TaxSaving"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "67809",
+    "likeCount": "197",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

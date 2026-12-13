@@ -1,0 +1,73 @@
+{
+  "kind": "youtube#video",
+  "etag": "c0oLzNQQAGLEbKt-6D86e1cwuoo",
+  "id": "SIvipF-kdIE",
+  "snippet": {
+    "publishedAt": "2022-02-17T03:30:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Add 12 of the largest names in Indian Banking Sector to your portfolio.",
+    "description": "ICICI Prudential Nifty Bank Index Fund- a scheme that invests in the constituents of the Nifty Bank Index.The reasons for a prospective growth in the Indian Banking Sector could be -  increase in working population, innovative banking services and much more. Watch the video to know more.\nGet to know about the scheme here - https://bit.ly/33qnKYS\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/SIvipF-kdIE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/SIvipF-kdIE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/SIvipF-kdIE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/SIvipF-kdIE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/SIvipF-kdIE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#NFO",
+      "#NewFundOffer",
+      "#Index",
+      "#BankIndex",
+      "#Banking",
+      "#Bankingsector",
+      "#Opportunity",
+      "#InvestmentOption",
+      "#InvestmentOpportunity"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Add 12 of the largest names in Indian Banking Sector to your portfolio.",
+      "description": "ICICI Prudential Nifty Bank Index Fund- a scheme that invests in the constituents of the Nifty Bank Index.The reasons for a prospective growth in the Indian Banking Sector could be -  increase in working population, innovative banking services and much more. Watch the video to know more.\nGet to know about the scheme here - https://bit.ly/33qnKYS\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "401",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

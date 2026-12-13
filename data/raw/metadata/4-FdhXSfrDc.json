@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "qvP7KijVuuIvWnIEP64ZKHM3CVA",
+  "id": "4-FdhXSfrDc",
+  "snippet": {
+    "publishedAt": "2025-02-15T04:04:36Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Expert's outlook on investment - Mr. S. Naren, ED & CIO, ICICI Prudential AMC",
+    "description": "As we say goodbye to 2024 and step into 2025 with renewed hope, let’s gain valuable investment insights from the master himself— Mr. S. Naren, ED & CIO, ICICI Prudential AMC . He calls the past year a 'year of two halves,' highlighting India’s stellar performance amid global challenges. In this video, Mr. Naren shares key investment tips, from choosing large-cap stocks to smart diversification strategies—insights every investor should consider for the road ahead. Watch now to make informed investment decisions in 2025!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/4-FdhXSfrDc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/4-FdhXSfrDc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/4-FdhXSfrDc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/4-FdhXSfrDc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/4-FdhXSfrDc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Expert's outlook on investment - Mr. S. Naren, ED & CIO, ICICI Prudential AMC",
+      "description": "As we say goodbye to 2024 and step into 2025 with renewed hope, let’s gain valuable investment insights from the master himself— Mr. S. Naren, ED & CIO, ICICI Prudential AMC . He calls the past year a 'year of two halves,' highlighting India’s stellar performance amid global challenges. In this video, Mr. Naren shares key investment tips, from choosing large-cap stocks to smart diversification strategies—insights every investor should consider for the road ahead. Watch now to make informed investment decisions in 2025!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "10543",
+    "likeCount": "135",
+    "favoriteCount": "0",
+    "commentCount": "9"
+  }
+}

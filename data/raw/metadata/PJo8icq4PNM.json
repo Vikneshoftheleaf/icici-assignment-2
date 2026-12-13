@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "sSoUzN_oDIzb0s-YHRvMhUHUODc",
+  "id": "PJo8icq4PNM",
+  "snippet": {
+    "publishedAt": "2022-03-30T10:43:07Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#TarakkiTalks presents the launch of ICICI Prudential Housing Opportunities Fund NFO",
+    "description": "#TarakkiTalks presents the launch of ICICI Prudential Housing Opportunities Fund NFO",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/PJo8icq4PNM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/PJo8icq4PNM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/PJo8icq4PNM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/PJo8icq4PNM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/PJo8icq4PNM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#TarakkiTalks presents the launch of ICICI Prudential Housing Opportunities Fund NFO",
+      "description": "#TarakkiTalks presents the launch of ICICI Prudential Housing Opportunities Fund NFO"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT12M46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "926",
+    "likeCount": "25",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

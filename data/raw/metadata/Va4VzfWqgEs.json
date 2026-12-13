@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "1Vyym2RXtjJobFoQG88iWV8toTg",
+  "id": "Va4VzfWqgEs",
+  "snippet": {
+    "publishedAt": "2022-03-17T05:07:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Housing Opportunities Fund",
+    "description": "Add this essential of life to your growing portfolio! Invest in the ICICI Prudential Housing Opportunities Fund and take advantage of the growing housing theme in India. NFO closes on 11th April, 2022.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Va4VzfWqgEs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Va4VzfWqgEs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Va4VzfWqgEs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Va4VzfWqgEs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Va4VzfWqgEs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Housing Opportunities Fund",
+      "description": "Add this essential of life to your growing portfolio! Invest in the ICICI Prudential Housing Opportunities Fund and take advantage of the growing housing theme in India. NFO closes on 11th April, 2022."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT20S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "6997",
+    "likeCount": "91",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

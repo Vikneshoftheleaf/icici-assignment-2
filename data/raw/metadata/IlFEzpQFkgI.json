@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "OwPUT7WYrsMFLi7GUYZDW3eHL0w",
+  "id": "IlFEzpQFkgI",
+  "snippet": {
+    "publishedAt": "2026-07-18T10:30:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What Is a Minimum Variance Fund? Is It Right for You? | Ft. Mr. Aatur Shah | Fund Manager Series",
+    "description": "Curious about Minimum Variance Funds and who they're meant for? 📊\n\nIn this episode of the Fund Manager Series, Mr. Aatur Shah, Fund Manager at ICICI Prudential AMC, joins host Kushal Lodha to explain how Minimum Variance Funds aim to reduce investment risk while maintaining equity exposure, making them a potential starting point for first-time equity investors. \n\n🎥 Click the link here to watch the full video! https://bit.ly/4vFopgj\n\n#FinancialPlanningIndia #FundManagerSeries #ICICIPrudentialMutualFund #MinimumVariance #EquityInvesting #SIP #MutualFunds #InvestSmart #MutualFundsIndia #WealthCreationIndia #FundManagerInsights #SmartInvestingIndia #ICICIPrudentialAMC",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/IlFEzpQFkgI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/IlFEzpQFkgI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/IlFEzpQFkgI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/IlFEzpQFkgI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/IlFEzpQFkgI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What Is a Minimum Variance Fund? Is It Right for You? | Ft. Mr. Aatur Shah | Fund Manager Series",
+      "description": "Curious about Minimum Variance Funds and who they're meant for? 📊\n\nIn this episode of the Fund Manager Series, Mr. Aatur Shah, Fund Manager at ICICI Prudential AMC, joins host Kushal Lodha to explain how Minimum Variance Funds aim to reduce investment risk while maintaining equity exposure, making them a potential starting point for first-time equity investors. \n\n🎥 Click the link here to watch the full video! https://bit.ly/4vFopgj\n\n#FinancialPlanningIndia #FundManagerSeries #ICICIPrudentialMutualFund #MinimumVariance #EquityInvesting #SIP #MutualFunds #InvestSmart #MutualFundsIndia #WealthCreationIndia #FundManagerInsights #SmartInvestingIndia #ICICIPrudentialAMC"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT52S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3198",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

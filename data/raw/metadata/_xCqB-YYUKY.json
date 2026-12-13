@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "o1iw_gTT83Yx4oCwXXMVLyp6_K4",
+  "id": "_xCqB-YYUKY",
+  "snippet": {
+    "publishedAt": "2022-04-06T15:37:41Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Grow with India's housing theme | ICICI Prudential Housing Opportunities Fund",
+    "description": "The Indian housing theme is poised for growth. Tap into this amazing opportunity and ride the housing theme wave to create a stellar portfolio. Invest in the ICICI Prudential Housing Opportunities Fund. NFO closes: 11th April, 2022. \n\nKnow more here - https://bit.ly/3NPhXhZ \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_xCqB-YYUKY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_xCqB-YYUKY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_xCqB-YYUKY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_xCqB-YYUKY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_xCqB-YYUKY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Grow with India's housing theme | ICICI Prudential Housing Opportunities Fund",
+      "description": "The Indian housing theme is poised for growth. Tap into this amazing opportunity and ride the housing theme wave to create a stellar portfolio. Invest in the ICICI Prudential Housing Opportunities Fund. NFO closes: 11th April, 2022. \n\nKnow more here - https://bit.ly/3NPhXhZ \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT25S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2119899",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "youtube#video",
+  "etag": "GT22PI6J3C9EE5h2zBZbenNffpM",
+  "id": "Dbexp3zvlpM",
+  "snippet": {
+    "publishedAt": "2017-11-14T12:08:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Own Jewels of Corporate India that seek to provide Growth and Stability",
+    "description": "Own Jewels of Corporate India that seek to provide Growth and Stability. IPRUEDGE presents Chintan Haria, enlightening you on ICICI Prudential Mutual Fund's BHARAT 22 ETF.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Dbexp3zvlpM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Dbexp3zvlpM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Dbexp3zvlpM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Dbexp3zvlpM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Dbexp3zvlpM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Own Jewels of Corporate India that seek to provide Growth and Stability",
+      "description": "Own Jewels of Corporate India that seek to provide Growth and Stability. IPRUEDGE presents Chintan Haria, enlightening you on ICICI Prudential Mutual Fund's BHARAT 22 ETF."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT6M12S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1102",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

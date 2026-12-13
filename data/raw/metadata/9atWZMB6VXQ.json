@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "zuZS1cgOZGCWGJt3M2Bix0QPjb0",
+  "id": "9atWZMB6VXQ",
+  "snippet": {
+    "publishedAt": "2022-03-30T11:54:52Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Expert Speak with Mr. Anand Sharma|ICICI Prudential Housing Opportunities Fund| ICICI Prudential AMC",
+    "description": "Mr.Anand Sharma, Senior Investment Analyst at ICICI Prudential AMC explains to us how the housing theme has grown in the last two years on this edition of Expert Speak. Watch the video to know more about the ICICI Prudential Housing Opportunities NFO which closes on 11th April, 2022!\n\nKnow more here: https://bit.ly/3DpcZUj\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/9atWZMB6VXQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/9atWZMB6VXQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/9atWZMB6VXQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/9atWZMB6VXQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/9atWZMB6VXQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Expert Speak with Mr. Anand Sharma|ICICI Prudential Housing Opportunities Fund| ICICI Prudential AMC",
+      "description": "Mr.Anand Sharma, Senior Investment Analyst at ICICI Prudential AMC explains to us how the housing theme has grown in the last two years on this edition of Expert Speak. Watch the video to know more about the ICICI Prudential Housing Opportunities NFO which closes on 11th April, 2022!\n\nKnow more here: https://bit.ly/3DpcZUj\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M23S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "661",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

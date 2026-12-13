@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "NfQ0eCpYIwJPzxgn_FUJrcMChLw",
+  "id": "jxMlPFtmzZA",
+  "snippet": {
+    "publishedAt": "2024-07-16T12:13:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund | How to Register on ICICI PRU MF Website for New Investor",
+    "description": "Welcome to ICICI Prudential Mutual Fund's #WatcHow Series. In this video, we walk our new investors through the process of registering an account with ICICI Prudential Mutual Fund. Learn the step-by-step instructions to create your account and start your investment journey seamlessly.\n\nStay tuned till the end for tips to ensure a smooth registration process. If you found this video helpful, please like, share, and subscribe to our channel for more valuable financial insights and tutorials!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #MutualFundRegistration\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jxMlPFtmzZA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jxMlPFtmzZA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jxMlPFtmzZA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jxMlPFtmzZA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jxMlPFtmzZA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund | How to Register on ICICI PRU MF Website for New Investor",
+      "description": "Welcome to ICICI Prudential Mutual Fund's #WatcHow Series. In this video, we walk our new investors through the process of registering an account with ICICI Prudential Mutual Fund. Learn the step-by-step instructions to create your account and start your investment journey seamlessly.\n\nStay tuned till the end for tips to ensure a smooth registration process. If you found this video helpful, please like, share, and subscribe to our channel for more valuable financial insights and tutorials!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #MutualFundRegistration\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "38364",
+    "likeCount": "260",
+    "favoriteCount": "0",
+    "commentCount": "7"
+  }
+}

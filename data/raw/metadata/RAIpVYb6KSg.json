@@ -1,0 +1,91 @@
+{
+  "kind": "youtube#video",
+  "etag": "3WQSwoWUIM8n6TFSJEmjMDt0fGA",
+  "id": "RAIpVYb6KSg",
+  "snippet": {
+    "publishedAt": "2023-01-18T12:20:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are Market Caps? #MutualFundCorner | ICICI Prudential Mutual Fund",
+    "description": "\"Companies are typically categorized into large cap, mid cap, and small cap based on market capitalization - calculated by multiplying the current share price by the total number of shares. This video explains what market cap means and why it matters for your investments.\n  \n  Come join our community, follow us on:\n  Facebook: https://bit.ly/2H8D15G\n  Instagram: https://bit.ly/2IRKQ05\n  Twitter: https://bit.ly/2HpGQmM\n  Quora: https://bit.ly/37jCAQy\n  LinkedIn: https://bit.ly/2IKzxqc\n  \n  #MarketCaps #MutualFundCorner #ICICIPrudentialMutualFund #Investments #MutualFund #FinShorts\"",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/RAIpVYb6KSg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/RAIpVYb6KSg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/RAIpVYb6KSg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/RAIpVYb6KSg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/RAIpVYb6KSg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "market cap",
+      "what is market cap",
+      "icici prudential mutual fund",
+      "large cap",
+      "mid cap",
+      "small cap",
+      "icici prudential mf",
+      "market capitalization",
+      "investing basics",
+      "mutual fund corner",
+      "icici mutual fund",
+      "equity funds",
+      "stock market basics",
+      "market cap meaning",
+      "icici pru mutual fund",
+      "large cap funds",
+      "mid cap funds",
+      "small cap funds",
+      "market segments",
+      "investment strategy",
+      "financial planning",
+      "stock categories",
+      "company size",
+      "investor education",
+      "mutual fund types",
+      "icici pru mf",
+      "icici mf"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are Market Caps? #MutualFundCorner | ICICI Prudential Mutual Fund",
+      "description": "\"Companies are typically categorized into large cap, mid cap, and small cap based on market capitalization - calculated by multiplying the current share price by the total number of shares. This video explains what market cap means and why it matters for your investments.\n  \n  Come join our community, follow us on:\n  Facebook: https://bit.ly/2H8D15G\n  Instagram: https://bit.ly/2IRKQ05\n  Twitter: https://bit.ly/2HpGQmM\n  Quora: https://bit.ly/37jCAQy\n  LinkedIn: https://bit.ly/2IKzxqc\n  \n  #MarketCaps #MutualFundCorner #ICICIPrudentialMutualFund #Investments #MutualFund #FinShorts\""
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M5S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "391990",
+    "likeCount": "1342",
+    "favoriteCount": "0",
+    "commentCount": "32"
+  }
+}

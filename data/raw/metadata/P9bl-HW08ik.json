@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "Mf6yqYD16U3Mozr9IEOKkJSUF1k",
+  "id": "P9bl-HW08ik",
+  "snippet": {
+    "publishedAt": "2026-09-22T11:28:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "How Flexi Cap Funds Adapt Across Market Caps",
+    "description": "Markets keep evolving, and so do opportunities. Our Flexi Cap Funds are built with the flexibility to navigate across Large, Mid and Small Cap stocks, allowing our fund managers to adapt the portfolio based on where they see potential opportunities.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/P9bl-HW08ik/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/P9bl-HW08ik/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/P9bl-HW08ik/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/P9bl-HW08ik/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/P9bl-HW08ik/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/P9bl-HW08ik/sardefault.jpg",
+        "width": 941,
+        "height": 1672
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "How Flexi Cap Funds Adapt Across Market Caps",
+      "description": "Markets keep evolving, and so do opportunities. Our Flexi Cap Funds are built with the flexibility to navigate across Large, Mid and Small Cap stocks, allowing our fund managers to adapt the portfolio based on where they see potential opportunities.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "603",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

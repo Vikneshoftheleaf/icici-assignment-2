@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "xFVTppYxtai7pXV5MBfHfVSFgUw",
+  "id": "O1OqAtoQzSE",
+  "snippet": {
+    "publishedAt": "2025-11-27T04:39:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Growth Engine Your Portfolio Needs- ICICI Prudential Nifty Midcap 150 IndexFund-Watch In Bengali",
+    "description": "Get a quick overview of the ICICI Prudential NIFTY Mid-Cap 150 Index Fund — a simple way to invest in India’s emerging mid-cap segment through a single fund.\nThis video explains how the scheme tracks the NIFTY Mid-Cap 150 Index, its key benefits, investor suitability, and the recommended investment horizon.\nA structured approach to participating in the growth potential of India’s mid-sized companies.\n\n#ICICIPrudentialETF #ETF #Midcap",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/O1OqAtoQzSE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/O1OqAtoQzSE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/O1OqAtoQzSE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/O1OqAtoQzSE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/O1OqAtoQzSE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Growth Engine Your Portfolio Needs- ICICI Prudential Nifty Midcap 150 IndexFund-Watch In Bengali",
+      "description": "Get a quick overview of the ICICI Prudential NIFTY Mid-Cap 150 Index Fund — a simple way to invest in India’s emerging mid-cap segment through a single fund.\nThis video explains how the scheme tracks the NIFTY Mid-Cap 150 Index, its key benefits, investor suitability, and the recommended investment horizon.\nA structured approach to participating in the growth potential of India’s mid-sized companies.\n\n#ICICIPrudentialETF #ETF #Midcap"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "116",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

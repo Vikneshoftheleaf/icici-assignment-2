@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "KKpP21u2qn3JLxXff05Mq8yQQVI",
+  "id": "4U7qCPAOyO4",
+  "snippet": {
+    "publishedAt": "2025-01-31T04:30:03Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Episode 12: The Rise of Women in Investing: Stories of Empowerment",
+    "description": "For generations, societal norms held women back from taking charge of their finances. But history tells a different story. From Madame Clicquot to modern-day trailblazers, women have always had the power to create wealth and drive change. In this final episode of Finance Flashback Season 2, we explore inspiring stories of women who broke barriers and take a closer look at how modern tools like mutual funds can help women take charge of their financial futures. Empowerment begins with financial independence—watch now to learn how you can start your journey. \n\n#FinanceFlashback #financepodcast #womeninvestors #investingtips #investing #mutualfunds #financetips #investingforwomen #financeforwomen #finance #podcast",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/4U7qCPAOyO4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/4U7qCPAOyO4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/4U7qCPAOyO4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/4U7qCPAOyO4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/4U7qCPAOyO4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Episode 12: The Rise of Women in Investing: Stories of Empowerment",
+      "description": "For generations, societal norms held women back from taking charge of their finances. But history tells a different story. From Madame Clicquot to modern-day trailblazers, women have always had the power to create wealth and drive change. In this final episode of Finance Flashback Season 2, we explore inspiring stories of women who broke barriers and take a closer look at how modern tools like mutual funds can help women take charge of their financial futures. Empowerment begins with financial independence—watch now to learn how you can start your journey. \n\n#FinanceFlashback #financepodcast #womeninvestors #investingtips #investing #mutualfunds #financetips #investingforwomen #financeforwomen #finance #podcast"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT6M55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3808",
+    "likeCount": "70",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

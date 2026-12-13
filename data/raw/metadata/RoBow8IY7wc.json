@@ -1,0 +1,87 @@
+{
+  "kind": "youtube#video",
+  "etag": "aqv3oqhicLWtQ2vn-D8KkOkENGE",
+  "id": "RoBow8IY7wc",
+  "snippet": {
+    "publishedAt": "2018-02-08T12:58:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ELSS Superstar",
+    "description": "Why just stop at tax savings when you have the option of having a superstar in your life who contributes towards not only tax saving, but also potential wealth creation. Now don’t let taxes hold you hostage and adopt to the smart way of investing. \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/RoBow8IY7wc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/RoBow8IY7wc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/RoBow8IY7wc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/RoBow8IY7wc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/RoBow8IY7wc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ELSS",
+      "Best ELSS",
+      "What is ELSS",
+      "Tax Saving Mutual Fund",
+      "SIP Investment",
+      "Equity Linked Saving Schemes",
+      "Best SIP Plan for 2017",
+      "Best Tax Saving Plan for 2017",
+      "Systematic Investment Plan",
+      "SIP Investment Plans",
+      "Sip Mutual Fund",
+      "Tax Planning",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ELSS Superstar",
+      "description": "Why just stop at tax savings when you have the option of having a superstar in your life who contributes towards not only tax saving, but also potential wealth creation. Now don’t let taxes hold you hostage and adopt to the smart way of investing. \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "16214",
+    "likeCount": "56",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

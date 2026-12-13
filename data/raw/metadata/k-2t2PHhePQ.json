@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "YU4__wptizwCPA7dFZA8w-HDa14",
+  "id": "k-2t2PHhePQ",
+  "snippet": {
+    "publishedAt": "2020-03-11T12:38:42Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Multicap Fund - Think Like a Cricket Team Captain",
+    "description": "Applying a cricket team selection strategy for investing? Why not! \n\nBecause just like a cricket team, you could benefit from a mix of small, medium and large cap companies, with ICICI Prudential Multicap Fund. Watch the video to know more. \n\nFollow the link to read more - https://beta.icicipruamc.com/our-funds/equity-funds/multicap-fund\n\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/k-2t2PHhePQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/k-2t2PHhePQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/k-2t2PHhePQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/k-2t2PHhePQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/k-2t2PHhePQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Multicap Fund - Think Like a Cricket Team Captain",
+      "description": "Applying a cricket team selection strategy for investing? Why not! \n\nBecause just like a cricket team, you could benefit from a mix of small, medium and large cap companies, with ICICI Prudential Multicap Fund. Watch the video to know more. \n\nFollow the link to read more - https://beta.icicipruamc.com/our-funds/equity-funds/multicap-fund\n\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "410",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "xh5aAmvOvuKUSghGJa5-W0GYtp0",
+  "id": "ZgCRJ9oQfNc",
+  "snippet": {
+    "publishedAt": "2023-06-06T14:09:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Build your dreams with ICICI Prudential Freedom SIP| ICICI Prudential MutualFund",
+    "description": "Whether you want a stress-free retirement or you plan to buy your own house, it all starts with the first step - investing. Invest in ICICI Prudential Freedom SIP and start building your dreams today!\n\nTo know more, click here: https://bit.ly/3iEoUYa\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FreedomSIP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZgCRJ9oQfNc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZgCRJ9oQfNc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZgCRJ9oQfNc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZgCRJ9oQfNc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZgCRJ9oQfNc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Build your dreams with ICICI Prudential Freedom SIP| ICICI Prudential MutualFund",
+      "description": "Whether you want a stress-free retirement or you plan to buy your own house, it all starts with the first step - investing. Invest in ICICI Prudential Freedom SIP and start building your dreams today!\n\nTo know more, click here: https://bit.ly/3iEoUYa\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FreedomSIP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "148638",
+    "likeCount": "196",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

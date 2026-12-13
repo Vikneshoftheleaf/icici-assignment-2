@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "0TD5c2hxq8sPOuaGIFl1X0uVBk8",
+  "id": "sgeT9hgflgA",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:17:42Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Equity & Debt Fund - Watch in Telugu | ICICI Prudential Mutual Fund",
+    "description": "Aim to strike a balance between equity and debt with ICICI Prudential Equity & Debt Fund. Watch the video to know more about the hybrid scheme.\n\n#ICICIPrudentialMutualFund #Equity #Debt #Equity&Debt #Investment #Hybrid #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/sgeT9hgflgA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/sgeT9hgflgA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/sgeT9hgflgA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/sgeT9hgflgA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/sgeT9hgflgA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Equity & Debt Fund - Watch in Telugu | ICICI Prudential Mutual Fund",
+      "description": "Aim to strike a balance between equity and debt with ICICI Prudential Equity & Debt Fund. Watch the video to know more about the hybrid scheme.\n\n#ICICIPrudentialMutualFund #Equity #Debt #Equity&Debt #Investment #Hybrid #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "149",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

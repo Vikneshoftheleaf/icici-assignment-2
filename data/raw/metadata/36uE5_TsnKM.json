@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "_uBqOvnEG2sViOOE-ocL-otI9K8",
+  "id": "36uE5_TsnKM",
+  "snippet": {
+    "publishedAt": "2026-09-23T06:30:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "One Fund. Multiple Market-Cap Opportunities.",
+    "description": "Why choose between Large Cap, Mid Cap and Small Cap when one fund can invest across all three? 📈\n\nFlexi Cap Funds give fund managers the flexibility to allocate across market-cap segments based on where they see potential opportunities, in line with the scheme’s objective and investment strategy.\n\n**One fund. Multiple market-cap opportunities. Greater flexibility.**\n\nExplore Flexi Cap Funds and understand how they work.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/36uE5_TsnKM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/36uE5_TsnKM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/36uE5_TsnKM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/36uE5_TsnKM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/36uE5_TsnKM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/36uE5_TsnKM/sardefault.jpg",
+        "width": 720,
+        "height": 1280
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "One Fund. Multiple Market-Cap Opportunities.",
+      "description": "Why choose between Large Cap, Mid Cap and Small Cap when one fund can invest across all three? 📈\n\nFlexi Cap Funds give fund managers the flexibility to allocate across market-cap segments based on where they see potential opportunities, in line with the scheme’s objective and investment strategy.\n\n**One fund. Multiple market-cap opportunities. Greater flexibility.**\n\nExplore Flexi Cap Funds and understand how they work.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "33562",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

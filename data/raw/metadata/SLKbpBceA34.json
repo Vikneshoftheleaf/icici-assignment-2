@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "qoiOQEmuHQvcpJKcIAX6_SpZs4g",
+  "id": "SLKbpBceA34",
+  "snippet": {
+    "publishedAt": "2020-03-11T12:39:15Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Bluechip Fund – Make big companies work for you",
+    "description": "Badi badi companies ke saath badhne ka mauka!\n\nAn opportunity to grow with BIG Companies \n\nWatch the video to understand how investing in Bluechips can help you benefit from the growth of the big corporations in India. \n\nFollow the link to read more - https://beta.icicipruamc.com/our-funds/equity-funds/bluechip-fund\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/SLKbpBceA34/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/SLKbpBceA34/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/SLKbpBceA34/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/SLKbpBceA34/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/SLKbpBceA34/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Bluechip Fund – Make big companies work for you",
+      "description": "Badi badi companies ke saath badhne ka mauka!\n\nAn opportunity to grow with BIG Companies \n\nWatch the video to understand how investing in Bluechips can help you benefit from the growth of the big corporations in India. \n\nFollow the link to read more - https://beta.icicipruamc.com/our-funds/equity-funds/bluechip-fund\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "603",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

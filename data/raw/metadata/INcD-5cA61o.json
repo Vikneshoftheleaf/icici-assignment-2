@@ -1,0 +1,82 @@
+{
+  "kind": "youtube#video",
+  "etag": "oAnuQLUOweWr4ybUDM44QB-Sr5g",
+  "id": "INcD-5cA61o",
+  "snippet": {
+    "publishedAt": "2023-12-28T10:45:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Sharpe Ratio? | ICICI Prudential Mutual Fund | Fundly Talks",
+    "description": "What is Sharpe Ratio in mutual funds? Learn how Sharpe Ratio measures risk-adjusted returns, how to calculate it, and pick better funds. #SharpeRatio #MutualFunds #Investing #RiskAdjustedReturn #ICICIPrudentialMF\n\n📌 About This Video:\nHigher returns don’t always mean a better investment if they come with excessive risk. In this episode of #FundlyTalks, we demystify the Sharpe Ratio—one of the most effective tools for evaluating risk-adjusted returns.\n\nLearn what the Sharpe Ratio is, how it balances return against risk (volatility), how to calculate it step-by-step with practical examples, and how to use it when reading mutual fund fact sheets to compare schemes.\n\n🔍 What You Will Learn:\n• What is the Sharpe Ratio and why do returns alone not tell the whole story?\n• Understanding the 3 key components: Portfolio Return, Risk-Free Rate, and Standard Deviation\n• Step-by-step calculation of Sharpe Ratio with practical examples (Investment A vs Investment B)\n• High vs Low Sharpe Ratio: What it tells you about fund efficiency\n• How to find and analyze Sharpe Ratio in mutual fund fact sheets\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction to Fundly Talks: What is Sharpe Ratio?\n00:15 – High Returns vs. Risk Involved\n00:33 – Understanding Risk-Adjusted Returns & Sharpe Ratio\n00:43 – Key Components: Portfolio Return, Risk-Free Rate & Standard Deviation\n01:01 – Sharpe Ratio Formula & Calculation Example (Investment A vs. B)\n01:40 – Interpreting Sharpe Ratio: What Does a Higher Ratio Mean?\n02:02 – Finding Sharpe Ratio in AMC Factsheets\n02:14 – Summary & Conclusion\n02:20 – Outro & Mandatory Disclaimer",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/INcD-5cA61o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/INcD-5cA61o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/INcD-5cA61o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/INcD-5cA61o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/INcD-5cA61o/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "sharpe ratio explained",
+      "sharpe ratio in mutual funds",
+      "risk adjusted return",
+      "how to calculate sharpe ratio",
+      "sharpe ratio formula",
+      "mutual fund risk ratios",
+      "fundly talks",
+      "icici prudential mutual fund",
+      "high sharpe ratio meaning",
+      "standard deviation and sharpe ratio",
+      "mutual fund fact sheet analysis",
+      "investing for beginners",
+      "mutual fund comparison",
+      "stock market risk metrics",
+      "personal finance india",
+      "best mutual funds selection",
+      "what is sharpe ratio",
+      "mutual fund return analysis"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "What is Sharpe Ratio? | ICICI Prudential Mutual Fund | Fundly Talks",
+      "description": "What is Sharpe Ratio in mutual funds? Learn how Sharpe Ratio measures risk-adjusted returns, how to calculate it, and pick better funds. #SharpeRatio #MutualFunds #Investing #RiskAdjustedReturn #ICICIPrudentialMF\n\n📌 About This Video:\nHigher returns don’t always mean a better investment if they come with excessive risk. In this episode of #FundlyTalks, we demystify the Sharpe Ratio—one of the most effective tools for evaluating risk-adjusted returns.\n\nLearn what the Sharpe Ratio is, how it balances return against risk (volatility), how to calculate it step-by-step with practical examples, and how to use it when reading mutual fund fact sheets to compare schemes.\n\n🔍 What You Will Learn:\n• What is the Sharpe Ratio and why do returns alone not tell the whole story?\n• Understanding the 3 key components: Portfolio Return, Risk-Free Rate, and Standard Deviation\n• Step-by-step calculation of Sharpe Ratio with practical examples (Investment A vs Investment B)\n• High vs Low Sharpe Ratio: What it tells you about fund efficiency\n• How to find and analyze Sharpe Ratio in mutual fund fact sheets\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction to Fundly Talks: What is Sharpe Ratio?\n00:15 – High Returns vs. Risk Involved\n00:33 – Understanding Risk-Adjusted Returns & Sharpe Ratio\n00:43 – Key Components: Portfolio Return, Risk-Free Rate & Standard Deviation\n01:01 – Sharpe Ratio Formula & Calculation Example (Investment A vs. B)\n01:40 – Interpreting Sharpe Ratio: What Does a Higher Ratio Mean?\n02:02 – Finding Sharpe Ratio in AMC Factsheets\n02:14 – Summary & Conclusion\n02:20 – Outro & Mandatory Disclaimer"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "66404",
+    "likeCount": "833",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

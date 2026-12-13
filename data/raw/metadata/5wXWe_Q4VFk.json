@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "On33W5HsOfGirXppgArQAgd7fB4",
+  "id": "5wXWe_Q4VFk",
+  "snippet": {
+    "publishedAt": "2026-04-06T12:16:41Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Fixed Income Outlook | April 2026",
+    "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Outlook on Fixed Income for April 2026. The current US-Israel conflict with Iran has impacted the passage of key commodities like oil and gas, thereby, fueling expectations of a hotter-than-expected rise in prices and higher borrowing costs. In reaction, yields have risen higher, opening up potential opportunities for investments. Learn how to position your fixed income investments with clear and actionable insights.\n\n#FixedIncome #InvestmentInsights #MarketUpdate #InflationIndia #InterestRates #FinancialPlanning #WealthManagement #MutualFundsIndia #InvestorEducation #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/5wXWe_Q4VFk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/5wXWe_Q4VFk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/5wXWe_Q4VFk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/5wXWe_Q4VFk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/5wXWe_Q4VFk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Fixed Income Outlook | April 2026",
+      "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Outlook on Fixed Income for April 2026. The current US-Israel conflict with Iran has impacted the passage of key commodities like oil and gas, thereby, fueling expectations of a hotter-than-expected rise in prices and higher borrowing costs. In reaction, yields have risen higher, opening up potential opportunities for investments. Learn how to position your fixed income investments with clear and actionable insights.\n\n#FixedIncome #InvestmentInsights #MarketUpdate #InflationIndia #InterestRates #FinancialPlanning #WealthManagement #MutualFundsIndia #InvestorEducation #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1658",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

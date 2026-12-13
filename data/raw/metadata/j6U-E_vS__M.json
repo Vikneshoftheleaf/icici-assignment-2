@@ -1,0 +1,86 @@
+{
+  "kind": "youtube#video",
+  "etag": "OelCrhucq8NetqgmsxClrWecBAg",
+  "id": "j6U-E_vS__M",
+  "snippet": {
+    "publishedAt": "2026-08-31T06:05:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Why the Information Ratio matters for your portfolio 📈 #mutualfunds #money",
+    "description": "What is Information Ratio in mutual funds? Learn how IR measures consistency, excess returns over benchmark, and tracking error. #InformationRatio #MutualFunds #Investing #ICICIPrudentialMF\n\n📌 About This Video:\nGenerating returns above the benchmark is great, but how consistently can a fund manager beat the market without taking erratic risks? In this episode of #FundlyTalks, we break down the Information Ratio (IR).\n\nUsing a simple classroom student analogy, learn what excess return is, how tracking error measures deviations from the benchmark, how the Information Ratio combines both metrics, and what a higher Information Ratio reveals when analyzing mutual fund factsheets.\n\n🔍 What You Will Learn:\n• What is the Information Ratio (IR) in mutual funds?\n• The student & class average consistency analogy\n• What is Excess Return (Fund Return − Benchmark Return)?\n• How Tracking Error measures return variability against benchmarks\n• The Information Ratio Formula: Excess Return ÷ Tracking Error\n• High vs. Low Information Ratio: Decoding fund manager consistency\n\n⏱️ Timestamps / Chapters:\n0:00 – Introduction & Welcome to Fundly Talks\n0:11 – What is Information Ratio (IR)?\n0:15 – The Two Students Analogy (Consistency vs. Unpredictability)\n0:45 – Applying the Analogy to Mutual Funds & Benchmarks\n0:54 – Excess Return Explained\n1:10 – What is Tracking Error?\n1:30 – Information Ratio Formula (Excess Return ÷ Tracking Error)\n1:45 – What a High Information Ratio Tells You\n2:08 – Key Takeaway & Summary\n2:19 – Conclusion & Call to Action\n2:32 – Disclaimer",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/j6U-E_vS__M/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/j6U-E_vS__M/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/j6U-E_vS__M/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/j6U-E_vS__M/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/j6U-E_vS__M/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/j6U-E_vS__M/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "information ratio",
+      "what is information ratio",
+      "fundly talks",
+      "icici prudential mutual fund",
+      "mutual fund ratios explained",
+      "risk adjusted returns",
+      "active return tracking error",
+      "how to calculate information ratio",
+      "evaluating mutual fund performance",
+      "mutual fund key ratios",
+      "alpha vs information ratio",
+      "portfolio performance evaluation",
+      "mutual fund metrics",
+      "smart investing strategies",
+      "mutual funds india",
+      "understanding mutual fund returns",
+      "fund manager performance metric"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "Why the Information Ratio matters for your portfolio 📈 #mutualfunds #money",
+      "description": "What is Information Ratio in mutual funds? Learn how IR measures consistency, excess returns over benchmark, and tracking error. #InformationRatio #MutualFunds #Investing #ICICIPrudentialMF\n\n📌 About This Video:\nGenerating returns above the benchmark is great, but how consistently can a fund manager beat the market without taking erratic risks? In this episode of #FundlyTalks, we break down the Information Ratio (IR).\n\nUsing a simple classroom student analogy, learn what excess return is, how tracking error measures deviations from the benchmark, how the Information Ratio combines both metrics, and what a higher Information Ratio reveals when analyzing mutual fund factsheets.\n\n🔍 What You Will Learn:\n• What is the Information Ratio (IR) in mutual funds?\n• The student & class average consistency analogy\n• What is Excess Return (Fund Return − Benchmark Return)?\n• How Tracking Error measures return variability against benchmarks\n• The Information Ratio Formula: Excess Return ÷ Tracking Error\n• High vs. Low Information Ratio: Decoding fund manager consistency\n\n⏱️ Timestamps / Chapters:\n0:00 – Introduction & Welcome to Fundly Talks\n0:11 – What is Information Ratio (IR)?\n0:15 – The Two Students Analogy (Consistency vs. Unpredictability)\n0:45 – Applying the Analogy to Mutual Funds & Benchmarks\n0:54 – Excess Return Explained\n1:10 – What is Tracking Error?\n1:30 – Information Ratio Formula (Excess Return ÷ Tracking Error)\n1:45 – What a High Information Ratio Tells You\n2:08 – Key Takeaway & Summary\n2:19 – Conclusion & Call to Action\n2:32 – Disclaimer"
+    },
+    "defaultAudioLanguage": "en-IN"
+  },
+  "contentDetails": {
+    "duration": "PT2M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1432",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

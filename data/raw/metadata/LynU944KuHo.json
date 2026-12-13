@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "USb7o4u-J_i-CFODf7emlGkhGlw",
+  "id": "LynU944KuHo",
+  "snippet": {
+    "publishedAt": "2022-03-09T07:19:45Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The role of women in building wealth | ICICI Prudential FEMVEST 2022 - Day 1",
+    "description": "With the theme of #StepOut, ICICI FEMVEST is back with its 2nd edition! In collaborative with the Mirae Asset Fund and HerMoneyTalks, ICICI Prudential talks about the role of women in building wealth.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/LynU944KuHo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/LynU944KuHo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/LynU944KuHo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The role of women in building wealth | ICICI Prudential FEMVEST 2022 - Day 1",
+      "description": "With the theme of #StepOut, ICICI FEMVEST is back with its 2nd edition! In collaborative with the Mirae Asset Fund and HerMoneyTalks, ICICI Prudential talks about the role of women in building wealth."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2H56M46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "905",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "a_B0ZRBTTrI3wA_Z_GP7o6GNXPs",
+  "id": "MKnDi4M_RJc",
+  "snippet": {
+    "publishedAt": "2025-07-07T12:30:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Welcome to Behind the Fund: Where Your Money Meets Strategy",
+    "description": "Ever wondered what really goes into managing your mutual funds? Meet Priyanka, a fund manager at ICICI Prudential Mutual Fund, as she takes you Behind the Fund, a series that reveals the story behind your portfolio.\nFrom decoding data to balancing risk and opportunity, see how fund managers build strategies for thousands of investors with different goals.\n \n#BehindTheFund #MutualFundIndia #ICICIPruMutualFund #FundManagerInsights #HowToInvest #PortfolioManagement #MutualFundInvestment #WealthCreation #LongTermInvesting #InvestSmart #PersonalFinanceIndia #SIPInvestment #IndianInvestors #FinancialPlanning #GrowYourMoney",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/MKnDi4M_RJc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/MKnDi4M_RJc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/MKnDi4M_RJc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/MKnDi4M_RJc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Welcome to Behind the Fund: Where Your Money Meets Strategy",
+      "description": "Ever wondered what really goes into managing your mutual funds? Meet Priyanka, a fund manager at ICICI Prudential Mutual Fund, as she takes you Behind the Fund, a series that reveals the story behind your portfolio.\nFrom decoding data to balancing risk and opportunity, see how fund managers build strategies for thousands of investors with different goals.\n \n#BehindTheFund #MutualFundIndia #ICICIPruMutualFund #FundManagerInsights #HowToInvest #PortfolioManagement #MutualFundInvestment #WealthCreation #LongTermInvesting #InvestSmart #PersonalFinanceIndia #SIPInvestment #IndianInvestors #FinancialPlanning #GrowYourMoney"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "881",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

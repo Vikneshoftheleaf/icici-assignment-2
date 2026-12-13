@@ -1,0 +1,64 @@
+{
+  "kind": "youtube#video",
+  "etag": "hkwxknYNP8Z7PSKXm4FPNzRG_vI",
+  "id": "30aFB1YCzKo",
+  "snippet": {
+    "publishedAt": "2020-12-04T10:05:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Presents #TarakkiTalks with Naren - Diwali Special",
+    "description": "#TarakkiTalks Diwali Special with S. Naren, ED & CIO – ICICI Prudential Mutual Fund.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/30aFB1YCzKo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/30aFB1YCzKo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/30aFB1YCzKo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Presents #TarakkiTalks with Naren - Diwali Special",
+      "description": "#TarakkiTalks Diwali Special with S. Naren, ED & CIO – ICICI Prudential Mutual Fund."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT29M17S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1210",
+    "likeCount": "31",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

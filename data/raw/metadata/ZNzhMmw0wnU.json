@@ -1,0 +1,69 @@
+{
+  "kind": "youtube#video",
+  "etag": "6zwLOMQ9tuRCTz4_jPC4re3-NMc",
+  "id": "ZNzhMmw0wnU",
+  "snippet": {
+    "publishedAt": "2020-11-19T07:56:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Funds With Benefits – ICICI Prudential Short Term Fund",
+    "description": "ICICI Prudential Short Term Fund aims to generate income through investments in a range of debt and money market instruments while maintaining the optimum balance of yield, safety and liquidity.\n\nWatch the video to know more.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZNzhMmw0wnU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZNzhMmw0wnU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZNzhMmw0wnU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZNzhMmw0wnU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZNzhMmw0wnU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#ShortTerm #",
+      "#MutualFund",
+      "#ICICIPrudential",
+      "#GrowMoney",
+      "#Invest"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Funds With Benefits – ICICI Prudential Short Term Fund",
+      "description": "ICICI Prudential Short Term Fund aims to generate income through investments in a range of debt and money market instruments while maintaining the optimum balance of yield, safety and liquidity.\n\nWatch the video to know more."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2739",
+    "likeCount": "32",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

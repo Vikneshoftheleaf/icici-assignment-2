@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "pd5nOZg5iKXWHWdnT1AKqPeCk74",
+  "id": "xNbBPk4CB-k",
+  "snippet": {
+    "publishedAt": "2025-10-15T03:53:50Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Rise of Premiumization: How India’s Consumption is Transforming",
+    "description": "Green tea is growing 3x faster than chai, SUVs have taken over the roads, and ₹1 crore homes are selling fast. India is shifting to premium consumption like never before. This video explores how lifestyle upgrades and brand choices are reshaping spending patterns across urban and rural India. Learn  why premiumization is the new normal and how it could unlock huge growth opportunities for the Indian economy and investors alike.\n\nWatch the full video to get a clear picture of this game-changing trend!\n\n#IndiaPremiumization  #ConsumerTrends #IndianEconomy #MutualFunds  #InvestmentOpportunities #LifestyleUpgrade",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xNbBPk4CB-k/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xNbBPk4CB-k/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xNbBPk4CB-k/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xNbBPk4CB-k/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xNbBPk4CB-k/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Rise of Premiumization: How India’s Consumption is Transforming",
+      "description": "Green tea is growing 3x faster than chai, SUVs have taken over the roads, and ₹1 crore homes are selling fast. India is shifting to premium consumption like never before. This video explores how lifestyle upgrades and brand choices are reshaping spending patterns across urban and rural India. Learn  why premiumization is the new normal and how it could unlock huge growth opportunities for the Indian economy and investors alike.\n\nWatch the full video to get a clear picture of this game-changing trend!\n\n#IndiaPremiumization  #ConsumerTrends #IndianEconomy #MutualFunds  #InvestmentOpportunities #LifestyleUpgrade"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "332",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

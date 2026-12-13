@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "e6BV2R0ORGv6k5rOWqoQV3hulug",
+  "id": "RHSen8WQ4mE",
+  "snippet": {
+    "publishedAt": "2026-05-05T11:27:13Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Identifying Good Quality Investments! | Ft. Mr. Ihab Dalwai | Fund Manager Series",
+    "description": "Quality isn’t a vibe, it’s visible. To identify a quality stock, you need to understand how to read a company’s ROE (Return on Equity). A high ROE signals efficiency, while a consistent ROE indicates a business built to last, with real pricing power and a strong moat. In this episode of the Fund Manager Series, Mr. Ihab Dalwai- Senior Fund Manager at ICICI Prudential AMC, discusses this with host Kushal Lodha.\n\nIf you want to start spotting winners early, watch the Fund Manager Series, tap in now: https://bit.ly/4w1v1XA\n\n#FundManagerSeries #ICICIPrudentialMultiAssetFund #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/RHSen8WQ4mE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/RHSen8WQ4mE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/RHSen8WQ4mE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/RHSen8WQ4mE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/RHSen8WQ4mE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Identifying Good Quality Investments! | Ft. Mr. Ihab Dalwai | Fund Manager Series",
+      "description": "Quality isn’t a vibe, it’s visible. To identify a quality stock, you need to understand how to read a company’s ROE (Return on Equity). A high ROE signals efficiency, while a consistent ROE indicates a business built to last, with real pricing power and a strong moat. In this episode of the Fund Manager Series, Mr. Ihab Dalwai- Senior Fund Manager at ICICI Prudential AMC, discusses this with host Kushal Lodha.\n\nIf you want to start spotting winners early, watch the Fund Manager Series, tap in now: https://bit.ly/4w1v1XA\n\n#FundManagerSeries #ICICIPrudentialMultiAssetFund #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "114285",
+    "likeCount": "144",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

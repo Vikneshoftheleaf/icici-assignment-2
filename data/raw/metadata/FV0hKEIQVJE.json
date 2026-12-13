@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "kDfYP1debPEAo7DuD1UxlLFuV0Q",
+  "id": "FV0hKEIQVJE",
+  "snippet": {
+    "publishedAt": "2025-10-16T04:14:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "India’s Growth Story & The Role of Capital Investments - Watch in Hindi",
+    "description": "भारत की अर्थव्यवस्था अब खपत-आधारित वृद्धि से निवेश-चालित वृद्धि की ओर बढ़ रही है। सरकारी पूंजी व्यय FY20 के ₹3.3 लाख करोड़ से FY24 में ₹8 लाख करोड़ से ज़्यादा हो गया है। सड़कों, रेलवे, रक्षा और डिजिटल इंफ्रास्ट्रक्चर पर यह बढ़ा निवेश दीर्घकालिक विकास की मज़बूत नींव रख रहा है।\n जानिए कैसे सरकारी और निजी निवेश मिलकर भारत की नई विकास यात्रा को गति दे रहे हैं — और कौन-कौन से सेक्टर व कंपनियां इससे सबसे ज़्यादा लाभान्वित हो सकती हैं। दीर्घकालिक निवेशकों के लिए यह एक अहम थीम हो सकता है।\nवीडियो देखें और जानें भारत के नए ग्रोथ इंजन के बारे में।\n\n#IndiaGrowth #CapitalExpenditure #Infrastructure #Investment #MutualFunds #EconomicGrowth",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/FV0hKEIQVJE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/FV0hKEIQVJE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/FV0hKEIQVJE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/FV0hKEIQVJE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/FV0hKEIQVJE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "hi",
+    "localized": {
+      "title": "India’s Growth Story & The Role of Capital Investments - Watch in Hindi",
+      "description": "भारत की अर्थव्यवस्था अब खपत-आधारित वृद्धि से निवेश-चालित वृद्धि की ओर बढ़ रही है। सरकारी पूंजी व्यय FY20 के ₹3.3 लाख करोड़ से FY24 में ₹8 लाख करोड़ से ज़्यादा हो गया है। सड़कों, रेलवे, रक्षा और डिजिटल इंफ्रास्ट्रक्चर पर यह बढ़ा निवेश दीर्घकालिक विकास की मज़बूत नींव रख रहा है।\n जानिए कैसे सरकारी और निजी निवेश मिलकर भारत की नई विकास यात्रा को गति दे रहे हैं — और कौन-कौन से सेक्टर व कंपनियां इससे सबसे ज़्यादा लाभान्वित हो सकती हैं। दीर्घकालिक निवेशकों के लिए यह एक अहम थीम हो सकता है।\nवीडियो देखें और जानें भारत के नए ग्रोथ इंजन के बारे में।\n\n#IndiaGrowth #CapitalExpenditure #Infrastructure #Investment #MutualFunds #EconomicGrowth"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M23S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "60",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

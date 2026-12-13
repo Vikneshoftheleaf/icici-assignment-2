@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "I73v7C89ukOJ1tittK03JgPOqcw",
+  "id": "O6mjBLbPOsQ",
+  "snippet": {
+    "publishedAt": "2020-11-26T09:11:50Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - Plan Your Child’s Future with Mutual Funds",
+    "description": "Children have wonderful imaginations. They have several dreams of what they want to do when they grow up.\nDo you have a plan to help them achieve these dreams? Invest in Mutual Funds for your child's future. \n#WorldInvestorWeek\n\nKnow More: https://bit.ly/SIP-SmartInvestor  \n\nInvestor Education Playlist Link: http://bit.ly/3kgWtMz\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/O6mjBLbPOsQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/O6mjBLbPOsQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/O6mjBLbPOsQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/O6mjBLbPOsQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/O6mjBLbPOsQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - Plan Your Child’s Future with Mutual Funds",
+      "description": "Children have wonderful imaginations. They have several dreams of what they want to do when they grow up.\nDo you have a plan to help them achieve these dreams? Invest in Mutual Funds for your child's future. \n#WorldInvestorWeek\n\nKnow More: https://bit.ly/SIP-SmartInvestor  \n\nInvestor Education Playlist Link: http://bit.ly/3kgWtMz\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1706",
+    "likeCount": "20",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

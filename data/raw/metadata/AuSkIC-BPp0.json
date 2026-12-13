@@ -1,0 +1,61 @@
+{
+  "kind": "youtube#video",
+  "etag": "lLDmHraNk7KtOV0y3809jg2579E",
+  "id": "AuSkIC-BPp0",
+  "snippet": {
+    "publishedAt": "2018-03-22T12:10:32Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Bharat Consumption Fund - Series 1",
+    "description": "",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/AuSkIC-BPp0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/AuSkIC-BPp0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/AuSkIC-BPp0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/AuSkIC-BPp0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/AuSkIC-BPp0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Bharat Consumption Fund - Series 1",
+      "description": ""
+    }
+  },
+  "contentDetails": {
+    "duration": "PT5M44S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1839",
+    "likeCount": "15",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

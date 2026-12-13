@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "XPKJ4ouIdPIU6uoJHYxVnwycxXw",
+  "id": "fIcN_qMJCTc",
+  "snippet": {
+    "publishedAt": "2024-10-30T11:50:31Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Episode 3 - 3 Steps to Building Your Ultimate Portfolio | Finance Flashback S2 Podcast",
+    "description": "It requires a lot of patience, precision and time to cook the perfect meal. Ensuring that the spices are balanced and the ingredients are cooked well, leads to a hearty meal. Investments work just like that. On this episode of Finance Flashback, Paritosh shares 3 key principles- Diversification, Risk Management & Time Horizon- to build a rock solid portfolio.\n\nDon’t miss out, tune in now!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fIcN_qMJCTc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fIcN_qMJCTc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fIcN_qMJCTc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fIcN_qMJCTc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fIcN_qMJCTc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Episode 3 - 3 Steps to Building Your Ultimate Portfolio | Finance Flashback S2 Podcast",
+      "description": "It requires a lot of patience, precision and time to cook the perfect meal. Ensuring that the spices are balanced and the ingredients are cooked well, leads to a hearty meal. Investments work just like that. On this episode of Finance Flashback, Paritosh shares 3 key principles- Diversification, Risk Management & Time Horizon- to build a rock solid portfolio.\n\nDon’t miss out, tune in now!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT9M31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "74899",
+    "likeCount": "135",
+    "favoriteCount": "0",
+    "commentCount": "7"
+  }
+}

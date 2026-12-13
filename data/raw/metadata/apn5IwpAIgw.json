@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Z0pKpAnNncRAU1RcyYE0ZqZXsHE",
+  "id": "apn5IwpAIgw",
+  "snippet": {
+    "publishedAt": "2023-06-27T08:01:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Our Stock Selection Process - Decoding Equity PMS & AIF",
+    "description": "We believe that good business creates wealth. We carefully curate and study potential companies, identify and evaluate prospects and come up with a good strategy to keep investments on track. With a keen eye on long term construction of portfolios, we keep the investor’s interests in focus. Here’s a tell all on our process.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialAlternateInvestments #PMS #AIF",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/apn5IwpAIgw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/apn5IwpAIgw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/apn5IwpAIgw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/apn5IwpAIgw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/apn5IwpAIgw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Our Stock Selection Process - Decoding Equity PMS & AIF",
+      "description": "We believe that good business creates wealth. We carefully curate and study potential companies, identify and evaluate prospects and come up with a good strategy to keep investments on track. With a keen eye on long term construction of portfolios, we keep the investor’s interests in focus. Here’s a tell all on our process.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialAlternateInvestments #PMS #AIF"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M56S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5488",
+    "likeCount": "70",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

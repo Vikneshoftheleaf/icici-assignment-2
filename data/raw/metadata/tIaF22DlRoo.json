@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "iNeICKp_PCqCV22JH2trMqtp2X0",
+  "id": "tIaF22DlRoo",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:18:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Bluechip Fund #FunWithFunds - Watch in Telugu | ICICI Prudential Mutual Fund",
+    "description": "Invest in the biggest companies that lead the market and aim to reap the benefit of their growth! ICICI Prudential Bluechip Fund invests in stocks of companies which are well-established, stable and have quality management. Watch the video to know more! \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #FunWithFunds #BluechipFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/tIaF22DlRoo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/tIaF22DlRoo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/tIaF22DlRoo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/tIaF22DlRoo/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/tIaF22DlRoo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Bluechip Fund #FunWithFunds - Watch in Telugu | ICICI Prudential Mutual Fund",
+      "description": "Invest in the biggest companies that lead the market and aim to reap the benefit of their growth! ICICI Prudential Bluechip Fund invests in stocks of companies which are well-established, stable and have quality management. Watch the video to know more! \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #FunWithFunds #BluechipFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "32902",
+    "likeCount": "118",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

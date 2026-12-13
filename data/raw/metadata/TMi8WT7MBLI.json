@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "6wDWRspYGBvedYHV_8iKT1V4A_g",
+  "id": "TMi8WT7MBLI",
+  "snippet": {
+    "publishedAt": "2026-03-04T02:30:22Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Holi🎨🌈💥",
+    "description": "Because long-term growth isn’t about betting on one shade,\nit’s about letting the right mix work together over time.\n\nHappy Holi🎨🌈💥\n\n#HappyHoli  #MutualFundsIndia #LongTermWealth",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/TMi8WT7MBLI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/TMi8WT7MBLI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/TMi8WT7MBLI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/TMi8WT7MBLI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/TMi8WT7MBLI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Holi🎨🌈💥",
+      "description": "Because long-term growth isn’t about betting on one shade,\nit’s about letting the right mix work together over time.\n\nHappy Holi🎨🌈💥\n\n#HappyHoli  #MutualFundsIndia #LongTermWealth"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT22S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4235",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

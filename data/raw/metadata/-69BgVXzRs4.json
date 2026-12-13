@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "sHLXEcTZF43pGJ3Ezi4Or3Rwpf8",
+  "id": "-69BgVXzRs4",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:26:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are FOFs? - Watch in Kannada | ICICI Prudential Mutual Fund | #MutualFundCorner",
+    "description": "What if there were funds that helped you invest in other funds? There are! Fund of Funds or FoFs help you achieve different investment objectives with one investment. Explore how you can begin this journey by watching this video.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #FundOfFunds #FOFs #Investments\n#MutualFundCorner",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/-69BgVXzRs4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/-69BgVXzRs4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/-69BgVXzRs4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/-69BgVXzRs4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/-69BgVXzRs4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are FOFs? - Watch in Kannada | ICICI Prudential Mutual Fund | #MutualFundCorner",
+      "description": "What if there were funds that helped you invest in other funds? There are! Fund of Funds or FoFs help you achieve different investment objectives with one investment. Explore how you can begin this journey by watching this video.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #FundOfFunds #FOFs #Investments\n#MutualFundCorner"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2143",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

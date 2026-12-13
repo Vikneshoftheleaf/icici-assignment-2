@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "AAZNfycxe6dNmNx_88bdNXaPhVg",
+  "id": "r9CeafkC4i4",
+  "snippet": {
+    "publishedAt": "2021-05-13T12:30:07Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Eid Mubarak | ICICI Prudential Mutual Fund",
+    "description": "We hope this auspicious occasion brings happiness to you and your loved ones. #EidMubarak",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/r9CeafkC4i4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/r9CeafkC4i4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/r9CeafkC4i4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/r9CeafkC4i4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/r9CeafkC4i4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Eid Mubarak | ICICI Prudential Mutual Fund",
+      "description": "We hope this auspicious occasion brings happiness to you and your loved ones. #EidMubarak"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT11S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1422",
+    "likeCount": "49",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

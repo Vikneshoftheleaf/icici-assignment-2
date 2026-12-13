@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "V6HE9o2u4tZevm8LF2Xcx4Egk4M",
+  "id": "6_5I5WEYlzk",
+  "snippet": {
+    "publishedAt": "2021-02-03T17:45:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Budget Decoded with S. Naren - ICICI Prudential Mutual Fund (FY21-22)",
+    "description": "Don’t let financial jargon's overwhelm you! \nWatch Mr. S. Naren, ED & CIO - ICICI Prudential Mutual Fund and stay up to date as he simplifies the Union Budget - FY 21-22 for you.\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/6_5I5WEYlzk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/6_5I5WEYlzk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/6_5I5WEYlzk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/6_5I5WEYlzk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/6_5I5WEYlzk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Budget Decoded with S. Naren - ICICI Prudential Mutual Fund (FY21-22)",
+      "description": "Don’t let financial jargon's overwhelm you! \nWatch Mr. S. Naren, ED & CIO - ICICI Prudential Mutual Fund and stay up to date as he simplifies the Union Budget - FY 21-22 for you.\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT35M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "34349",
+    "likeCount": "120",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

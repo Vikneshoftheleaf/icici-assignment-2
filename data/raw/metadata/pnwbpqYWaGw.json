@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "fgpDgbik4FO2WiGZouUvP3lyTVA",
+  "id": "pnwbpqYWaGw",
+  "snippet": {
+    "publishedAt": "2025-12-04T02:24:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Banking Stocks Power Play — Can Nifty Bank Potentially Transform Your Returns? - Watch In Oriya",
+    "description": "India’s banking sector is evolving rapidly and could reshape investor portfolios through structural growth and profitability. The Nifty Bank Index Fund provides focused exposure to leading banks shaping the future of Indian finance. Learn benefits, risks & strategy to invest smartly.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/pnwbpqYWaGw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/pnwbpqYWaGw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/pnwbpqYWaGw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/pnwbpqYWaGw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/pnwbpqYWaGw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Banking Stocks Power Play — Can Nifty Bank Potentially Transform Your Returns? - Watch In Oriya",
+      "description": "India’s banking sector is evolving rapidly and could reshape investor portfolios through structural growth and profitability. The Nifty Bank Index Fund provides focused exposure to leading banks shaping the future of Indian finance. Learn benefits, risks & strategy to invest smartly."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M52S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "34",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

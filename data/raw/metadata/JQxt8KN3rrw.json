@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "0_V-3EuXY96bQk2lUCOCiO-7_00",
+  "id": "JQxt8KN3rrw",
+  "snippet": {
+    "publishedAt": "2020-05-14T14:59:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "IPRUTOUCH Application | ICICI Prudential Mutual Fund",
+    "description": "Having a difficult time adapting to new ways to invest from home?\nTechnology is here to make your life trouble-free. Here's an easy guide to help you take your investments online with just 2 steps!\nDownload the #IPRUTOUCH App now: bit.ly/iprutouch\nand get access to a host of our services.\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JQxt8KN3rrw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JQxt8KN3rrw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JQxt8KN3rrw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "IPRUTOUCH Application | ICICI Prudential Mutual Fund",
+      "description": "Having a difficult time adapting to new ways to invest from home?\nTechnology is here to make your life trouble-free. Here's an easy guide to help you take your investments online with just 2 steps!\nDownload the #IPRUTOUCH App now: bit.ly/iprutouch\nand get access to a host of our services.\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "25137",
+    "likeCount": "73",
+    "favoriteCount": "0",
+    "commentCount": "11"
+  }
+}

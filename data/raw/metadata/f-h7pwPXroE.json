@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "u1y1Vzud6WYtTDz5_wAvuvY1LUA",
+  "id": "f-h7pwPXroE",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:19:54Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Understanding Risks In Debt Funds - Watch in Malayalam | ICICI Prudential Mutual Fund",
+    "description": "Learning and starting any new thing has risks, but also rewards. Learn how you can manage risks associated with Debt investments. Watch this video to stay informed and make wise investment choices.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #DebtMutualFunds #Risks",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/f-h7pwPXroE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/f-h7pwPXroE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/f-h7pwPXroE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/f-h7pwPXroE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/f-h7pwPXroE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Understanding Risks In Debt Funds - Watch in Malayalam | ICICI Prudential Mutual Fund",
+      "description": "Learning and starting any new thing has risks, but also rewards. Learn how you can manage risks associated with Debt investments. Watch this video to stay informed and make wise investment choices.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #DebtMutualFunds #Risks"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "157109",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

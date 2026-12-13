@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "YBYjPr1_t4ZbPP60RJBLyNVz7WQ",
+  "id": "m16Zng1KYC8",
+  "snippet": {
+    "publishedAt": "2022-01-08T03:30:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Expert Speaks with Mr. Chintan Haria | ICICI Prudential Nifty Auto ETF",
+    "description": "Get insights from Mr. Chintan Haria, Product development & Strategy head, ICICI Prudential AMC on the future of auto sector in India & the prospective growth opportunities that the sector has to offer from the rising demand of Indian population. Click on the link to know more - https://bit.ly/3JQ5aK9\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/m16Zng1KYC8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/m16Zng1KYC8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/m16Zng1KYC8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/m16Zng1KYC8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/m16Zng1KYC8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Expert Speaks with Mr. Chintan Haria | ICICI Prudential Nifty Auto ETF",
+      "description": "Get insights from Mr. Chintan Haria, Product development & Strategy head, ICICI Prudential AMC on the future of auto sector in India & the prospective growth opportunities that the sector has to offer from the rising demand of Indian population. Click on the link to know more - https://bit.ly/3JQ5aK9\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M49S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "797",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

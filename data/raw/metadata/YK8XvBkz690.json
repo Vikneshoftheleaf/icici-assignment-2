@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "GwHLvhusjBPfm8YpafNw1Kei3cs",
+  "id": "YK8XvBkz690",
+  "snippet": {
+    "publishedAt": "2026-04-30T10:27:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Big Update | Thematic Advantage Fund Renamed | What Changes for Investors?",
+    "description": "In this video, Mr. Chintan Haria, Principal Investment Strategy at ICICI Prudential Mutual Fund, shares an important update on the repositioning of ICICI Prudential Thematic Advantage Fund (FOF) to ICICI Prudential Aggressive Hybrid Active FOF as part of an investor-centric approach aimed at improving portfolio balance and reducing risk, with the fund now shifting from a minimum 80 percent allocation in themes and sectors to a more flexible 65 to 80 percent while introducing a 20 to 35 percent allocation to debt for better diversification, all while continuing to stay aligned with long term wealth creation goals and offering a more stable investment experience for investors. Watch the video to know more.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialThematicAdvantageFund #FOF #FundOfFunds #AggressiveHybridActiveFOF",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/YK8XvBkz690/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/YK8XvBkz690/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/YK8XvBkz690/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/YK8XvBkz690/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/YK8XvBkz690/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/YK8XvBkz690/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Big Update | Thematic Advantage Fund Renamed | What Changes for Investors?",
+      "description": "In this video, Mr. Chintan Haria, Principal Investment Strategy at ICICI Prudential Mutual Fund, shares an important update on the repositioning of ICICI Prudential Thematic Advantage Fund (FOF) to ICICI Prudential Aggressive Hybrid Active FOF as part of an investor-centric approach aimed at improving portfolio balance and reducing risk, with the fund now shifting from a minimum 80 percent allocation in themes and sectors to a more flexible 65 to 80 percent while introducing a 20 to 35 percent allocation to debt for better diversification, all while continuing to stay aligned with long term wealth creation goals and offering a more stable investment experience for investors. Watch the video to know more.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialThematicAdvantageFund #FOF #FundOfFunds #AggressiveHybridActiveFOF"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1016",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

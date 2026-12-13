@@ -1,0 +1,59 @@
+{
+  "kind": "youtube#video",
+  "etag": "TtjZQMYOap8_hexMTt8MvKsxUCE",
+  "id": "OFt_jHnhE2k",
+  "snippet": {
+    "publishedAt": "2016-03-12T10:10:57Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF-Mutual Fund Disclaimer Audio",
+    "description": "Description",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/OFt_jHnhE2k/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/OFt_jHnhE2k/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/OFt_jHnhE2k/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/OFt_jHnhE2k/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF-Mutual Fund Disclaimer Audio",
+      "description": "Description"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT6S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "31666",
+    "likeCount": "119",
+    "favoriteCount": "0",
+    "commentCount": "12"
+  }
+}

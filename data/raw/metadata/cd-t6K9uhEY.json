@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "dvejCEW4N1QqnayHSx35EBr1X2E",
+  "id": "cd-t6K9uhEY",
+  "snippet": {
+    "publishedAt": "2022-12-30T14:24:53Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What Will Follow The Year Of The Indian Investor? | Annual Outlook 2023",
+    "description": "Despite high valuations the Indian investor has found great pockets to put their faith in, it is likely to get more interesting in the coming year! Especially with and SIP on your portfolio. To know more, click here: https://www.icicipruamc.com/resolutions-jo-tike\n\n#ICICIPrudentialMutualFund #HappySIPYear #SIP #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/cd-t6K9uhEY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/cd-t6K9uhEY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/cd-t6K9uhEY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/cd-t6K9uhEY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/cd-t6K9uhEY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What Will Follow The Year Of The Indian Investor? | Annual Outlook 2023",
+      "description": "Despite high valuations the Indian investor has found great pockets to put their faith in, it is likely to get more interesting in the coming year! Especially with and SIP on your portfolio. To know more, click here: https://www.icicipruamc.com/resolutions-jo-tike\n\n#ICICIPrudentialMutualFund #HappySIPYear #SIP #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "23560",
+    "likeCount": "285",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "pnYRugu6m4MzAPVQp08AMfxmYGk",
+  "id": "DyppAmV4Ylw",
+  "snippet": {
+    "publishedAt": "2020-02-28T12:12:59Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "दि एसआईपी होप सोंग",
+    "description": "हे आहे एक रॅप, तुम्हाला स्मार्टपणे गुंतवणूक करण्यासाठी आणि आपले आर्थिक ध्येय साध्य करण्यासाठी प्रेरित करणारे. हे अगदी साधे असू द्या. आता जास्त विचार कशाला, सुरूवात करा काही स्मार्ट करायला, एसआईपी करायला! एसआईपी च्या माध्यमातून केलेली गुंतवणूक तुम्हाला आपली स्वप्नं साकारायला कशी मदत करेल ते जाणून घ्या - http://bit.ly/SIP-Hop\n\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DyppAmV4Ylw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DyppAmV4Ylw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DyppAmV4Ylw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DyppAmV4Ylw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/DyppAmV4Ylw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "mr",
+    "localized": {
+      "title": "दि एसआईपी होप सोंग",
+      "description": "हे आहे एक रॅप, तुम्हाला स्मार्टपणे गुंतवणूक करण्यासाठी आणि आपले आर्थिक ध्येय साध्य करण्यासाठी प्रेरित करणारे. हे अगदी साधे असू द्या. आता जास्त विचार कशाला, सुरूवात करा काही स्मार्ट करायला, एसआईपी करायला! एसआईपी च्या माध्यमातून केलेली गुंतवणूक तुम्हाला आपली स्वप्नं साकारायला कशी मदत करेल ते जाणून घ्या - http://bit.ly/SIP-Hop\n\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "506821",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

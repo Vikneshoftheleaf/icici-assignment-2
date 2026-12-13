@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "NQCtg70D85Z8IXdO8krZ5-TX_lE",
+  "id": "tRZ-KNL-Ie8",
+  "snippet": {
+    "publishedAt": "2021-12-29T03:30:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Don’t let investment decisions weigh you down | ICICI Prudential Passive Multi-Asset Fund of Funds",
+    "description": "Not knowing where to put your money, when or how can often affect your confidence as an investor. Whether timing the entry to market, which asset class to buy or more, let go of your doubts with the ICICI Prudential Passive Multi-Asset Fund of Funds that aims to grow your wealth in the long term. Watch the video & click on the link to know more!\n\nLink: https://bit.ly/3qzEuEr \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/tRZ-KNL-Ie8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/tRZ-KNL-Ie8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/tRZ-KNL-Ie8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/tRZ-KNL-Ie8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/tRZ-KNL-Ie8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Don’t let investment decisions weigh you down | ICICI Prudential Passive Multi-Asset Fund of Funds",
+      "description": "Not knowing where to put your money, when or how can often affect your confidence as an investor. Whether timing the entry to market, which asset class to buy or more, let go of your doubts with the ICICI Prudential Passive Multi-Asset Fund of Funds that aims to grow your wealth in the long term. Watch the video & click on the link to know more!\n\nLink: https://bit.ly/3qzEuEr \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1433",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

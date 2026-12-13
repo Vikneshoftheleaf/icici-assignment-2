@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "7x54wVGNANtsJqEB3XCeuegNbM0",
+  "id": "1fqE8vgbE1E",
+  "snippet": {
+    "publishedAt": "2024-07-03T12:18:32Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Business Cycle Fund explained  I ICICI Prudential Mutual Fund",
+    "description": "In a dynamic market shaped by evolving economic cycles, adjusting your portfolio frequently to align with the mood of the market can be challenging.\n \nDiscover how ICICI Prudential Business Cycle Fund adapts to the changing market condition and invests in stocks positioned for growth based on seasonal trends. Watch our video to learn more!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialBusinessCycleFund #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/1fqE8vgbE1E/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/1fqE8vgbE1E/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/1fqE8vgbE1E/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/1fqE8vgbE1E/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/1fqE8vgbE1E/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Business Cycle Fund explained  I ICICI Prudential Mutual Fund",
+      "description": "In a dynamic market shaped by evolving economic cycles, adjusting your portfolio frequently to align with the mood of the market can be challenging.\n \nDiscover how ICICI Prudential Business Cycle Fund adapts to the changing market condition and invests in stocks positioned for growth based on seasonal trends. Watch our video to learn more!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialBusinessCycleFund #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1358",
+    "likeCount": "13",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

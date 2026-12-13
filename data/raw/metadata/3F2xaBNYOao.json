@@ -1,0 +1,84 @@
+{
+  "kind": "youtube#video",
+  "etag": "sfDx81Z3cOuoB6lJAznBmO2XpzI",
+  "id": "3F2xaBNYOao",
+  "snippet": {
+    "publishedAt": "2015-11-02T14:14:18Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF-How Mutual Funds manage Market Volatility?",
+    "description": "Volatility is a statistical measure of the tendency of a market or security to rise or fall sharply within a short period of time. During volatile times, novice investors begin to question their investment strategies and pull out of the market altogether and wait on the sidelines until it seems safe to dive back in. Seasoned experts would advise that it is important to maintain a long-term horizon and ignore the short-term fluctuations.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3F2xaBNYOao/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3F2xaBNYOao/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3F2xaBNYOao/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3F2xaBNYOao/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3F2xaBNYOao/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#longTerm",
+      "#MutualFunds",
+      "#Funds",
+      "#MarketVolatility",
+      "#Volatility",
+      "#Buy",
+      "#Sell",
+      "#Equity",
+      "#Market",
+      "Business",
+      "Finance (Industry)",
+      "Mutual Fund (Industry)",
+      "Stock",
+      "Trading",
+      "Aim",
+      "Growth",
+      "ExpertAdvise",
+      "Advise",
+      "Economy",
+      "Analysis",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF-How Mutual Funds manage Market Volatility?",
+      "description": "Volatility is a statistical measure of the tendency of a market or security to rise or fall sharply within a short period of time. During volatile times, novice investors begin to question their investment strategies and pull out of the market altogether and wait on the sidelines until it seems safe to dive back in. Seasoned experts would advise that it is important to maintain a long-term horizon and ignore the short-term fluctuations."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT9M49S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "947",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "WiGL8_XHdnsFvCCcChoQ64NfRbI",
+  "id": "lpn2LP-kcxM",
+  "snippet": {
+    "publishedAt": "2020-09-22T06:37:33Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential ESG Fund NFO",
+    "description": "ICICI Prudential ESG Fund aims to follow a sustainable investing approach.\nWatch to know why socially responsible investing is important.\nKnow More: https://www.icicipruamc.com/product-landing/icici-prudential-esg-fund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/lpn2LP-kcxM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/lpn2LP-kcxM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/lpn2LP-kcxM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/lpn2LP-kcxM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential ESG Fund NFO",
+      "description": "ICICI Prudential ESG Fund aims to follow a sustainable investing approach.\nWatch to know why socially responsible investing is important.\nKnow More: https://www.icicipruamc.com/product-landing/icici-prudential-esg-fund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M7S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1070",
+    "likeCount": "17",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

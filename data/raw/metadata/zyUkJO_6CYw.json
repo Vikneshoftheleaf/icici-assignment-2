@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "-axBlfTF78-8fkpGijevOhphToo",
+  "id": "zyUkJO_6CYw",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:21:14Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is TER? | - Watch in Malayalam | ICICI Prudential Mutual Fund | #MutualFundCorner",
+    "description": "If you’re looking to improve your investment game, it’s time to get familiar with TER or Total Expense Ratio. Watch the video now to\nknow more!\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #TER #TotalExpenseRatio #Investments #MutualFunds #MutualFundCorner",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zyUkJO_6CYw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zyUkJO_6CYw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zyUkJO_6CYw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zyUkJO_6CYw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zyUkJO_6CYw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is TER? | - Watch in Malayalam | ICICI Prudential Mutual Fund | #MutualFundCorner",
+      "description": "If you’re looking to improve your investment game, it’s time to get familiar with TER or Total Expense Ratio. Watch the video now to\nknow more!\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #TER #TotalExpenseRatio #Investments #MutualFunds #MutualFundCorner"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M13S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "52150",
+    "likeCount": "134",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

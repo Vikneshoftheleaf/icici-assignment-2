@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZuNeB-4FtLFE4sptFbWCiUKaeXs",
+  "id": "YXQSqhB_XmY",
+  "snippet": {
+    "publishedAt": "2026-06-26T10:30:27Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "How promoters maximise their returns? | Ft. Mr. Lalit Kumar | Fund Manager Series",
+    "description": "Promoters often buy when markets are at their weakest and sell when optimism is at its highest. What does this reveal about market cycles?\nHear Mr. Lalit Kumar, Senior Fund Manager, MF Equity at ICICI Prudential Mutual Fund, explains to host Kushal Lodha how markets move like a pendulum and what promoter activity can tell investors.\n🎥Click the link here, to watch the full video - https://bit.ly/4xOcmPO \n\n#WealthCreationIndia #FinancialPlanning #MultiCapFund #MidCapFund #CommodityInvesting #InvestmentStrategy #WealthCreation #MutualFunds #LongTermInvesting #EquityInvesting #PersonalFinance #StockMarketIndia #PortfolioManagement #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/YXQSqhB_XmY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/YXQSqhB_XmY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/YXQSqhB_XmY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/YXQSqhB_XmY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/YXQSqhB_XmY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "How promoters maximise their returns? | Ft. Mr. Lalit Kumar | Fund Manager Series",
+      "description": "Promoters often buy when markets are at their weakest and sell when optimism is at its highest. What does this reveal about market cycles?\nHear Mr. Lalit Kumar, Senior Fund Manager, MF Equity at ICICI Prudential Mutual Fund, explains to host Kushal Lodha how markets move like a pendulum and what promoter activity can tell investors.\n🎥Click the link here, to watch the full video - https://bit.ly/4xOcmPO \n\n#WealthCreationIndia #FinancialPlanning #MultiCapFund #MidCapFund #CommodityInvesting #InvestmentStrategy #WealthCreation #MutualFunds #LongTermInvesting #EquityInvesting #PersonalFinance #StockMarketIndia #PortfolioManagement #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "84801",
+    "likeCount": "133",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

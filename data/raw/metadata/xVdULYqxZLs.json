@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "r0Mn54vh4x9vTweue2lZZhL-sm4",
+  "id": "xVdULYqxZLs",
+  "snippet": {
+    "publishedAt": "2024-03-22T04:30:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Beta Ratio? | ICICI Prudential Mutual Fund | Fundly Talks",
+    "description": "Ever stuck with questions like, what if this scheme hits the rock bottom? Or what if this one reaches a new high? While investing such questions are common but there's a ratio that can help you navigate better.\n\nA Beta Ratio helps you understand the volatility of the scheme by comparing it with its respective benchmark index.\n\nUnderstand how you can make use of this ration in your investments by watching the entire video.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #BetaRatio",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xVdULYqxZLs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xVdULYqxZLs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xVdULYqxZLs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xVdULYqxZLs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xVdULYqxZLs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Beta Ratio? | ICICI Prudential Mutual Fund | Fundly Talks",
+      "description": "Ever stuck with questions like, what if this scheme hits the rock bottom? Or what if this one reaches a new high? While investing such questions are common but there's a ratio that can help you navigate better.\n\nA Beta Ratio helps you understand the volatility of the scheme by comparing it with its respective benchmark index.\n\nUnderstand how you can make use of this ration in your investments by watching the entire video.\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #BetaRatio"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1489",
+    "likeCount": "19",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

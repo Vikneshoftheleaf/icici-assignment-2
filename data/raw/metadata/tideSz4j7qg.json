@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "U93wUr2p466-za93wOopJ4v63bA",
+  "id": "tideSz4j7qg",
+  "snippet": {
+    "publishedAt": "2024-01-12T12:43:45Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Welcome to Finance Flashback!",
+    "description": "Welcome to Finance Flashback, presented by ICICI Prudential Mutual Fund. Join our host Varun Duggirala in this journey as he explores the intricate world of financial management. Delve into timeless stories from history that not only shaped the past but also offer invaluable lessons for navigating the complexities of money in the present. From investment journeys to mastering the art of saving, Varun takes you on a journey through historical narratives, drawing parallels with the contemporary financial landscape. Discover how your hard-earned money can not only be worked for, but how it can also work for you, gaining insights that will empower you to tackle your financial burdens with clarity and confidence. \n\nFollow us on social media:\nInstagram: [ https://www.instagram.com/iciciprumf/ ]\nFacebook: [ https://www.facebook.com/iciciprumf ]\nX (Twitter): [ https://twitter.com/ICICIPruMF ]\nLinkedIn: [ https://www.linkedin.com/company/icici-prudential-amc-ltd/ ]\n\nFollow our host Varun Duggirala on social media:\nInstagram: [ https://www.instagram.com/varunduggi/ ]  \nX (Twitter): [ https://twitter.com/varunduggi ]  \n\nFollow IVM Podcasts on social media:\nInstagram: [ https://www.instagram.com/ivmpodcasts/ ]\nX (Twitter): [ https://twitter.com/IVMPodcasts ]  \nLinkedIn: [ https://www.linkedin.com/company/ivmpodcasts/ ]",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/tideSz4j7qg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/tideSz4j7qg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/tideSz4j7qg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/tideSz4j7qg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/tideSz4j7qg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Welcome to Finance Flashback!",
+      "description": "Welcome to Finance Flashback, presented by ICICI Prudential Mutual Fund. Join our host Varun Duggirala in this journey as he explores the intricate world of financial management. Delve into timeless stories from history that not only shaped the past but also offer invaluable lessons for navigating the complexities of money in the present. From investment journeys to mastering the art of saving, Varun takes you on a journey through historical narratives, drawing parallels with the contemporary financial landscape. Discover how your hard-earned money can not only be worked for, but how it can also work for you, gaining insights that will empower you to tackle your financial burdens with clarity and confidence. \n\nFollow us on social media:\nInstagram: [ https://www.instagram.com/iciciprumf/ ]\nFacebook: [ https://www.facebook.com/iciciprumf ]\nX (Twitter): [ https://twitter.com/ICICIPruMF ]\nLinkedIn: [ https://www.linkedin.com/company/icici-prudential-amc-ltd/ ]\n\nFollow our host Varun Duggirala on social media:\nInstagram: [ https://www.instagram.com/varunduggi/ ]  \nX (Twitter): [ https://twitter.com/varunduggi ]  \n\nFollow IVM Podcasts on social media:\nInstagram: [ https://www.instagram.com/ivmpodcasts/ ]\nX (Twitter): [ https://twitter.com/IVMPodcasts ]  \nLinkedIn: [ https://www.linkedin.com/company/ivmpodcasts/ ]"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M8S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "108614",
+    "likeCount": "23",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

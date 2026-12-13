@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "hGzRW4jgxdHUz027i8Wlf1_L8Qo",
+  "id": "_iVVB8iedKU",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:22:46Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Bond Fund | Smart Investing that aims for steady growth - Tamil",
+    "description": "A debt scheme that invests in corporate bonds, government securities, and fixed-income instruments with a flexible strategy to adapt to market trends and aims for yield, safety & liquidity. The fund managers adjust investments based on interest rate movements—longer-duration bonds for potential gains when rates drop, and shorter ones for stability when rates rise. This flexibility is suited for investors seeking moderate growth with lower volatility because it helps you navigate changing markets with confidence.\n\nWatch the video to know more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_iVVB8iedKU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_iVVB8iedKU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_iVVB8iedKU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_iVVB8iedKU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_iVVB8iedKU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Bond Fund | Smart Investing that aims for steady growth - Tamil",
+      "description": "A debt scheme that invests in corporate bonds, government securities, and fixed-income instruments with a flexible strategy to adapt to market trends and aims for yield, safety & liquidity. The fund managers adjust investments based on interest rate movements—longer-duration bonds for potential gains when rates drop, and shorter ones for stability when rates rise. This flexibility is suited for investors seeking moderate growth with lower volatility because it helps you navigate changing markets with confidence.\n\nWatch the video to know more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M52S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "639",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "kind": "youtube#video",
+  "etag": "Q0-AZWmd15ZQl-JS4HDFRPa7GTU",
+  "id": "hrB6-s-yu_I",
+  "snippet": {
+    "publishedAt": "2019-01-30T09:47:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Create Wealth? Save Tax? Aim for both with ELSS!",
+    "description": "Equity Linked Savings Schemes (ELSS) can help you create wealth along with tax saving. Now save up to Rs. 46,800* in tax, as your investments qualify for tax deductions under section 80C of the Income Tax Act, 1961. To know more, visit www.iciciprumf.com \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hrB6-s-yu_I/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hrB6-s-yu_I/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hrB6-s-yu_I/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hrB6-s-yu_I/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hrB6-s-yu_I/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ELSS",
+      "Save Tax",
+      "Tax Saving",
+      "Mutual Funds",
+      "Mutual Fund",
+      "Best Mutual Fund",
+      "Create Wealth",
+      "Wealth Creation",
+      "Equity Linked Savings Schemes",
+      "ICICI Prudential",
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Create Wealth? Save Tax? Aim for both with ELSS!",
+      "description": "Equity Linked Savings Schemes (ELSS) can help you create wealth along with tax saving. Now save up to Rs. 46,800* in tax, as your investments qualify for tax deductions under section 80C of the Income Tax Act, 1961. To know more, visit www.iciciprumf.com \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5036028",
+    "likeCount": "25",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "LI3rPku-g4kGbVPoZt1D5ZIF3wE",
+  "id": "om9KQ4nylLs",
+  "snippet": {
+    "publishedAt": "2025-10-02T10:13:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Gandhi Jayanti!",
+    "description": "This Gandhi Jayanti, choose what you 👀,👂& 🗣️ seek clarity over chaos.\nBegin your Systematic Investment Plan (SIP) journey today! 💡📈\n\n#GandhiJayanti #SIP #MutualFunds #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/om9KQ4nylLs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/om9KQ4nylLs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/om9KQ4nylLs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/om9KQ4nylLs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/om9KQ4nylLs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Gandhi Jayanti!",
+      "description": "This Gandhi Jayanti, choose what you 👀,👂& 🗣️ seek clarity over chaos.\nBegin your Systematic Investment Plan (SIP) journey today! 💡📈\n\n#GandhiJayanti #SIP #MutualFunds #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2765",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

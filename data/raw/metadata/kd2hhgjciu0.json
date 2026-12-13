@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "mxBIa5198mbuA65sRE3AJWsdwgQ",
+  "id": "kd2hhgjciu0",
+  "snippet": {
+    "publishedAt": "2024-07-04T05:18:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Energy Opportunities Fund",
+    "description": "Rising industrialisation and urbanization are driving India's energy demand. Aim to gain from India's growing energy sector opportunities with ICICI Prudential Energy Opportunities Fund. Watch our video to discover how you can attempt to harness the potential of this dynamic investment universe. \n\nClick here to know more: https://bit.ly/3L9iICf\n\n#ICICIPrudentialMutualFund #EnergySector #NFO",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/kd2hhgjciu0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/kd2hhgjciu0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/kd2hhgjciu0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/kd2hhgjciu0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/kd2hhgjciu0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Energy Opportunities Fund",
+      "description": "Rising industrialisation and urbanization are driving India's energy demand. Aim to gain from India's growing energy sector opportunities with ICICI Prudential Energy Opportunities Fund. Watch our video to discover how you can attempt to harness the potential of this dynamic investment universe. \n\nClick here to know more: https://bit.ly/3L9iICf\n\n#ICICIPrudentialMutualFund #EnergySector #NFO"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M29S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4824",
+    "likeCount": "52",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "kind": "youtube#video",
+  "etag": "DqefRGzKGgW6n268rjP8Xlrwtpw",
+  "id": "_FCI9_-nGkU",
+  "snippet": {
+    "publishedAt": "2013-10-10T12:27:00Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Value Investing explained by Sankaran Naren -CIO, ICICI Prudential AMC",
+    "description": "The concept of Value Investing is quite simple; identifying and buying stocks that may currently be available at a discount to their intrinsic value. Simply put, you buy a stock that may be on sale! \nIn this Video, our CIO - Sankaran Naren explains the basic concept behind value investing, and how some Mutual Fund schemes use this investment strategy to create long term wealth for investors.\nTo know more, visit http://investcorrectly.in/financial-planning/what-is-value-investing/\nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_FCI9_-nGkU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_FCI9_-nGkU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_FCI9_-nGkU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_FCI9_-nGkU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "ICICI Prudential Asset Management Company",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Best Mutual Funds",
+      "Top Mutual Funds",
+      "Value Funds",
+      "Value Investing",
+      "Discount"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Value Investing explained by Sankaran Naren -CIO, ICICI Prudential AMC",
+      "description": "The concept of Value Investing is quite simple; identifying and buying stocks that may currently be available at a discount to their intrinsic value. Simply put, you buy a stock that may be on sale! \nIn this Video, our CIO - Sankaran Naren explains the basic concept behind value investing, and how some Mutual Fund schemes use this investment strategy to create long term wealth for investors.\nTo know more, visit http://investcorrectly.in/financial-planning/what-is-value-investing/\nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M36S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2562",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

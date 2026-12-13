@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "67t2wAvnKdqXy2DY1-mMAeI3kQc",
+  "id": "D7UKKBL-aFw",
+  "snippet": {
+    "publishedAt": "2026-05-15T08:47:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Introducing iSIF Asset Allocator Long-Short Fund- NFO Alert!",
+    "description": "Different asset classes perform differently across market cycles, and that’s where asset allocation can make all the difference. In this video, Mr. Ihab Dalwai, Senior Fund Manager - MF Equity, introduces the iSIF Asset Allocator Long-Short Fund, designed to dynamically allocate across equities, debt, commodities, and InvITs based on market opportunities. With expert-led allocation and derivative strategies aimed at managing risk, the investment strategy seeks to bring flexibility and balance to your investment journey. Watch the video to know more! \n\n🗓️NFO: 19th May – 2nd June\nTo know more, click here : https://bit.ly/4ugllqP\n\n#iSIFIndia #SpecialisedInvestmentFund #SEBIIndia #MutualFundsIndia #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/D7UKKBL-aFw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/D7UKKBL-aFw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/D7UKKBL-aFw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/D7UKKBL-aFw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/D7UKKBL-aFw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Introducing iSIF Asset Allocator Long-Short Fund- NFO Alert!",
+      "description": "Different asset classes perform differently across market cycles, and that’s where asset allocation can make all the difference. In this video, Mr. Ihab Dalwai, Senior Fund Manager - MF Equity, introduces the iSIF Asset Allocator Long-Short Fund, designed to dynamically allocate across equities, debt, commodities, and InvITs based on market opportunities. With expert-led allocation and derivative strategies aimed at managing risk, the investment strategy seeks to bring flexibility and balance to your investment journey. Watch the video to know more! \n\n🗓️NFO: 19th May – 2nd June\nTo know more, click here : https://bit.ly/4ugllqP\n\n#iSIFIndia #SpecialisedInvestmentFund #SEBIIndia #MutualFundsIndia #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4088",
+    "likeCount": "31",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

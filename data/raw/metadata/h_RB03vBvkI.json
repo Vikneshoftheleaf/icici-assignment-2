@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ffUI-jTofFu9ZfGsJ5c1bRp9mrc",
+  "id": "h_RB03vBvkI",
+  "snippet": {
+    "publishedAt": "2023-05-31T14:07:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are Index Funds? - Watch in Telugu | ICICI Prudential Mutual Fund",
+    "description": "Like you follow your ideals and invest your time in them, your mutual funds follow an index too. As the index moves, so do your investments. Watch the video to learn more about index funds.\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts #IndexFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/h_RB03vBvkI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/h_RB03vBvkI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/h_RB03vBvkI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/h_RB03vBvkI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/h_RB03vBvkI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are Index Funds? - Watch in Telugu | ICICI Prudential Mutual Fund",
+      "description": "Like you follow your ideals and invest your time in them, your mutual funds follow an index too. As the index moves, so do your investments. Watch the video to learn more about index funds.\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts #IndexFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M43S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "70811",
+    "likeCount": "287",
+    "favoriteCount": "0",
+    "commentCount": "7"
+  }
+}

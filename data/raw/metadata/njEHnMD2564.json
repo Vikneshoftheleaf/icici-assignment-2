@@ -1,0 +1,83 @@
+{
+  "kind": "youtube#video",
+  "etag": "UJzHjoZs8r_-luK6xAP8tn4bSrY",
+  "id": "njEHnMD2564",
+  "snippet": {
+    "publishedAt": "2018-09-07T15:08:55Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Market Outlook by S. Naren",
+    "description": "S. Naren, ED & CIO, ICICI Prudential AMC,  gives his market outlook and decodes an interesting \"S.B.A\" model. Watch the video to know more.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/njEHnMD2564/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/njEHnMD2564/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/njEHnMD2564/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/njEHnMD2564/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/njEHnMD2564/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Finance",
+      "Investment",
+      "ICICI",
+      "Prudential",
+      "Mutual Fund",
+      "Bluechip",
+      "AMFI",
+      "BFSI",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Market Outlook by S. Naren",
+      "description": "S. Naren, ED & CIO, ICICI Prudential AMC,  gives his market outlook and decodes an interesting \"S.B.A\" model. Watch the video to know more."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT3M8S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1548",
+    "likeCount": "33",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

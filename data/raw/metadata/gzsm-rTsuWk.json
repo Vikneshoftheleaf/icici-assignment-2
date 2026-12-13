@@ -1,0 +1,87 @@
+{
+  "kind": "youtube#video",
+  "etag": "Kymi_dK49Y0e3eYp8pDaO-SEaeY",
+  "id": "gzsm-rTsuWk",
+  "snippet": {
+    "publishedAt": "2026-08-28T13:52:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Portfolio Turnover vs. Gross Exposure: What's the difference? #Finance #Learning",
+    "description": "What is portfolio turnover and gross exposure turnover in mutual funds? Learn how trading activity and derivatives impact funds. #PortfolioTurnover #MutualFunds #Investing #ICICIPrudentialMF\n\n📌 About This Video:\nWhen reading a mutual fund factsheet, two key metrics reflect the fund manager's trading activity: Portfolio Turnover and Gross Exposure Turnover. In this episode of #FundlyTalks, we break down what both terms mean and why you should analyze them together.\n\nLearn how buying and selling underlying stocks/bonds affects portfolio turnover, how derivatives create market exposure without direct equity trading, and what high vs. low turnover ratios reveal about a fund’s investment style.\n\n🔍 What You Will Learn:\n• What is turnover in mutual funds?\n• Understanding Portfolio Turnover (buying & selling underlying stocks/bonds)\n• What is Gross Exposure Turnover and how derivatives are factored in\n• How to interpret high vs. low turnover ratios together\n• Why a high or low ratio depends on fund strategy rather than being inherently good or bad\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction to Fundly Talks: Portfolio Turnover vs. Gross Exposure Turnover\n00:19 – What is Turnover in a Mutual Fund?\n00:30 – Understanding Portfolio Turnover (Buying & Selling of Stocks/Bonds)\n00:55 – What is Gross Exposure Turnover? (Role of Derivatives & Market Exposure)\n01:21 – Why You Should Look at Both Numbers Together\n01:29 – Scenario Analysis: High vs. Low Turnover Combinations\n01:59 – Is Higher or Lower Turnover Better?\n02:21 – Summary & Conclusion\n02:35 – Outro & Mandatory Disclaimer",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/gzsm-rTsuWk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/gzsm-rTsuWk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/gzsm-rTsuWk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/gzsm-rTsuWk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/gzsm-rTsuWk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/gzsm-rTsuWk/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "portfolio turnover ratio",
+      "gross exposure turnover",
+      "portfolio turnover mutual funds",
+      "fundly talks",
+      "icici prudential mutual fund",
+      "what is portfolio turnover",
+      "mutual fund metrics",
+      "understanding portfolio turnover",
+      "portfolio turnover ratio explained",
+      "gross exposure mutual funds",
+      "mutual fund basics",
+      "mutual fund turnover ratio",
+      "investment education india",
+      "mutual fund ratios",
+      "active vs passive funds",
+      "portfolio churn rate",
+      "mutual fund education",
+      "how to read mutual fund factsheet"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "Portfolio Turnover vs. Gross Exposure: What's the difference? #Finance #Learning",
+      "description": "What is portfolio turnover and gross exposure turnover in mutual funds? Learn how trading activity and derivatives impact funds. #PortfolioTurnover #MutualFunds #Investing #ICICIPrudentialMF\n\n📌 About This Video:\nWhen reading a mutual fund factsheet, two key metrics reflect the fund manager's trading activity: Portfolio Turnover and Gross Exposure Turnover. In this episode of #FundlyTalks, we break down what both terms mean and why you should analyze them together.\n\nLearn how buying and selling underlying stocks/bonds affects portfolio turnover, how derivatives create market exposure without direct equity trading, and what high vs. low turnover ratios reveal about a fund’s investment style.\n\n🔍 What You Will Learn:\n• What is turnover in mutual funds?\n• Understanding Portfolio Turnover (buying & selling underlying stocks/bonds)\n• What is Gross Exposure Turnover and how derivatives are factored in\n• How to interpret high vs. low turnover ratios together\n• Why a high or low ratio depends on fund strategy rather than being inherently good or bad\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction to Fundly Talks: Portfolio Turnover vs. Gross Exposure Turnover\n00:19 – What is Turnover in a Mutual Fund?\n00:30 – Understanding Portfolio Turnover (Buying & Selling of Stocks/Bonds)\n00:55 – What is Gross Exposure Turnover? (Role of Derivatives & Market Exposure)\n01:21 – Why You Should Look at Both Numbers Together\n01:29 – Scenario Analysis: High vs. Low Turnover Combinations\n01:59 – Is Higher or Lower Turnover Better?\n02:21 – Summary & Conclusion\n02:35 – Outro & Mandatory Disclaimer"
+    },
+    "defaultAudioLanguage": "en-IN"
+  },
+  "contentDetails": {
+    "duration": "PT2M42S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3569",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "BH4SynRVo2LGUp-BxvvXFAfE8S4",
+  "id": "Hb_AKRDwATE",
+  "snippet": {
+    "publishedAt": "2023-06-09T07:51:53Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Impact of Inflation on Investments | #MutualFundCorner ICICI Prudential Mutual Fund",
+    "description": "Worried about increased prices of daily goods messing with your future financial plans?\n\nWatch this video to learn how you can reduce the impact of inflation on your investments by exploring different asset classes.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #ImpactOfInflation #Investments #MutualFundCorner",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Hb_AKRDwATE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Hb_AKRDwATE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Hb_AKRDwATE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Hb_AKRDwATE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Hb_AKRDwATE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Impact of Inflation on Investments | #MutualFundCorner ICICI Prudential Mutual Fund",
+      "description": "Worried about increased prices of daily goods messing with your future financial plans?\n\nWatch this video to learn how you can reduce the impact of inflation on your investments by exploring different asset classes.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #ImpactOfInflation #Investments #MutualFundCorner"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "113241",
+    "likeCount": "310",
+    "favoriteCount": "0",
+    "commentCount": "7"
+  }
+}

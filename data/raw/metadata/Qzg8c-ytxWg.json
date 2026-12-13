@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "4UJcOVDYr_OuVgxf2tW4nb_KctM",
+  "id": "Qzg8c-ytxWg",
+  "snippet": {
+    "publishedAt": "2026-04-21T08:10:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Vaibhav Dusad on AI, Alpha & Indian Markets | Ft. Mr. Vaibhav Dusad | Fund Manager Series",
+    "description": "Mr. Vaibhav Dusad - Senior Fund Manager at ICICI Prudential AMC, shares his insights in the second episode of our Fund Manager Series, hosted by Shivank Joshi. In the podcast, he clarifies questions like: Where does meaningful alpha come from? Will Indian IT companies catch up with AI-driven revenue? Which investment themes look most promising? And what’s the outlook for large-cap, mid-cap, and small-cap stocks, along with many more insights? \n\nWatch the trailer, and stay tuned for the full episode, coming soon!\n\n#FundManagerSeries #LargeCapFund #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Qzg8c-ytxWg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Qzg8c-ytxWg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Qzg8c-ytxWg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Qzg8c-ytxWg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Qzg8c-ytxWg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Vaibhav Dusad on AI, Alpha & Indian Markets | Ft. Mr. Vaibhav Dusad | Fund Manager Series",
+      "description": "Mr. Vaibhav Dusad - Senior Fund Manager at ICICI Prudential AMC, shares his insights in the second episode of our Fund Manager Series, hosted by Shivank Joshi. In the podcast, he clarifies questions like: Where does meaningful alpha come from? Will Indian IT companies catch up with AI-driven revenue? Which investment themes look most promising? And what’s the outlook for large-cap, mid-cap, and small-cap stocks, along with many more insights? \n\nWatch the trailer, and stay tuned for the full episode, coming soon!\n\n#FundManagerSeries #LargeCapFund #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "264164",
+    "likeCount": "17",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

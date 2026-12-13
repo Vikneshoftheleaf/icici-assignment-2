@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "_p7IRjmRK3MftYTQhGxcO6DKNpw",
+  "id": "HqTetPl56iM",
+  "snippet": {
+    "publishedAt": "2021-04-26T06:27:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund & The Hindu BusinessLine present Hybrid Mutual Funds Dissected",
+    "description": "What are Hybrid Mutual Funds? How do they work? What’s the right time and way to invest in these funds? What are the different kinds of funds that fall under this category? Clear all your doubts with Smart Investor, an investor education initiative by ICICI Prudential Mutual Fund in association with The Hindu Business Line. Get the answers you need and more with S. Haresh, Zonal Head-South, ICICI Prudential Mutual Fund, Kaustubh Belapurkar, Director, Fund Research, Morningstar India, and Aarti Krishnan, Editorial Consultant, The Hindu Business Line.\n\nThursday, 22nd October 2020\n\nSmart Investor Playlist Link: http://bit.ly/3bP04xm\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/HqTetPl56iM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/HqTetPl56iM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/HqTetPl56iM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/HqTetPl56iM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/HqTetPl56iM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund & The Hindu BusinessLine present Hybrid Mutual Funds Dissected",
+      "description": "What are Hybrid Mutual Funds? How do they work? What’s the right time and way to invest in these funds? What are the different kinds of funds that fall under this category? Clear all your doubts with Smart Investor, an investor education initiative by ICICI Prudential Mutual Fund in association with The Hindu Business Line. Get the answers you need and more with S. Haresh, Zonal Head-South, ICICI Prudential Mutual Fund, Kaustubh Belapurkar, Director, Fund Research, Morningstar India, and Aarti Krishnan, Editorial Consultant, The Hindu Business Line.\n\nThursday, 22nd October 2020\n\nSmart Investor Playlist Link: http://bit.ly/3bP04xm\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1H24M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "340",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

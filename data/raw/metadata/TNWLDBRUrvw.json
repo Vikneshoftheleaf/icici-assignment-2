@@ -1,0 +1,69 @@
+{
+  "kind": "youtube#video",
+  "etag": "tbPVrVUgL7qZb5AGE0dnGXskaeo",
+  "id": "TNWLDBRUrvw",
+  "snippet": {
+    "publishedAt": "2013-11-06T09:11:37Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Value Investing",
+    "description": "Before buying anything, don’t you always look for a good deal that gives you the best value for your money? Similarly, Value Investing is about investing in stocks of good companies that the market has undervalued, i.e. good stocks available at a discount!\nMutual funds have schemes which work on the principles of value investing and can help you benefit from: \n• Buying good companies at good prices\n• Diversifying your investment portfolio \n• And planning for your long term goals \nAlways make informed investment decisions and invest correctly.\nTo know more, visit http://investcorrectly.in/financial-planning/what-is-value-investing/\nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/TNWLDBRUrvw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/TNWLDBRUrvw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/TNWLDBRUrvw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/TNWLDBRUrvw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "ICICI Prudential Asset Management Company",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Best Mutual Funds",
+      "Top Mutual Funds",
+      "Value Funds",
+      "Value Investing",
+      "Discount"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Value Investing",
+      "description": "Before buying anything, don’t you always look for a good deal that gives you the best value for your money? Similarly, Value Investing is about investing in stocks of good companies that the market has undervalued, i.e. good stocks available at a discount!\nMutual funds have schemes which work on the principles of value investing and can help you benefit from: \n• Buying good companies at good prices\n• Diversifying your investment portfolio \n• And planning for your long term goals \nAlways make informed investment decisions and invest correctly.\nTo know more, visit http://investcorrectly.in/financial-planning/what-is-value-investing/\nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M39S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "23332",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

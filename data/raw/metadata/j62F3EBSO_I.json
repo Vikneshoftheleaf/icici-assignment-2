@@ -1,0 +1,90 @@
+{
+  "kind": "youtube#video",
+  "etag": "G3mQ9UFSYmgklxIepLMmVkLTEOE",
+  "id": "j62F3EBSO_I",
+  "snippet": {
+    "publishedAt": "2026-02-06T09:14:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What Is KYC? Explained in Sign Language",
+    "description": "\"Understanding finance should be accessible to everyone. In this video, we explain KYC (Know Your Customer) in sign language, so financial knowledge reaches everyone equally.\n  \n  This video covers:\n  • What KYC means\n  • Why KYC is mandatory for banks, mutual funds, brokers, and NBFCs\n  • How KYC helps prevent fraud and identity misuse\n  • Different KRAs in India: CVL KRA, NSDL KRA, NSE KRA, CAMS KRA, and KARVY KRA\n  • How you can complete KYC online or offline\n  \n  If you're starting your investment journey or want clarity on KYC, this video will help you understand the basics in a simple and inclusive way.\n  \n  #KYC #DoKYCToday #AccessibleFinance #SignLanguage #ICICIPrudentialMutualFund\"",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/j62F3EBSO_I/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/j62F3EBSO_I/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/j62F3EBSO_I/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/j62F3EBSO_I/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/j62F3EBSO_I/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "mutual funds",
+      "what are mutual funds",
+      "icici prudential mutual fund",
+      "mutual fund basics",
+      "icici prudential mf",
+      "investing for beginners",
+      "mutual fund corner",
+      "icici mutual fund",
+      "asset management",
+      "types of mutual funds",
+      "sip",
+      "lumpsum",
+      "icici pru mutual fund",
+      "mutual fund investment",
+      "financial planning",
+      "wealth management",
+      "diversified portfolio",
+      "equity funds",
+      "debt funds",
+      "hybrid funds",
+      "investor education",
+      "mutual fund meaning",
+      "finance basics",
+      "money management",
+      "start investing",
+      "icici mf"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What Is KYC? Explained in Sign Language",
+      "description": "\"Understanding finance should be accessible to everyone. In this video, we explain KYC (Know Your Customer) in sign language, so financial knowledge reaches everyone equally.\n  \n  This video covers:\n  • What KYC means\n  • Why KYC is mandatory for banks, mutual funds, brokers, and NBFCs\n  • How KYC helps prevent fraud and identity misuse\n  • Different KRAs in India: CVL KRA, NSDL KRA, NSE KRA, CAMS KRA, and KARVY KRA\n  • How you can complete KYC online or offline\n  \n  If you're starting your investment journey or want clarity on KYC, this video will help you understand the basics in a simple and inclusive way.\n  \n  #KYC #DoKYCToday #AccessibleFinance #SignLanguage #ICICIPrudentialMutualFund\""
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M45S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5852",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "bhnFCeU1JreRUWrMZqUfU3PTDWo",
+  "id": "0L6v9gmcsvc",
+  "snippet": {
+    "publishedAt": "2023-03-01T06:18:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest surplus cash in ICICI Prudential Liquid Fund | #FunWithFunds | ICICI Prudential Mutual Fund",
+    "description": "Is your money simply waiting in your savings account? If you don’t have any immediate plans for it then this is a perfect opportunity for you to get reasonable returns with low risk! Experience what ICICI Prudential Liquid Fund has to offer!\n\nClick here to know more - https://bit.ly/3gGUBze\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #FunWithFunds #LiquidFund \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/0L6v9gmcsvc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/0L6v9gmcsvc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/0L6v9gmcsvc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/0L6v9gmcsvc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/0L6v9gmcsvc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest surplus cash in ICICI Prudential Liquid Fund | #FunWithFunds | ICICI Prudential Mutual Fund",
+      "description": "Is your money simply waiting in your savings account? If you don’t have any immediate plans for it then this is a perfect opportunity for you to get reasonable returns with low risk! Experience what ICICI Prudential Liquid Fund has to offer!\n\nClick here to know more - https://bit.ly/3gGUBze\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #FunWithFunds #LiquidFund \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1078348",
+    "likeCount": "4248",
+    "favoriteCount": "0",
+    "commentCount": "107"
+  }
+}

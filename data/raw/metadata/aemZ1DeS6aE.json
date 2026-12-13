@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "trDAY2ZWK3Vp2HywPXOHCeDHLvA",
+  "id": "aemZ1DeS6aE",
+  "snippet": {
+    "publishedAt": "2023-04-13T10:51:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Get, Set, Go for Innovation! | NFO Launch | ICICI Prudential Innovation Fund",
+    "description": "The path to development goes though your portfolio that invests in the world’s growth to facilitate your growth. Isn’t that such a win-win! \nAs innovative companies pave the way to advancement bringing it to your fingertips, you can begin investing in a brighter future for all. \n\nThe NFO ends on April 24th, so explore possibilities here today: http://bit.ly/3KTGUcE\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #NFOLaunch #Innovation #Growth #Investment #MutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/aemZ1DeS6aE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/aemZ1DeS6aE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/aemZ1DeS6aE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/aemZ1DeS6aE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/aemZ1DeS6aE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Get, Set, Go for Innovation! | NFO Launch | ICICI Prudential Innovation Fund",
+      "description": "The path to development goes though your portfolio that invests in the world’s growth to facilitate your growth. Isn’t that such a win-win! \nAs innovative companies pave the way to advancement bringing it to your fingertips, you can begin investing in a brighter future for all. \n\nThe NFO ends on April 24th, so explore possibilities here today: http://bit.ly/3KTGUcE\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #NFOLaunch #Innovation #Growth #Investment #MutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M47S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4767",
+    "likeCount": "57",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "2K3u9roRn8AQxPH8VMq8yxZqy-A",
+  "id": "AQQl7Pm15_c",
+  "snippet": {
+    "publishedAt": "2025-10-14T05:15:22Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest in India’s emerging large caps I ICICI Prudential Nifty Next 50 Index Fund - Watch In Marathi",
+    "description": "Invest in India’s evolving large cap companies with one fund. ICICI Prudential NIFTY Next 50 Index Fund mirrors the NIFTY Next 50 Index, giving you exposure to companies ranked 51–100 by market cap— tomorrow’s potential blue chips.\nWatch the video to learn more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/AQQl7Pm15_c/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/AQQl7Pm15_c/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/AQQl7Pm15_c/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/AQQl7Pm15_c/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/AQQl7Pm15_c/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest in India’s emerging large caps I ICICI Prudential Nifty Next 50 Index Fund - Watch In Marathi",
+      "description": "Invest in India’s evolving large cap companies with one fund. ICICI Prudential NIFTY Next 50 Index Fund mirrors the NIFTY Next 50 Index, giving you exposure to companies ranked 51–100 by market cap— tomorrow’s potential blue chips.\nWatch the video to learn more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "196",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "ErybzQ8sVMHVtHka9b3Q9IdPr3o",
+  "id": "34Hxf9iCo1w",
+  "snippet": {
+    "publishedAt": "2026-09-11T12:30:04Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Why Flexibility Matters in Investing 📈",
+    "description": "Sirf ek type ki company mein invest karna zaroori nahi. Kabhi-kabhi flexibility bhi ek strategy hoti hai. 📈\n\nFlexi Cap Funds fund manager ko large-cap, mid-cap aur small-cap companies mein investment allocate karne ki flexibility dete hain, fund ke investment objective aur strategy ke according.\n\nCurious to know more about how Flexi Cap Funds work? Explore and understand the flexibility of investing across market capitalisations.\n\nDisclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/34Hxf9iCo1w/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/34Hxf9iCo1w/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/34Hxf9iCo1w/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/34Hxf9iCo1w/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/34Hxf9iCo1w/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/34Hxf9iCo1w/sardefault.jpg",
+        "width": 720,
+        "height": 1280
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Why Flexibility Matters in Investing 📈",
+      "description": "Sirf ek type ki company mein invest karna zaroori nahi. Kabhi-kabhi flexibility bhi ek strategy hoti hai. 📈\n\nFlexi Cap Funds fund manager ko large-cap, mid-cap aur small-cap companies mein investment allocate karne ki flexibility dete hain, fund ke investment objective aur strategy ke according.\n\nCurious to know more about how Flexi Cap Funds work? Explore and understand the flexibility of investing across market capitalisations.\n\nDisclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M5S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1925",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

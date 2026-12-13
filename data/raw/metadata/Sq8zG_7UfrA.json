@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "MX3vdDBE9UZEA_fBq2fi3ouui3c",
+  "id": "Sq8zG_7UfrA",
+  "snippet": {
+    "publishedAt": "2021-09-28T06:30:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Presenting ICICI Prudential NASDAQ 100 Index Fund",
+    "description": "Work towards your potential wealth creation by becoming a global investor with ICICI Prudential NASDAQ 100 Index Fund. Add a diversified mix of leading global companies to your portfolio today.\nHurry! NFO starts today and closes on 11th October 2021.\nGet more information at https://bit.ly/3ueWZzw\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Sq8zG_7UfrA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Sq8zG_7UfrA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Sq8zG_7UfrA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Sq8zG_7UfrA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Sq8zG_7UfrA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Presenting ICICI Prudential NASDAQ 100 Index Fund",
+      "description": "Work towards your potential wealth creation by becoming a global investor with ICICI Prudential NASDAQ 100 Index Fund. Add a diversified mix of leading global companies to your portfolio today.\nHurry! NFO starts today and closes on 11th October 2021.\nGet more information at https://bit.ly/3ueWZzw\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "89968",
+    "likeCount": "254",
+    "favoriteCount": "0",
+    "commentCount": "13"
+  }
+}

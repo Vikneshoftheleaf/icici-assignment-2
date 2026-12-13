@@ -1,0 +1,73 @@
+{
+  "kind": "youtube#video",
+  "etag": "tl8PJvJn4YyZ42dIo_hH1gCpCzk",
+  "id": "TcjbYfWsOw0",
+  "snippet": {
+    "publishedAt": "2022-02-16T04:00:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Leverage the Nifty Bank Index",
+    "description": "The Nifty Bank Index has outperformed the Nifty 50 and Nifty 500 Index over the last 15 years. The ICICI Prudential Nifty Bank Index Fund allows you to leverage its growth for long term wealth creation.\n\nKnow more here: https://bit.ly/34D3CDF\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/TcjbYfWsOw0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/TcjbYfWsOw0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/TcjbYfWsOw0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/TcjbYfWsOw0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/TcjbYfWsOw0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#NFO",
+      "#NewFundOffer",
+      "#Index",
+      "#BankIndex",
+      "#Banking",
+      "#Bankingsector",
+      "#Opportunity",
+      "#InvestmentOption",
+      "#InvestmentOpportunity"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Leverage the Nifty Bank Index",
+      "description": "The Nifty Bank Index has outperformed the Nifty 50 and Nifty 500 Index over the last 15 years. The ICICI Prudential Nifty Bank Index Fund allows you to leverage its growth for long term wealth creation.\n\nKnow more here: https://bit.ly/34D3CDF\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "456",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

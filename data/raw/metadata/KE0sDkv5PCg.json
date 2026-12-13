@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "GHZKXBiSyA785lY-lE_I1nli6Ps",
+  "id": "KE0sDkv5PCg",
+  "snippet": {
+    "publishedAt": "2026-01-05T08:54:36Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "SIF Explained: The Smart Bridge Between Mutual Funds & PMS/AIFs",
+    "description": "A new investment approach is reshaping the space between Mutual Funds and Portfolio Management Services (PMS) / Alternative Investment Funds (AIFs).\nIt’s called a Specialized Investment Fund (SIF), a structure that bridges the simplicity of mutual funds with the flexibility of PMS/AIFs. SIFs allow fund managers to invest across multiple asset classes and use advanced derivative strategies like hedging and long–short, all within a single fund.\nWith features such as daily NAVs, periodic portfolio disclosures, and disciplined risk management, SIFs are designed to offer greater flexibility without compromising on transparency or control. Watch this video to understand what SIFs are, how they work, and why they could be a valuable addition to your investment toolkit. Stay tuned for our next video, where we decode the key features of SIFs in detail.\n\n#SpecializedInvestmentFund #SIFExplained #WhatIsSIF #InvestmentEducation #MutualFundsIndia\n#PMSvsMutualFunds #AIFvsMutualFunds #SmartInvesting #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/KE0sDkv5PCg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/KE0sDkv5PCg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/KE0sDkv5PCg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/KE0sDkv5PCg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/KE0sDkv5PCg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "SIF Explained: The Smart Bridge Between Mutual Funds & PMS/AIFs",
+      "description": "A new investment approach is reshaping the space between Mutual Funds and Portfolio Management Services (PMS) / Alternative Investment Funds (AIFs).\nIt’s called a Specialized Investment Fund (SIF), a structure that bridges the simplicity of mutual funds with the flexibility of PMS/AIFs. SIFs allow fund managers to invest across multiple asset classes and use advanced derivative strategies like hedging and long–short, all within a single fund.\nWith features such as daily NAVs, periodic portfolio disclosures, and disciplined risk management, SIFs are designed to offer greater flexibility without compromising on transparency or control. Watch this video to understand what SIFs are, how they work, and why they could be a valuable addition to your investment toolkit. Stay tuned for our next video, where we decode the key features of SIFs in detail.\n\n#SpecializedInvestmentFund #SIFExplained #WhatIsSIF #InvestmentEducation #MutualFundsIndia\n#PMSvsMutualFunds #AIFvsMutualFunds #SmartInvesting #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M19S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "13296",
+    "likeCount": "114",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

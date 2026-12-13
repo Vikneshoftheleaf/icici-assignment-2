@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "FQfe-c1NIdLPWEfPI0AN9Sa5ZTU",
+  "id": "NDIeOHTMqHE",
+  "snippet": {
+    "publishedAt": "2024-09-12T12:21:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Expert Speak | Mr. S Naren | ICICI Prudential Asset Allocator Fund (FOF)",
+    "description": "Mr. S. Naren, ED, and CIO of ICICI Prudential AMC, believes asset allocation is key to long-term investing success, and the ICICI Prudential Asset Allocator Fund (FOF), can be a good choice for investors. In his insightful talk, he explains how this fund combines Equity, Debt, and Gold into one seamless product, eliminating the need to switch between asset classes for the investors. Watch the video to learn more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/NDIeOHTMqHE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/NDIeOHTMqHE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/NDIeOHTMqHE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/NDIeOHTMqHE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/NDIeOHTMqHE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Expert Speak | Mr. S Naren | ICICI Prudential Asset Allocator Fund (FOF)",
+      "description": "Mr. S. Naren, ED, and CIO of ICICI Prudential AMC, believes asset allocation is key to long-term investing success, and the ICICI Prudential Asset Allocator Fund (FOF), can be a good choice for investors. In his insightful talk, he explains how this fund combines Equity, Debt, and Gold into one seamless product, eliminating the need to switch between asset classes for the investors. Watch the video to learn more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5952",
+    "likeCount": "98",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

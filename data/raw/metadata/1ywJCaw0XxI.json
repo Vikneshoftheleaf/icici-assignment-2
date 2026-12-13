@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Jy7VMQxc4k2Xs3U3L7QOGy4cAZs",
+  "id": "1ywJCaw0XxI",
+  "snippet": {
+    "publishedAt": "2021-03-31T10:27:52Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "All Seasons Bond Fund | ICICI Prudential Mutual Fund",
+    "description": "The name’s Bond, ICICI Prudential All Seasons Bond Fund!\nWatch how you can aim to manoeuvre your way through the volatile market and use it to your advantage with a fund that accommodates various interest rates. \nKnow more on the fund here: http://bit.ly/ASBF_yt\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/1ywJCaw0XxI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/1ywJCaw0XxI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/1ywJCaw0XxI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/1ywJCaw0XxI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/1ywJCaw0XxI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "All Seasons Bond Fund | ICICI Prudential Mutual Fund",
+      "description": "The name’s Bond, ICICI Prudential All Seasons Bond Fund!\nWatch how you can aim to manoeuvre your way through the volatile market and use it to your advantage with a fund that accommodates various interest rates. \nKnow more on the fund here: http://bit.ly/ASBF_yt\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M24S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5375",
+    "likeCount": "83",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

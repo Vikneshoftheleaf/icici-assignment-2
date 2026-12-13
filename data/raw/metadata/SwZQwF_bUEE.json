@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "DWG_VSzEQASGeiD_wBHgyP6C3W4",
+  "id": "SwZQwF_bUEE",
+  "snippet": {
+    "publishedAt": "2021-09-28T18:02:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Presenting ICICI Prudential NASDAQ 100 Index Fund",
+    "description": "What better way to mark the launch of ICICI Prudential NASDAQ 100 Index Fund than be showcased on the NASDAQ tower. \nNow aim to empower your portfolio with 100 of the largest, most innovative non-financial companies that constitute the NASDAQ-100 INDEX®️. \nHurry! NFO closes 11th October 2021 - https://bit.ly/2Y5Rtni\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/SwZQwF_bUEE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/SwZQwF_bUEE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/SwZQwF_bUEE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/SwZQwF_bUEE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/SwZQwF_bUEE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Presenting ICICI Prudential NASDAQ 100 Index Fund",
+      "description": "What better way to mark the launch of ICICI Prudential NASDAQ 100 Index Fund than be showcased on the NASDAQ tower. \nNow aim to empower your portfolio with 100 of the largest, most innovative non-financial companies that constitute the NASDAQ-100 INDEX®️. \nHurry! NFO closes 11th October 2021 - https://bit.ly/2Y5Rtni\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT17S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "19750",
+    "likeCount": "254",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

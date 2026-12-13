@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "O6HdmUGeWLQvsDwiGOK8Jsk1UJ0",
+  "id": "hnkwAQV9Kwk",
+  "snippet": {
+    "publishedAt": "2025-06-09T15:59:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Small In Size, Big In Potential - Watch in Kannada | ICICI Prudential Smallcap Fund | #FunWithFunds",
+    "description": "Packed with potential, Smallcap stocks represent small companies with big visions. Watch this video to know more about ICICI Prudential Smallcap Fund!\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #FunWithFunds #SmallcapFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hnkwAQV9Kwk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hnkwAQV9Kwk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hnkwAQV9Kwk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hnkwAQV9Kwk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hnkwAQV9Kwk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Small In Size, Big In Potential - Watch in Kannada | ICICI Prudential Smallcap Fund | #FunWithFunds",
+      "description": "Packed with potential, Smallcap stocks represent small companies with big visions. Watch this video to know more about ICICI Prudential Smallcap Fund!\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #FunWithFunds #SmallcapFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4768",
+    "likeCount": "1",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "hWTSTeZzcIE-94uKr5ZmRL3CviM",
+  "id": "ZOO_OqpNZVY",
+  "snippet": {
+    "publishedAt": "2024-03-14T12:27:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are ELSS Schemes? | ICICI Prudential Mutual Fund",
+    "description": "With ELSS schemes, one can save a maximum of up to rupees 46,800/*- annually. But how?\n\nKnow the ABCs of ELSS funds with this video and understand how it can benefit you. Tune in to the video to experience the  benefits taxation of these schemes.\n\n*Consult your tax advisor for further details on taxation.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #ELSS",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZOO_OqpNZVY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZOO_OqpNZVY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZOO_OqpNZVY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZOO_OqpNZVY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZOO_OqpNZVY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are ELSS Schemes? | ICICI Prudential Mutual Fund",
+      "description": "With ELSS schemes, one can save a maximum of up to rupees 46,800/*- annually. But how?\n\nKnow the ABCs of ELSS funds with this video and understand how it can benefit you. Tune in to the video to experience the  benefits taxation of these schemes.\n\n*Consult your tax advisor for further details on taxation.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #ELSS"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT47S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2505",
+    "likeCount": "90",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

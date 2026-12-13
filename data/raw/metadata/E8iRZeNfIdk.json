@@ -1,0 +1,89 @@
+{
+  "kind": "youtube#video",
+  "etag": "h7gnfgg5KZMjt0sy-IpaGT_bnDQ",
+  "id": "E8iRZeNfIdk",
+  "snippet": {
+    "publishedAt": "2019-03-07T11:52:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Celebrating women who define their own 'tarakki'",
+    "description": "With courage, focus, determination and passion, women have challenged every stereotype and proved themselves worthy of respect across fields even when the odds are against them. This International Women’s Day, ICICI Prudential Mutual Fund celebrates the resilient quality of women that makes them winners against all odds, we salute women across fields who define their own 'tarakki'.\n\nHappy International Women's Day 2019!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/E8iRZeNfIdk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/E8iRZeNfIdk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/E8iRZeNfIdk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/E8iRZeNfIdk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/E8iRZeNfIdk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "women",
+      "womens day",
+      "day",
+      "international",
+      "iwd19",
+      "icici",
+      "prudential",
+      "amc",
+      "asset",
+      "management",
+      "company",
+      "mf",
+      "mutual fund",
+      "icicipru",
+      "pru",
+      "icicimf",
+      "iciciprumf",
+      "invest",
+      "money",
+      "investment",
+      "growth",
+      "tarakki",
+      "odds",
+      "sip",
+      "systematic",
+      "plan"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Celebrating women who define their own 'tarakki'",
+      "description": "With courage, focus, determination and passion, women have challenged every stereotype and proved themselves worthy of respect across fields even when the odds are against them. This International Women’s Day, ICICI Prudential Mutual Fund celebrates the resilient quality of women that makes them winners against all odds, we salute women across fields who define their own 'tarakki'.\n\nHappy International Women's Day 2019!"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "569383",
+    "likeCount": "137",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

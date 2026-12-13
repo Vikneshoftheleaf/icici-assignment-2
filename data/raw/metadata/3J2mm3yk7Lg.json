@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "dCfquem07XBkuzxNJfiSMhjrsVA",
+  "id": "3J2mm3yk7Lg",
+  "snippet": {
+    "publishedAt": "2024-02-02T06:19:37Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Business Cycle Fund",
+    "description": "To embark on a journey through economic trends and market phases, choose ICICI Prudential Business Cycle Fund.  It follows the top-down stock selection approach and strategically invests in sectors depending upon the market conditions. \n\nWatch the video to understand the dynamics of business cycles.\n\n#ICICIPrudentialMutualFunds #ICICIPrudentialBusinessCycleFund #MutualFunds #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3J2mm3yk7Lg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3J2mm3yk7Lg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3J2mm3yk7Lg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3J2mm3yk7Lg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3J2mm3yk7Lg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/3J2mm3yk7Lg/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Business Cycle Fund",
+      "description": "To embark on a journey through economic trends and market phases, choose ICICI Prudential Business Cycle Fund.  It follows the top-down stock selection approach and strategically invests in sectors depending upon the market conditions. \n\nWatch the video to understand the dynamics of business cycles.\n\n#ICICIPrudentialMutualFunds #ICICIPrudentialBusinessCycleFund #MutualFunds #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M47S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "55349",
+    "likeCount": "155",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

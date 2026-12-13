@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "3Vn2X9XWeqpPzCiRYcpVHhLxyxo",
+  "id": "Nx-HynRDSas",
+  "snippet": {
+    "publishedAt": "2022-12-20T10:34:18Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Fixed Income | ICICI Prudential Mutual Fund",
+    "description": "Fixed income can offer potential benefits depending on your goals. Find out through professionals how fixed income is broadly understood to carry lower risks as compared to stocks and other insights. \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Nx-HynRDSas/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Nx-HynRDSas/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Nx-HynRDSas/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Nx-HynRDSas/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Nx-HynRDSas/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Fixed Income | ICICI Prudential Mutual Fund",
+      "description": "Fixed income can offer potential benefits depending on your goals. Find out through professionals how fixed income is broadly understood to carry lower risks as compared to stocks and other insights. \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT47M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "931",
+    "likeCount": "25",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

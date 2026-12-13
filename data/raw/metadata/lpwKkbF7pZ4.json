@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "pXKH0eJDdFYl467Fl1VoP2tZ0U8",
+  "id": "lpwKkbF7pZ4",
+  "snippet": {
+    "publishedAt": "2023-09-08T10:51:14Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Market Questions Answered! | Knowledge Pro Series with Mr. Anand Shah",
+    "description": "What is happening in the market? Is timing it a good idea? How are global changes affecting my financial growth?\n\nHave all these questions storming through your mind? Find your answers as Mr. Anand Shah (Head - PMS & AIF Investments at ICICI Prudential AMC) succinctly explains the market scenario for you in our Knowledge Pro Series. \nKeep a look out for more such content!\n\n#ICICIPrudentialAlternateInvestments #MarketQuestions #Investment #KnowledgeProSeries",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/lpwKkbF7pZ4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/lpwKkbF7pZ4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/lpwKkbF7pZ4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/lpwKkbF7pZ4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/lpwKkbF7pZ4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Market Questions Answered! | Knowledge Pro Series with Mr. Anand Shah",
+      "description": "What is happening in the market? Is timing it a good idea? How are global changes affecting my financial growth?\n\nHave all these questions storming through your mind? Find your answers as Mr. Anand Shah (Head - PMS & AIF Investments at ICICI Prudential AMC) succinctly explains the market scenario for you in our Knowledge Pro Series. \nKeep a look out for more such content!\n\n#ICICIPrudentialAlternateInvestments #MarketQuestions #Investment #KnowledgeProSeries"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT10M11S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2914",
+    "likeCount": "46",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

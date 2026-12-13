@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "r1F3mFOGC1gNAjxARTxphuKb-DM",
+  "id": "hVvefzUfkU4",
+  "snippet": {
+    "publishedAt": "2023-03-09T13:42:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Dilshad Billimoria's Idea of Financial Empowerment | Women’s Day | ICICI Prudential Mutual Fund",
+    "description": "We believe that strengthening your financial autonomy by starting your investment journey is the best way to be financially empowered! What’s the wait for? #SheCanSheInvests\n\n#ICICIPrudentialMutualFund #InternationalWomensDay #WomenPower #FinancialFreedom\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hVvefzUfkU4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hVvefzUfkU4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hVvefzUfkU4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hVvefzUfkU4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hVvefzUfkU4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Dilshad Billimoria's Idea of Financial Empowerment | Women’s Day | ICICI Prudential Mutual Fund",
+      "description": "We believe that strengthening your financial autonomy by starting your investment journey is the best way to be financially empowered! What’s the wait for? #SheCanSheInvests\n\n#ICICIPrudentialMutualFund #InternationalWomensDay #WomenPower #FinancialFreedom\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M22S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "719",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

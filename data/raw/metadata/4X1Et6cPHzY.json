@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "jijnYBD7rrMH28llibt0efZuI4k",
+  "id": "4X1Et6cPHzY",
+  "snippet": {
+    "publishedAt": "2021-11-16T07:49:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Keep your portfolio beta low | ICICI Prudential Equity Savings Fund",
+    "description": "Aim to add a scheme that can mix capital appreciation & maintain equity taxation in today’s market scenario? Look no further than the ICICI Prudential Equity Savings Fund. To know more, watch the full video. \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/4X1Et6cPHzY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/4X1Et6cPHzY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/4X1Et6cPHzY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/4X1Et6cPHzY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/4X1Et6cPHzY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Keep your portfolio beta low | ICICI Prudential Equity Savings Fund",
+      "description": "Aim to add a scheme that can mix capital appreciation & maintain equity taxation in today’s market scenario? Look no further than the ICICI Prudential Equity Savings Fund. To know more, watch the full video. \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3191",
+    "likeCount": "22",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

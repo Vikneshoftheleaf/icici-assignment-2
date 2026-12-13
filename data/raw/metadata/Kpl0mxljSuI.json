@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "SbQMUfKaF84ibhagQHgxA3UeOic",
+  "id": "Kpl0mxljSuI",
+  "snippet": {
+    "publishedAt": "2026-09-22T10:30:11Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Why One Valuation Model Is Not Enough | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+    "description": "The valuation model says neutral. The fund still doesn't act on that alone.\n\nTwo models decide the equity allocation here, not one. The first is the in-house equity valuation index, built on price to earning, price to book, market cap to GDP and the G-Sec yield, which is reading neutral at the moment. The second is the yield gap model, which simply compares the G-Sec yield against the equity yield, the inverse of price to earning, to see which asset class is relatively more attractive right now. The allocation comes from putting both readings together. That's how Mr. Dharmesh Kakkad - Senior Fund Manager at ICICI Prudential AMC, managing the ICICI Prudential Dynamic Asset Allocation Active FOF - explains the framework behind the fund, to host Kushal Lodha, in this episode of the Senior Fund Manager Series.\n\nWant more such insights straight from the experts?\n\nThe Senior Fund Manager Series is now live, go watch it on our channel!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DynamicAssetAllocation #YieldGap",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Kpl0mxljSuI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Kpl0mxljSuI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Kpl0mxljSuI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Kpl0mxljSuI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Kpl0mxljSuI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/Kpl0mxljSuI/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Why One Valuation Model Is Not Enough | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+      "description": "The valuation model says neutral. The fund still doesn't act on that alone.\n\nTwo models decide the equity allocation here, not one. The first is the in-house equity valuation index, built on price to earning, price to book, market cap to GDP and the G-Sec yield, which is reading neutral at the moment. The second is the yield gap model, which simply compares the G-Sec yield against the equity yield, the inverse of price to earning, to see which asset class is relatively more attractive right now. The allocation comes from putting both readings together. That's how Mr. Dharmesh Kakkad - Senior Fund Manager at ICICI Prudential AMC, managing the ICICI Prudential Dynamic Asset Allocation Active FOF - explains the framework behind the fund, to host Kushal Lodha, in this episode of the Senior Fund Manager Series.\n\nWant more such insights straight from the experts?\n\nThe Senior Fund Manager Series is now live, go watch it on our channel!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DynamicAssetAllocation #YieldGap"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1211",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

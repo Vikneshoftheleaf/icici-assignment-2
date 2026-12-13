@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "6rmYYKXbrDOh8kpe456LM6xkl4c",
+  "id": "7F0CLRAr6fY",
+  "snippet": {
+    "publishedAt": "2025-09-24T09:51:21Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is GIFT City? - ICICI Prudential AMC Ltd.",
+    "description": "What is GIFT City? \nIndia’s first smart financial hub GIFT City! In this quick explainer, learn what GIFT City is, why should you invest and who can invest.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/7F0CLRAr6fY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/7F0CLRAr6fY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/7F0CLRAr6fY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/7F0CLRAr6fY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/7F0CLRAr6fY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is GIFT City? - ICICI Prudential AMC Ltd.",
+      "description": "What is GIFT City? \nIndia’s first smart financial hub GIFT City! In this quick explainer, learn what GIFT City is, why should you invest and who can invest."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M19S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1658",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "iF5-D6bn_mu6XXcwh5WJxJT16FI",
+  "id": "rnObr6ON370",
+  "snippet": {
+    "publishedAt": "2022-01-11T03:30:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest in India's first Silver ETF!",
+    "description": "With the predicted rise in the global demand for silver, it may be wise to add it to your portfolio. Invest in ICICI Prudential Silver ETF!\nLink: https://bit.ly/3GalpiL\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/rnObr6ON370/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/rnObr6ON370/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/rnObr6ON370/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/rnObr6ON370/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/rnObr6ON370/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest in India's first Silver ETF!",
+      "description": "With the predicted rise in the global demand for silver, it may be wise to add it to your portfolio. Invest in ICICI Prudential Silver ETF!\nLink: https://bit.ly/3GalpiL\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2638",
+    "likeCount": "15",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "kind": "youtube#video",
+  "etag": "0lkXclspDmfLvzoUvdKs4qPfjrI",
+  "id": "lDEDr6e9Tew",
+  "snippet": {
+    "publishedAt": "2015-07-10T07:37:36Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF- ICICI Prudential Balanced Advantage Fund - Riskometer",
+    "description": "Choose a fund which strives for growth, balanced with safety.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/lDEDr6e9Tew/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/lDEDr6e9Tew/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/lDEDr6e9Tew/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/lDEDr6e9Tew/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/lDEDr6e9Tew/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF- ICICI Prudential Balanced Advantage Fund - Riskometer",
+      "description": "Choose a fund which strives for growth, balanced with safety."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "581880",
+    "likeCount": "25",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZIG0gCLTUam4NYPCA7wwoRmn-R4",
+  "id": "kNyJC_3umzc",
+  "snippet": {
+    "publishedAt": "2026-09-23T10:30:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The One Number That Decides How Much Equity You Own | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+    "description": "One number tells this fund how much equity to hold. Right now it reads 101.8.\n\nThe equity valuation index is built on four inputs - price to earning, price to book, market cap to GDP and the G-Sec yield. When those readings are on the lower side, the model indicates a higher allocation to equity, which is where the fund currently sits at roughly 60 to 65 percent. ICICI Prudential publishes this index every month in its factsheet, so any investor can look it up. That's how Mr. Dharmesh Kakkad - Senior Fund Manager at ICICI Prudential AMC, managing the ICICI Prudential Dynamic Asset Allocation Active FOF - explains how the equity level is decided, to host Kushal Lodha, in this episode of the Senior Fund Manager Series.\n\nWant more such insights straight from the experts?\n\nThe Senior Fund Manager Series is now live, go watch it on our channel!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DynamicAssetAllocation #AssetAllocation",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/kNyJC_3umzc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/kNyJC_3umzc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/kNyJC_3umzc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/kNyJC_3umzc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/kNyJC_3umzc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/kNyJC_3umzc/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The One Number That Decides How Much Equity You Own | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+      "description": "One number tells this fund how much equity to hold. Right now it reads 101.8.\n\nThe equity valuation index is built on four inputs - price to earning, price to book, market cap to GDP and the G-Sec yield. When those readings are on the lower side, the model indicates a higher allocation to equity, which is where the fund currently sits at roughly 60 to 65 percent. ICICI Prudential publishes this index every month in its factsheet, so any investor can look it up. That's how Mr. Dharmesh Kakkad - Senior Fund Manager at ICICI Prudential AMC, managing the ICICI Prudential Dynamic Asset Allocation Active FOF - explains how the equity level is decided, to host Kushal Lodha, in this episode of the Senior Fund Manager Series.\n\nWant more such insights straight from the experts?\n\nThe Senior Fund Manager Series is now live, go watch it on our channel!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DynamicAssetAllocation #AssetAllocation"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT45S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "915",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

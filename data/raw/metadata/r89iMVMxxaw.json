@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "soKlJoZMLnoua_i5WRJiZkluK54",
+  "id": "r89iMVMxxaw",
+  "snippet": {
+    "publishedAt": "2020-06-20T11:34:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund | Lessons from the lesser-known Superheroes",
+    "description": "From making us laugh uncontrollably to teaching us innumerable life lessons, this superhero’s powers are boundless. Let’s celebrate this special day with our very own superheroes and thank them for always having our backs, because to the world they might be unknown but to us, they mean the world. Make them proud by starting a good habit; read more about it here - https://www.icicipruamc.com/sip-smart-investor\n\n#TarakkiKarein  #HappyFathersDay\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/r89iMVMxxaw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/r89iMVMxxaw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/r89iMVMxxaw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/r89iMVMxxaw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/r89iMVMxxaw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund | Lessons from the lesser-known Superheroes",
+      "description": "From making us laugh uncontrollably to teaching us innumerable life lessons, this superhero’s powers are boundless. Let’s celebrate this special day with our very own superheroes and thank them for always having our backs, because to the world they might be unknown but to us, they mean the world. Make them proud by starting a good habit; read more about it here - https://www.icicipruamc.com/sip-smart-investor\n\n#TarakkiKarein  #HappyFathersDay\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M6S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "328848",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

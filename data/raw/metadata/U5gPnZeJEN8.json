@@ -1,0 +1,68 @@
+{
+  "kind": "youtube#video",
+  "etag": "FEk7lo5gK2MXHELzxBGHjwR0QgM",
+  "id": "U5gPnZeJEN8",
+  "snippet": {
+    "publishedAt": "2016-04-06T10:45:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF - Introducing cashless medical payments with ICICI Prudential Savings Fund",
+    "description": "How do you sign up? \n-Invest in ICICI Prudential Savings Fund \n-Choose Medical Advantage Feature \n-Avail cashless access to empanelled# hospitals and diagnostic centers \n\nBenefits of the Medical Advantage Feature: \n-Get up to 25% discount on hospitalization \n-Easy access to your investments to meet hospitalization expenses at any time \n-Be prepared for emergency health - related expenses \n-Share this facility with your family \n-Avoid redemption hassles during emergency situations",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/U5gPnZeJEN8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/U5gPnZeJEN8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/U5gPnZeJEN8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/U5gPnZeJEN8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/U5gPnZeJEN8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "healthcare",
+      "health",
+      "investment",
+      "mutual fund",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF - Introducing cashless medical payments with ICICI Prudential Savings Fund",
+      "description": "How do you sign up? \n-Invest in ICICI Prudential Savings Fund \n-Choose Medical Advantage Feature \n-Avail cashless access to empanelled# hospitals and diagnostic centers \n\nBenefits of the Medical Advantage Feature: \n-Get up to 25% discount on hospitalization \n-Easy access to your investments to meet hospitalization expenses at any time \n-Be prepared for emergency health - related expenses \n-Share this facility with your family \n-Avoid redemption hassles during emergency situations"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1386",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

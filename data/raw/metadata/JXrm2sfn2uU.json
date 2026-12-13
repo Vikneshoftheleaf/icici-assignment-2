@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "nupuZY2FMcD8h7HFHj3jTiTlr_I",
+  "id": "JXrm2sfn2uU",
+  "snippet": {
+    "publishedAt": "2025-12-16T07:10:03Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Riding Market Strength with Nifty 200 Momentum — Smart Investor Move? - Watch In Hindi",
+    "description": "Discover how the ICICI Prudential Nifty 200 Momentum Index Fund aims to capture the strongest performing stocks  to generate potential returns through momentum strategy. If you’re looking to invest where the market strength leads the way, this video breaks down key benefits, risks & who should invest. Watch till the end to make an informed decision!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JXrm2sfn2uU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JXrm2sfn2uU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JXrm2sfn2uU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/JXrm2sfn2uU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/JXrm2sfn2uU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Riding Market Strength with Nifty 200 Momentum — Smart Investor Move? - Watch In Hindi",
+      "description": "Discover how the ICICI Prudential Nifty 200 Momentum Index Fund aims to capture the strongest performing stocks  to generate potential returns through momentum strategy. If you’re looking to invest where the market strength leads the way, this video breaks down key benefits, risks & who should invest. Watch till the end to make an informed decision!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "212",
+    "likeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "J5brDRudwYPutk9YpgYmQEdNaXU",
+  "id": "YCM_NDZ-fcY",
+  "snippet": {
+    "publishedAt": "2026-07-20T10:30:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "How is an Equity Minimum Variance Category Difference? | Ft. Mr. Aatur Shah | Fund Manager Series",
+    "description": "Ever wondered why a Minimum Variance Fund follows a different investment approach than a regular equity fund? Mr. Aatur Shah, Fund Manager at ICICI Prudential AMC, speaks with Kushal Lodha about how these funds identify and invest in lower-volatility stocks to help reduce market turbulence while maintaining equity exposure. 📈\n\n🎥 Click the link here, to watch the full video!  https://bit.ly/4vFopgj\n\n#InvestmentStrategyIndia #MutualFundsIndia #WealthCreationIndia #FundManagerInsights #SmartInvestingIndia #MinimumVarianceFund #EquityInvesting #LowVolatilityInvesting #InvestorEducation",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/YCM_NDZ-fcY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/YCM_NDZ-fcY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/YCM_NDZ-fcY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/YCM_NDZ-fcY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/YCM_NDZ-fcY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "How is an Equity Minimum Variance Category Difference? | Ft. Mr. Aatur Shah | Fund Manager Series",
+      "description": "Ever wondered why a Minimum Variance Fund follows a different investment approach than a regular equity fund? Mr. Aatur Shah, Fund Manager at ICICI Prudential AMC, speaks with Kushal Lodha about how these funds identify and invest in lower-volatility stocks to help reduce market turbulence while maintaining equity exposure. 📈\n\n🎥 Click the link here, to watch the full video!  https://bit.ly/4vFopgj\n\n#InvestmentStrategyIndia #MutualFundsIndia #WealthCreationIndia #FundManagerInsights #SmartInvestingIndia #MinimumVarianceFund #EquityInvesting #LowVolatilityInvesting #InvestorEducation"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3732",
+    "likeCount": "27",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "kind": "youtube#video",
+  "etag": "RAx6tUvnYkc-vwQ1YOPkggUCFyU",
+  "id": "sO6EZRXHlVw",
+  "snippet": {
+    "publishedAt": "2026-10-12T12:19:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What happens to a bond when interest rates go up? | Ft. Mr. Ritesh Lunawat | Fund Manager Series",
+    "description": "The RBI has just raised the repo rate by 25 basis points to 5.50%. When interest rates rise, the price of a traditional fixed rate bond falls, because its coupon stays the same.\n\nA floating rate bond works differently. Its coupon resets with interest rates, so its price is relatively less affected.\n\nMr. Ritesh Lunawat, Senior Fund Manager, Fixed Income, ICICI Prudential AMC, explains this in the latest episode of the Fund Manager Series.\n\nWatch the full episode: https://bit.ly/4hEsFZE\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DebtFunds #FixedIncome",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/sO6EZRXHlVw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/sO6EZRXHlVw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/sO6EZRXHlVw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/sO6EZRXHlVw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/sO6EZRXHlVw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/sO6EZRXHlVw/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "icici prudential mutual fund",
+      "investing for beginners",
+      "financial planning",
+      "wealth creation",
+      "investment tips",
+      "icici prudential amc",
+      "debt mutual funds",
+      "tax saving mutual funds",
+      "mutual fund",
+      "mutual fund india",
+      "icici mf",
+      "investment strategy",
+      "bond yields",
+      "mutual fund investment",
+      "debt funds",
+      "mutual fund portfolio",
+      "fund manager interview",
+      "rate hikes",
+      "rbi",
+      "rbi repo rate",
+      "repo rate",
+      "rbi news",
+      "rbi policy",
+      "rbi rate cut",
+      "interest rate cut",
+      "rbi latest news",
+      "repo rate cut"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "What happens to a bond when interest rates go up? | Ft. Mr. Ritesh Lunawat | Fund Manager Series",
+      "description": "The RBI has just raised the repo rate by 25 basis points to 5.50%. When interest rates rise, the price of a traditional fixed rate bond falls, because its coupon stays the same.\n\nA floating rate bond works differently. Its coupon resets with interest rates, so its price is relatively less affected.\n\nMr. Ritesh Lunawat, Senior Fund Manager, Fixed Income, ICICI Prudential AMC, explains this in the latest episode of the Fund Manager Series.\n\nWatch the full episode: https://bit.ly/4hEsFZE\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DebtFunds #FixedIncome"
+    },
+    "defaultAudioLanguage": "en-IN"
+  },
+  "contentDetails": {
+    "duration": "PT34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3865",
+    "likeCount": "15",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

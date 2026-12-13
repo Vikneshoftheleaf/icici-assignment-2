@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "pAE_h9Ajuyqpj8bdhyQRfeLCZk0",
+  "id": "GedKUWzoetA",
+  "snippet": {
+    "publishedAt": "2022-01-20T03:30:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest smartly in silver without a DEMAT account | ICICI Prudential Silver ETF FOF",
+    "description": "Want to give your portfolio a silver lining, without the hassle of secure storage? Well now you can! Invest in the ICICI Prudential Silver ETF FOF that diversifies your portfolio and helps you battle inflation. To know more, watch the video & head to the link -  https://bit.ly/356FBVi\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/GedKUWzoetA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/GedKUWzoetA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/GedKUWzoetA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/GedKUWzoetA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/GedKUWzoetA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest smartly in silver without a DEMAT account | ICICI Prudential Silver ETF FOF",
+      "description": "Want to give your portfolio a silver lining, without the hassle of secure storage? Well now you can! Invest in the ICICI Prudential Silver ETF FOF that diversifies your portfolio and helps you battle inflation. To know more, watch the video & head to the link -  https://bit.ly/356FBVi\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3055",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

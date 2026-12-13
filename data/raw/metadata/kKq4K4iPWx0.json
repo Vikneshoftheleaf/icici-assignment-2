@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "cC3oIDxgo_G80_kpcd28_WztDn4",
+  "id": "kKq4K4iPWx0",
+  "snippet": {
+    "publishedAt": "2022-03-31T04:29:32Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Make the most of housing theme | ICICI Prudential Housing Opportunities Fund",
+    "description": "With potential for growth, the Indian housing theme may help your portfolio. Invest in the ICICI Prudential Housing Opportunities Fund before 11th April, 2022. Know more here - https://bit.ly/3qQAZdN \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/kKq4K4iPWx0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/kKq4K4iPWx0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/kKq4K4iPWx0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/kKq4K4iPWx0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/kKq4K4iPWx0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Make the most of housing theme | ICICI Prudential Housing Opportunities Fund",
+      "description": "With potential for growth, the Indian housing theme may help your portfolio. Invest in the ICICI Prudential Housing Opportunities Fund before 11th April, 2022. Know more here - https://bit.ly/3qQAZdN \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5167",
+    "likeCount": "82",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "nr7UUhiwn6x1l9CkikJwRyubmu4",
+  "id": "uzwDkgb7r30",
+  "snippet": {
+    "publishedAt": "2022-10-10T07:41:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Discover, expand and diversify | ICICI Prudential Transportation and Logistics Fund",
+    "description": "The Transportation and Logistics industry amongst others, works as an engine to accelerate the growth of the Indian economy. Aim to power your portfolio and participate in accelerating the pace of growth of the Indian economy by investing in the #ICICIPrudentialTransportationAndLogisticsFund today!\n\nTo know more, click the link here: https://bit.ly/3CHzHsc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #IndianEconomy",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/uzwDkgb7r30/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/uzwDkgb7r30/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/uzwDkgb7r30/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/uzwDkgb7r30/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/uzwDkgb7r30/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Discover, expand and diversify | ICICI Prudential Transportation and Logistics Fund",
+      "description": "The Transportation and Logistics industry amongst others, works as an engine to accelerate the growth of the Indian economy. Aim to power your portfolio and participate in accelerating the pace of growth of the Indian economy by investing in the #ICICIPrudentialTransportationAndLogisticsFund today!\n\nTo know more, click the link here: https://bit.ly/3CHzHsc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #IndianEconomy"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M50S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3838",
+    "likeCount": "66",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

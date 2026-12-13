@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "yRED1fQ0h6B6l8VlsyxFU3aQYgo",
+  "id": "AhELib68AcY",
+  "snippet": {
+    "publishedAt": "2020-11-19T07:59:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Funds With Benefits – ICICI Prudential India Opportunities Fund",
+    "description": "Aim to generate long-term capital appreciation by investing in opportunities presented by special situations with the ICICI Prudential India Opportunities Fund. To know more watch the video.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/AhELib68AcY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/AhELib68AcY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/AhELib68AcY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/AhELib68AcY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/AhELib68AcY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Funds With Benefits – ICICI Prudential India Opportunities Fund",
+      "description": "Aim to generate long-term capital appreciation by investing in opportunities presented by special situations with the ICICI Prudential India Opportunities Fund. To know more watch the video."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M47S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "6696",
+    "likeCount": "80",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

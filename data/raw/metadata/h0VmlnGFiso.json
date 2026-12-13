@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "fAxh3sztPBedLiAprZf8QxG_CfM",
+  "id": "h0VmlnGFiso",
+  "snippet": {
+    "publishedAt": "2020-06-26T15:51:58Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - Jodi Right Toh Future Bright (ELSS)",
+    "description": "Experts say, that staying home and limiting your social interactions can be a successful jodi for us in the long run. And just like this jodi, another one awaits you while you do your taxes and shape your future. Sign up for our Equity Linked Savings Scheme (ELSS) which not only helps save tax but also grows your wealth in the long run.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/h0VmlnGFiso/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/h0VmlnGFiso/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/h0VmlnGFiso/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/h0VmlnGFiso/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/h0VmlnGFiso/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - Jodi Right Toh Future Bright (ELSS)",
+      "description": "Experts say, that staying home and limiting your social interactions can be a successful jodi for us in the long run. And just like this jodi, another one awaits you while you do your taxes and shape your future. Sign up for our Equity Linked Savings Scheme (ELSS) which not only helps save tax but also grows your wealth in the long run."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7993",
+    "likeCount": "28",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

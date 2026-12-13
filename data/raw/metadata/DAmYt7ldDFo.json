@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "fgnqdrwbrdLf2ToqZ1mFzCWTDTY",
+  "id": "DAmYt7ldDFo",
+  "snippet": {
+    "publishedAt": "2026-04-30T12:30:17Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Sectors to look for in 2026! | Ft. Mr. Ihab Dalwai | Fund Manager Series",
+    "description": "What are the favoured sectors and what’s quietly getting interesting ?\nDefence has had its moment. But some high-ROE spaces like retail, autos, and consumer plays have been underperforming and might just be setting up for a comeback. In this episode of the Fund Manager Series, Mr. Ihab Dalwai- Senior Fund Manager at ICICI Prudential AMC, shares his insights with host Kushal Lodha. \n\nCurious to know more? The Fund Manager Series is live! \nTap in now! https://bit.ly/4w1v1XA\n\n#FundManagerSeries #ICICIPrudentialMultiAssetFund #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DAmYt7ldDFo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DAmYt7ldDFo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DAmYt7ldDFo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DAmYt7ldDFo/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/DAmYt7ldDFo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Sectors to look for in 2026! | Ft. Mr. Ihab Dalwai | Fund Manager Series",
+      "description": "What are the favoured sectors and what’s quietly getting interesting ?\nDefence has had its moment. But some high-ROE spaces like retail, autos, and consumer plays have been underperforming and might just be setting up for a comeback. In this episode of the Fund Manager Series, Mr. Ihab Dalwai- Senior Fund Manager at ICICI Prudential AMC, shares his insights with host Kushal Lodha. \n\nCurious to know more? The Fund Manager Series is live! \nTap in now! https://bit.ly/4w1v1XA\n\n#FundManagerSeries #ICICIPrudentialMultiAssetFund #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT50S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "440666",
+    "likeCount": "500",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "UuAMq8ofjEjPsm2wOuWrZGJ8Fuw",
+  "id": "2RAlrnttJk4",
+  "snippet": {
+    "publishedAt": "2024-10-01T05:41:41Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Aim to bring your retirement dream to life - ICICI Prudential Retirement Fund",
+    "description": "Retirement isn’t the end; it’s a new beginning! Plan your future with the ICICI Prudential Retirement Fund, an open-ended scheme designed for your retirement needs. It features a balanced strategy that matches your risk profile and comes with a lock-in period of 5 years or until retirement age. Choose from four diverse plans: Hybrid Aggressive, Pure Equity, Pure Debt, and Hybrid Conservative. Plus, you can switch between plans during the lock-in period without any exit load, and take advantage of the SWP facility for regular withdrawals. Start building your ideal retirement today! \n\nWatch the video to learn more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/2RAlrnttJk4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/2RAlrnttJk4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/2RAlrnttJk4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/2RAlrnttJk4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/2RAlrnttJk4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Aim to bring your retirement dream to life - ICICI Prudential Retirement Fund",
+      "description": "Retirement isn’t the end; it’s a new beginning! Plan your future with the ICICI Prudential Retirement Fund, an open-ended scheme designed for your retirement needs. It features a balanced strategy that matches your risk profile and comes with a lock-in period of 5 years or until retirement age. Choose from four diverse plans: Hybrid Aggressive, Pure Equity, Pure Debt, and Hybrid Conservative. Plus, you can switch between plans during the lock-in period without any exit load, and take advantage of the SWP facility for regular withdrawals. Start building your ideal retirement today! \n\nWatch the video to learn more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "792",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

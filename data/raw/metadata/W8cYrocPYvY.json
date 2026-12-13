@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ztkDNgj-Pc9HZhHs7m7WKaGzyM4",
+  "id": "W8cYrocPYvY",
+  "snippet": {
+    "publishedAt": "2023-08-14T14:56:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Will It Help Me Be Financially Independent? | Freedom SIP Decoded | ICICI Prudential Freedom SIP",
+    "description": "Freedom SIP is specifically designed to help you grow financially and maintain a lifestyle that you envision for yourself with a combination of SIP and SWP, so you grow and withdraw on your terms. Watch the complete video to know more and click here: bit.ly/3QB6cPW\n\n#ICICIPrudentialMutualFund #FreedomSIP #FreedomSIPDecoded #SIP #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/W8cYrocPYvY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/W8cYrocPYvY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/W8cYrocPYvY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/W8cYrocPYvY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/W8cYrocPYvY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Will It Help Me Be Financially Independent? | Freedom SIP Decoded | ICICI Prudential Freedom SIP",
+      "description": "Freedom SIP is specifically designed to help you grow financially and maintain a lifestyle that you envision for yourself with a combination of SIP and SWP, so you grow and withdraw on your terms. Watch the complete video to know more and click here: bit.ly/3QB6cPW\n\n#ICICIPrudentialMutualFund #FreedomSIP #FreedomSIPDecoded #SIP #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2175",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

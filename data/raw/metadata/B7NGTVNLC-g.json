@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "AA05MdV9pywgns0bk67MvcL3r8U",
+  "id": "B7NGTVNLC-g",
+  "snippet": {
+    "publishedAt": "2022-04-06T03:19:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "A glimpse at India’s growing housing market | ICICI Prudential Housing Opportunities Fund",
+    "description": "Learn why you should invest in our fund with a housing theme. Invest in the ICICI Prudential Housing Opportunities Fund before the NFO closes on 11th April 2022.\n\nLink - https://bit.ly/3LxVFiO \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/B7NGTVNLC-g/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/B7NGTVNLC-g/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/B7NGTVNLC-g/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/B7NGTVNLC-g/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/B7NGTVNLC-g/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "A glimpse at India’s growing housing market | ICICI Prudential Housing Opportunities Fund",
+      "description": "Learn why you should invest in our fund with a housing theme. Invest in the ICICI Prudential Housing Opportunities Fund before the NFO closes on 11th April 2022.\n\nLink - https://bit.ly/3LxVFiO \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "625",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

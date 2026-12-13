@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "5nxftWxyUfgmBzMtq7EHCtrYvbA",
+  "id": "kflMMBQl7eA",
+  "snippet": {
+    "publishedAt": "2022-10-13T11:54:58Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "It’s Likely a Smooth Ride | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+    "description": "Take the sprawling highway to growth and ride on the development of the road circuitry of India with ICICI Prudential Transportation and Logistics Fund. NFO will close on October 20th! \n\nHurry and click here to know more: http://bitly.ws/v6Pm\n\nICICIPrudentialMutualFund #Investments #MutualFunds #IndianEconomy #Transportation #Logistics \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/kflMMBQl7eA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/kflMMBQl7eA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/kflMMBQl7eA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/kflMMBQl7eA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/kflMMBQl7eA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "It’s Likely a Smooth Ride | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+      "description": "Take the sprawling highway to growth and ride on the development of the road circuitry of India with ICICI Prudential Transportation and Logistics Fund. NFO will close on October 20th! \n\nHurry and click here to know more: http://bitly.ws/v6Pm\n\nICICIPrudentialMutualFund #Investments #MutualFunds #IndianEconomy #Transportation #Logistics \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "270680",
+    "likeCount": "113",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

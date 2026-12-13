@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Za3AzK78whQJUGIiT8_DKSVOAQU",
+  "id": "uj0D34DJz4A",
+  "snippet": {
+    "publishedAt": "2023-09-21T11:08:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ETFs Are For Long Term? | ETF World | ICICI Prudential Mutual Fund",
+    "description": "ETFs are flexible for both short term and long term investment. But like a friend you don’t always talk to but can count on always, they’re suitable for fulfilling dreams that are a bit into the future. Watch the video to understand why better!\n\n#ICICIPrudentialMutualFund #LongTerm #ETFWorld #ETF #Investment #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/uj0D34DJz4A/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/uj0D34DJz4A/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/uj0D34DJz4A/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/uj0D34DJz4A/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/uj0D34DJz4A/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ETFs Are For Long Term? | ETF World | ICICI Prudential Mutual Fund",
+      "description": "ETFs are flexible for both short term and long term investment. But like a friend you don’t always talk to but can count on always, they’re suitable for fulfilling dreams that are a bit into the future. Watch the video to understand why better!\n\n#ICICIPrudentialMutualFund #LongTerm #ETFWorld #ETF #Investment #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M42S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1113",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

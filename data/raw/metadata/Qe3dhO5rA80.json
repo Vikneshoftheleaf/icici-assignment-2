@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZI1cG5TyYcc-YhT7oYWAfBx4Dc4",
+  "id": "Qe3dhO5rA80",
+  "snippet": {
+    "publishedAt": "2025-05-13T10:48:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Power your portfolio with Quality Stocks | ICICI Prudential Quality Fund",
+    "description": "Quality businesses aren’t built overnight — they’re built with consistency, competitive advantage, and future readiness.\nICICI Prudential Quality Fund helps you tap into the legacy of such businesses that are built to last.\n\nSo why invest in quality?\nBecause strong fundamentals, smart leadership, and consistent performance make all the difference in the long run.\n\nWatch the full video to learn more!\n\nNFO Now Open | Closes: 20th May 2025\n\nStart your journey today. Choose quality.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Qe3dhO5rA80/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Qe3dhO5rA80/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Qe3dhO5rA80/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Qe3dhO5rA80/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Qe3dhO5rA80/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Power your portfolio with Quality Stocks | ICICI Prudential Quality Fund",
+      "description": "Quality businesses aren’t built overnight — they’re built with consistency, competitive advantage, and future readiness.\nICICI Prudential Quality Fund helps you tap into the legacy of such businesses that are built to last.\n\nSo why invest in quality?\nBecause strong fundamentals, smart leadership, and consistent performance make all the difference in the long run.\n\nWatch the full video to learn more!\n\nNFO Now Open | Closes: 20th May 2025\n\nStart your journey today. Choose quality."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4989",
+    "likeCount": "40",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "kind": "youtube#video",
+  "etag": "iS9cBdJXiPo6T9NBSGJl1BuII-o",
+  "id": "uUJW8jhcSuU",
+  "snippet": {
+    "publishedAt": "2017-01-04T06:31:51Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF - Capital Protection Oriented Funds",
+    "description": "Capital Protection Oriented Funds aim to protect your capital and grow your money simultaneously. \n\nYour investment mainly rests in good-quality debt securities which aim to provide stability & sustained growth. The balance is invested in equity markets with the aim of generating potential returns.\n\nTo know more, get in touch with your financial advisor or visit http://www.iciciprumf.com/",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/uUJW8jhcSuU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/uUJW8jhcSuU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/uUJW8jhcSuU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/uUJW8jhcSuU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/uUJW8jhcSuU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICIPRUMF",
+      "ICICI Prudential Mutual Fund",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Investing",
+      "Investments",
+      "Mutual Funds sahi hai",
+      "Best Mutual Funds",
+      "Top mutual funds",
+      "ICICIPRUAMC",
+      "ICICI Prudential asset management company",
+      "Right SIP",
+      "Investment amount",
+      "investor education",
+      "investment tips",
+      "capital protection",
+      "capital",
+      "financial advisor"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF - Capital Protection Oriented Funds",
+      "description": "Capital Protection Oriented Funds aim to protect your capital and grow your money simultaneously. \n\nYour investment mainly rests in good-quality debt securities which aim to provide stability & sustained growth. The balance is invested in equity markets with the aim of generating potential returns.\n\nTo know more, get in touch with your financial advisor or visit http://www.iciciprumf.com/"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1266",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

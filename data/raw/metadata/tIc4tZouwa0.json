@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Rl0xz0FTfRJ3QKgOtJXX4YqvVI8",
+  "id": "tIc4tZouwa0",
+  "snippet": {
+    "publishedAt": "2021-09-15T10:15:52Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Tarakki Talks Presents Launch of ICICI Prudential Alpha Low Vol 30 ETF FOF",
+    "description": "Take a recap of our latest edition of #TarakkiTalks, where Mr. Chintan Haria, Product development & Strategy Head, ICICI Prudential Mutual Fund discusses the launch of the ICICI Prudential Alpha Low Volume 30 ETF FOF & more.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/tIc4tZouwa0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/tIc4tZouwa0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/tIc4tZouwa0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/tIc4tZouwa0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/tIc4tZouwa0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Tarakki Talks Presents Launch of ICICI Prudential Alpha Low Vol 30 ETF FOF",
+      "description": "Take a recap of our latest edition of #TarakkiTalks, where Mr. Chintan Haria, Product development & Strategy Head, ICICI Prudential Mutual Fund discusses the launch of the ICICI Prudential Alpha Low Volume 30 ETF FOF & more."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT30M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "339",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

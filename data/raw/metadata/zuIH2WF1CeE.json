@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "CspTJDOn55kUrdLGjkbH2YYXoCM",
+  "id": "zuIH2WF1CeE",
+  "snippet": {
+    "publishedAt": "2023-05-30T13:25:17Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are Market Caps? - Watch in Malayalam | ICICI Prudential Mutual Fund",
+    "description": "Companies can be categorized into large cap, mid cap and small cap. The market cap is calcuated by multiplying the current value per share by the total number of shares. Watch the video to learn more.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts #MarketCaps",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zuIH2WF1CeE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zuIH2WF1CeE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zuIH2WF1CeE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zuIH2WF1CeE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zuIH2WF1CeE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are Market Caps? - Watch in Malayalam | ICICI Prudential Mutual Fund",
+      "description": "Companies can be categorized into large cap, mid cap and small cap. The market cap is calcuated by multiplying the current value per share by the total number of shares. Watch the video to learn more.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts #MarketCaps"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M5S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "43578",
+    "likeCount": "116",
+    "favoriteCount": "0",
+    "commentCount": "7"
+  }
+}

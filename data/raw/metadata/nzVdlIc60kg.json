@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#video",
+  "etag": "NXLlG7MSxJ3yBCDjec6cxlVKNc4",
+  "id": "nzVdlIc60kg",
+  "snippet": {
+    "publishedAt": "2021-06-21T04:03:18Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "#InternationalDayOfYoga | ICICI Prudential Mutual Fund",
+    "description": "This #InternationalDayofYoga, choose a flexible way of investing in a mix of large, mid, and smallcap companies with ICICI Prudential Flexicap Fund. For more on this, head to https://bit.ly/3cS03dB",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/nzVdlIc60kg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/nzVdlIc60kg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/nzVdlIc60kg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "#InternationalDayOfYoga | ICICI Prudential Mutual Fund",
+      "description": "This #InternationalDayofYoga, choose a flexible way of investing in a mix of large, mid, and smallcap companies with ICICI Prudential Flexicap Fund. For more on this, head to https://bit.ly/3cS03dB"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "853",
+    "likeCount": "39",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

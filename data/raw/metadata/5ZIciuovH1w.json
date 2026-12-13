@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "axp_Cb6HOiSTlTaDE9s4eV6ZtUk",
+  "id": "5ZIciuovH1w",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:14:52Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Aim to turn market gaps into gains - ICICI Prudential Equity-Arbitrage Fund - Telugu",
+    "description": "Arbitrage is all about seizing price differences, and the ICICI Prudential Equity-Arbitrage Fund aims to do just that! By buying securities in the cash market and selling them at a better price in the futures market, the scheme creates a spread. The wider the spread, the higher the potential returns. A portion of the scheme is also invested in debt instruments, helping to manage market volatility. This hybrid scheme offers benefits like equity taxation, lower volatility, and diversification across securities, making it a suitable choice for short-term investors looking to capitalize on price differences while minimizing risk. \n\nWatch the video to learn how to gain from it.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/5ZIciuovH1w/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/5ZIciuovH1w/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/5ZIciuovH1w/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/5ZIciuovH1w/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/5ZIciuovH1w/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Aim to turn market gaps into gains - ICICI Prudential Equity-Arbitrage Fund - Telugu",
+      "description": "Arbitrage is all about seizing price differences, and the ICICI Prudential Equity-Arbitrage Fund aims to do just that! By buying securities in the cash market and selling them at a better price in the futures market, the scheme creates a spread. The wider the spread, the higher the potential returns. A portion of the scheme is also invested in debt instruments, helping to manage market volatility. This hybrid scheme offers benefits like equity taxation, lower volatility, and diversification across securities, making it a suitable choice for short-term investors looking to capitalize on price differences while minimizing risk. \n\nWatch the video to learn how to gain from it."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M56S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "149",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

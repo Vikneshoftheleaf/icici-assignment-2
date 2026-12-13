@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "FLooL2zuJ4iTusU3Tg97FCd9vus",
+  "id": "hBRU3yWGNqM",
+  "snippet": {
+    "publishedAt": "2025-08-09T02:30:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "This Raksha Bandhan, move beyond gifts and traditions.",
+    "description": "This Raksha Bandhan, move beyond gifts and traditions.\nSupport her ambitions. Power her financial journey.\nStart a Systematic Investment Plan and help invest in building your sister’s dreams. \n\n#ICICIPrudentialMutualFund #HappyRakshabandhan #RakshaBandhan2025 #GiftFinancialFreedom #SIPForSister #InvestInHerDreams",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hBRU3yWGNqM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hBRU3yWGNqM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hBRU3yWGNqM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hBRU3yWGNqM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hBRU3yWGNqM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "This Raksha Bandhan, move beyond gifts and traditions.",
+      "description": "This Raksha Bandhan, move beyond gifts and traditions.\nSupport her ambitions. Power her financial journey.\nStart a Systematic Investment Plan and help invest in building your sister’s dreams. \n\n#ICICIPrudentialMutualFund #HappyRakshabandhan #RakshaBandhan2025 #GiftFinancialFreedom #SIPForSister #InvestInHerDreams"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5596",
+    "likeCount": "23",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

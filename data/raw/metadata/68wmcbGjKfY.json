@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ttsWSuajPVfUbKQcBXVhYszOqbA",
+  "id": "68wmcbGjKfY",
+  "snippet": {
+    "publishedAt": "2022-03-30T11:50:42Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "How the housing theme continues to grow | Expert Speak with Chintan Haria | ICICI Prudential AMC",
+    "description": "Mr.Chintan Haria highlights how the housing theme has been growing as more of the Indian middle class may look to become homeowners. To know more and learn about the ICICI Prudential Housing Opportunities Fund NFO, watch the video!\n\nKnow more here: https://bit.ly/3DpcZUj\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/68wmcbGjKfY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/68wmcbGjKfY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/68wmcbGjKfY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/68wmcbGjKfY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/68wmcbGjKfY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "How the housing theme continues to grow | Expert Speak with Chintan Haria | ICICI Prudential AMC",
+      "description": "Mr.Chintan Haria highlights how the housing theme has been growing as more of the Indian middle class may look to become homeowners. To know more and learn about the ICICI Prudential Housing Opportunities Fund NFO, watch the video!\n\nKnow more here: https://bit.ly/3DpcZUj\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "444",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

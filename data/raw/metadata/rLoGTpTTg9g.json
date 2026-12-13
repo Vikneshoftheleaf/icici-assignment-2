@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "buFXcE4IQEC7TVdR7EdqkL89eQQ",
+  "id": "rLoGTpTTg9g",
+  "snippet": {
+    "publishedAt": "2024-06-07T05:45:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Papa Ki Suno Investment Bhi Chuno | ICICI Prudential Mutual Fund",
+    "description": "This Father's Day, pay tribute to your dad's timeless wisdom by embracing his encouragement to invest in mutual funds. By taking this step, you'll open up a world of possibilities for yourself and your family, building a solid foundation for a prosperous future.\n\nClick to know more: https://bit.ly/3Vtk7JY\n\n#FathersDay #PapaKiSunoInvestmentBhiChuno #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/rLoGTpTTg9g/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/rLoGTpTTg9g/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/rLoGTpTTg9g/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/rLoGTpTTg9g/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/rLoGTpTTg9g/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Papa Ki Suno Investment Bhi Chuno | ICICI Prudential Mutual Fund",
+      "description": "This Father's Day, pay tribute to your dad's timeless wisdom by embracing his encouragement to invest in mutual funds. By taking this step, you'll open up a world of possibilities for yourself and your family, building a solid foundation for a prosperous future.\n\nClick to know more: https://bit.ly/3Vtk7JY\n\n#FathersDay #PapaKiSunoInvestmentBhiChuno #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M20S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2142805",
+    "likeCount": "80",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

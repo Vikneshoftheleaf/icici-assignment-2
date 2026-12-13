@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "zaKt2kvrGJMAO6Pge2CZUMCkNKA",
+  "id": "tm2nouBBEBk",
+  "snippet": {
+    "publishedAt": "2020-06-29T10:31:44Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Safety, Liquidity, Returns Philosophy | ICICI Prudential Credit Risk Fund",
+    "description": "Amit Bhosale, our Head of Risk Management explains the ICICI Prudential Credit Risk Fund, to help you learn more about how it can help you generate risk adjusted returns.\n\nYou can also follow the link to read more about the scheme - https://www.icicipruamc.com/our-funds/debt-funds/credit-risk-fund\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/tm2nouBBEBk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/tm2nouBBEBk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/tm2nouBBEBk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/tm2nouBBEBk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/tm2nouBBEBk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Safety, Liquidity, Returns Philosophy | ICICI Prudential Credit Risk Fund",
+      "description": "Amit Bhosale, our Head of Risk Management explains the ICICI Prudential Credit Risk Fund, to help you learn more about how it can help you generate risk adjusted returns.\n\nYou can also follow the link to read more about the scheme - https://www.icicipruamc.com/our-funds/debt-funds/credit-risk-fund\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M29S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1427",
+    "likeCount": "20",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

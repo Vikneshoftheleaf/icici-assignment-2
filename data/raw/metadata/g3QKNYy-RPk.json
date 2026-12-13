@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "k3HXxJvKTEeHFUA8xfnmkUkCrgM",
+  "id": "g3QKNYy-RPk",
+  "snippet": {
+    "publishedAt": "2020-11-12T18:28:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund Presents #YehDiwaliBAFWali",
+    "description": "Its all about balance!\nICICI Prudential Balanced Advantage Fund can keep you smiling through the market ups and downs.\nBalance karo caution aur celebration. \nBanao #YehDiwaliBAFWali.\n\n#HappyDiwali #ICICIPrudential #BalancedAdvantageFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/g3QKNYy-RPk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/g3QKNYy-RPk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/g3QKNYy-RPk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/g3QKNYy-RPk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/g3QKNYy-RPk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund Presents #YehDiwaliBAFWali",
+      "description": "Its all about balance!\nICICI Prudential Balanced Advantage Fund can keep you smiling through the market ups and downs.\nBalance karo caution aur celebration. \nBanao #YehDiwaliBAFWali.\n\n#HappyDiwali #ICICIPrudential #BalancedAdvantageFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "794",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

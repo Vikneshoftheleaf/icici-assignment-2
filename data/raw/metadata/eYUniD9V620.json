@@ -1,0 +1,84 @@
+{
+  "kind": "youtube#video",
+  "etag": "7ctPX1vMGmORw4p7PWXv6-diTfk",
+  "id": "eYUniD9V620",
+  "snippet": {
+    "publishedAt": "2018-11-02T15:15:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Debt + Equity is the way forward, says S. Naren",
+    "description": "Sankaran Naren, Executive Director and Chief Investment Office, ICICI Prudential Asset Management Company, delivers the market outlook for the quarter October-December 2018.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/eYUniD9V620/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/eYUniD9V620/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/eYUniD9V620/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "naren",
+      "market",
+      "outlook",
+      "sip",
+      "stp",
+      "debt",
+      "equity",
+      "mutual",
+      "fund",
+      "mutual funds",
+      "MFs",
+      "ICICI Prudential",
+      "IPRU",
+      "systematic",
+      "investment",
+      "plan",
+      "volatility",
+      "long term",
+      "growth",
+      "near term",
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Debt + Equity is the way forward, says S. Naren",
+      "description": "Sankaran Naren, Executive Director and Chief Investment Office, ICICI Prudential Asset Management Company, delivers the market outlook for the quarter October-December 2018."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M47S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2075",
+    "likeCount": "29",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

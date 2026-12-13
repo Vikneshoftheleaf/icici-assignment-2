@@ -1,0 +1,63 @@
+{
+  "kind": "youtube#video",
+  "etag": "GD0mQhHnzUWkQvd_kcsXNKDIZ60",
+  "id": "qeQ4E7O1l_w",
+  "snippet": {
+    "publishedAt": "2013-09-23T14:15:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - Market Outlook 2013",
+    "description": "Sankaran Naren –CIO ICICI Prudential AMC shares our market outlook for the New Year 2013.\nTo read more about our latest Market Outlook, visit https://www.icicipruamc.com/  \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/qeQ4E7O1l_w/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/qeQ4E7O1l_w/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/qeQ4E7O1l_w/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "ICICI Prudential Asset Management Company",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Best Mutual Funds",
+      "Top Mutual Funds",
+      "SIP Mutual Funds",
+      "market outlook"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - Market Outlook 2013",
+      "description": "Sankaran Naren –CIO ICICI Prudential AMC shares our market outlook for the New Year 2013.\nTo read more about our latest Market Outlook, visit https://www.icicipruamc.com/  \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M42S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1605",
+    "likeCount": "15",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

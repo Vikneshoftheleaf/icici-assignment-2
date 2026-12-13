@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "VwFKqkXTQznsxVAqKZeYfj80nI8",
+  "id": "XovDDMVnVWM",
+  "snippet": {
+    "publishedAt": "2025-11-05T12:02:08Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "How Fund Managers Navigate Market Cycles | Behind The Fund Ep 02 | ICICI Prudential Mutual Fund",
+    "description": "Every market goes through ups and downs, but a skilled Fund Manager ensures your investments stay resilient. In this video, Priyanka Khandelwal, Fund Manager at ICICI Prudential Mutual Fund, explains how experts track GDP trends, inflation, central bank policies, fiscal and monetary policies, and market moods to rebalance portfolios and protect investors from volatility. Don’t panic during the next market swing, watch now to learn how fund managers manage your wealth through uncertain times.\n\n#MutualFunds #ICICIPrudentialMutualFund #FundManagerInsights #MarketVolatility #InvestmentTips #WealthManagement #BehindTheFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/XovDDMVnVWM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/XovDDMVnVWM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/XovDDMVnVWM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/XovDDMVnVWM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/XovDDMVnVWM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "How Fund Managers Navigate Market Cycles | Behind The Fund Ep 02 | ICICI Prudential Mutual Fund",
+      "description": "Every market goes through ups and downs, but a skilled Fund Manager ensures your investments stay resilient. In this video, Priyanka Khandelwal, Fund Manager at ICICI Prudential Mutual Fund, explains how experts track GDP trends, inflation, central bank policies, fiscal and monetary policies, and market moods to rebalance portfolios and protect investors from volatility. Don’t panic during the next market swing, watch now to learn how fund managers manage your wealth through uncertain times.\n\n#MutualFunds #ICICIPrudentialMutualFund #FundManagerInsights #MarketVolatility #InvestmentTips #WealthManagement #BehindTheFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1207",
+    "likeCount": "154",
+    "favoriteCount": "0",
+    "commentCount": "10"
+  }
+}

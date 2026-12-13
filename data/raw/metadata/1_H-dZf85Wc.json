@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "mAi5rnThLH_-wk_QHYZozv2bxqA",
+  "id": "1_H-dZf85Wc",
+  "snippet": {
+    "publishedAt": "2023-08-08T06:29:07Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Looking For Freedom? It’s Here! | ICICI Prudential Freedom SIP",
+    "description": "Did you think it wasn’t easy to have the future you want?\nIt could be, with an SIP which at maturity turns in an SWP (Systematic Withdrawal Plan) so not only do you see your investments grow, but eventually use them to fulfill all your dreams in a regulated manner!\n\nCome join our community, follow us on\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #Freedom #SIP #FreedomSIP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/1_H-dZf85Wc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/1_H-dZf85Wc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/1_H-dZf85Wc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/1_H-dZf85Wc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/1_H-dZf85Wc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Looking For Freedom? It’s Here! | ICICI Prudential Freedom SIP",
+      "description": "Did you think it wasn’t easy to have the future you want?\nIt could be, with an SIP which at maturity turns in an SWP (Systematic Withdrawal Plan) so not only do you see your investments grow, but eventually use them to fulfill all your dreams in a regulated manner!\n\nCome join our community, follow us on\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #Freedom #SIP #FreedomSIP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M24S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1773",
+    "likeCount": "18",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "jo8DMGRl7iNUEVyEPBpI8IX2xq0",
+  "id": "gxfsyBP8gqA",
+  "snippet": {
+    "publishedAt": "2024-02-26T10:43:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Explore the ICICI Prudential Multi-Asset Fund with Mr. Ihab Dalwai, Fund Manager",
+    "description": "With over five years of experience in managing the ICICI Prudential Multi-Asset Fund, Mr. Ihab Dalwai guides us through the fund's dynamics. Discover the investment universe of this fund and learn how it strategically utilizes various investment assets to deliver risk-adjusted returns.\n\nWatch the complete video to grasp the fundamentals of the fund.\n\n#ICICIPrudentialMutualFund #MutualFund #Investments #SIP #MultiAssetFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/gxfsyBP8gqA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/gxfsyBP8gqA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/gxfsyBP8gqA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/gxfsyBP8gqA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/gxfsyBP8gqA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Explore the ICICI Prudential Multi-Asset Fund with Mr. Ihab Dalwai, Fund Manager",
+      "description": "With over five years of experience in managing the ICICI Prudential Multi-Asset Fund, Mr. Ihab Dalwai guides us through the fund's dynamics. Discover the investment universe of this fund and learn how it strategically utilizes various investment assets to deliver risk-adjusted returns.\n\nWatch the complete video to grasp the fundamentals of the fund.\n\n#ICICIPrudentialMutualFund #MutualFund #Investments #SIP #MultiAssetFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1471",
+    "likeCount": "19",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

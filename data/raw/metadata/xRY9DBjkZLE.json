@@ -1,0 +1,88 @@
+{
+  "kind": "youtube#video",
+  "etag": "YMx1NibREhUht7gBPi568sczu3c",
+  "id": "xRY9DBjkZLE",
+  "snippet": {
+    "publishedAt": "2017-02-03T12:42:03Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Tax Savings + Wealth Creation with Equity Linked Savings Scheme (ELSS) (60 secs)",
+    "description": "While we are busy thinking of saving tax, we often forget about creating wealth. By investing in Equity Linked Savings Scheme (ELSS), not only are your investments deductible from your taxable income, but you also leverage the opportunity to grow your money. Tax saving ke chakkar mein wealth creation ke baare mein #BhoolNaJaana.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xRY9DBjkZLE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xRY9DBjkZLE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xRY9DBjkZLE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xRY9DBjkZLE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xRY9DBjkZLE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICIPRUMF",
+      "ICICI Prudential Mutual Fund",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Investing",
+      "Investments",
+      "Mutual Funds sahi hai",
+      "Best Mutual Funds",
+      "Top mutual funds",
+      "SIP",
+      "Systematic Investment Plans",
+      "ICICIPRUAMC",
+      "ICICI Prudential asset management company",
+      "Right SIP",
+      "Investment amount",
+      "investor education",
+      "investment tips",
+      "SIP tips",
+      "ELSS",
+      "Equity Linked savings scheme",
+      "tax",
+      "tax saving",
+      "tax benefit",
+      "save tax with elss",
+      "save tax"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Tax Savings + Wealth Creation with Equity Linked Savings Scheme (ELSS) (60 secs)",
+      "description": "While we are busy thinking of saving tax, we often forget about creating wealth. By investing in Equity Linked Savings Scheme (ELSS), not only are your investments deductible from your taxable income, but you also leverage the opportunity to grow your money. Tax saving ke chakkar mein wealth creation ke baare mein #BhoolNaJaana."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2146",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "9"
+  }
+}

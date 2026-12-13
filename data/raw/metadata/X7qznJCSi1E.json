@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "R1O7fMbOOarfgRhdrmQdhRI0vA4",
+  "id": "X7qznJCSi1E",
+  "snippet": {
+    "publishedAt": "2026-04-27T05:26:45Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Where should you invest in 2026? | Ft. Mr. Ihab Dalwai | Fund Manager Series",
+    "description": "If you’re an investor, you’ve probably thought this: Where should you invest in 2026? Which sectors will win or fade? What really matters when picking stocks? Time to get answers you can trust.\nMr. Ihab Dalwai- Senior Fund Manager at ICICI Prudential AMC, answers all these questions in the 3rd episode of our Fund Manager Series, hosted by Kushal Lodha\n\nCatch the trailer now and stay tuned for the main episode, coming soon!\n\n#FundManagerSeries #MultiAssetFund #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/X7qznJCSi1E/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/X7qznJCSi1E/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/X7qznJCSi1E/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/X7qznJCSi1E/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/X7qznJCSi1E/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/X7qznJCSi1E/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Where should you invest in 2026? | Ft. Mr. Ihab Dalwai | Fund Manager Series",
+      "description": "If you’re an investor, you’ve probably thought this: Where should you invest in 2026? Which sectors will win or fade? What really matters when picking stocks? Time to get answers you can trust.\nMr. Ihab Dalwai- Senior Fund Manager at ICICI Prudential AMC, answers all these questions in the 3rd episode of our Fund Manager Series, hosted by Kushal Lodha\n\nCatch the trailer now and stay tuned for the main episode, coming soon!\n\n#FundManagerSeries #MultiAssetFund #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M13S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "151680",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

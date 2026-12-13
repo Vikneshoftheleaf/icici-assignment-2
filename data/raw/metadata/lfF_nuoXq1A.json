@@ -1,0 +1,57 @@
+{
+  "kind": "youtube#video",
+  "etag": "YtnOx2yuSeQS-CHChDCtmuTsewo",
+  "id": "lfF_nuoXq1A",
+  "snippet": {
+    "publishedAt": "2020-09-22T03:02:35Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - Myth Busters - SWP Vs Dividend",
+    "description": "Confused between selecting Systematic Withdrawal Plan and Dividend Option?\nWatch the video to debunk some of the myths around these two concepts in order to help you choose better.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/lfF_nuoXq1A/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/lfF_nuoXq1A/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/lfF_nuoXq1A/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/lfF_nuoXq1A/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - Myth Busters - SWP Vs Dividend",
+      "description": "Confused between selecting Systematic Withdrawal Plan and Dividend Option?\nWatch the video to debunk some of the myths around these two concepts in order to help you choose better."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "594",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

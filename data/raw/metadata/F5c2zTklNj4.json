@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "K6WVHU9obRzuCkH62C9dWBIwYtM",
+  "id": "F5c2zTklNj4",
+  "snippet": {
+    "publishedAt": "2016-01-27T17:58:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF-It pays to stay invested for long term. #StayInvested",
+    "description": "Wealth creation takes time and therefore requires patience. \n\n\nRemaining invested in equities has on an average given 5 times growth over 10 years.\nBased on an average of 10 year daily rolling returns, Equities have grown by 5.4 times ! Data Source: S&P BSE Sensex from Jan 01, 1990 until Dec 31, 2015",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/F5c2zTklNj4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/F5c2zTklNj4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/F5c2zTklNj4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/F5c2zTklNj4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "business",
+      "investment",
+      "finance",
+      "planning",
+      "family planning",
+      "future planning",
+      "long-term",
+      "compounding",
+      "benefits",
+      "mututal funds",
+      "asset management",
+      "portfolio management",
+      "fund managers",
+      "wealth",
+      "money",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF-It pays to stay invested for long term. #StayInvested",
+      "description": "Wealth creation takes time and therefore requires patience. \n\n\nRemaining invested in equities has on an average given 5 times growth over 10 years.\nBased on an average of 10 year daily rolling returns, Equities have grown by 5.4 times ! Data Source: S&P BSE Sensex from Jan 01, 1990 until Dec 31, 2015"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT40S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2255022",
+    "likeCount": "42",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "lbFQiVo473o9JiVykW2tQu4Ccfs",
+  "id": "Uavl3odPteM",
+  "snippet": {
+    "publishedAt": "2026-09-14T02:30:25Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "🙏 Happy Ganesh Chaturthi!",
+    "description": "May Lord Ganesha’s blessings guide your investment journey towards long-term wealth creation and help you move closer to your financial goals. 🌺✨\n\n🙏 Happy Ganesh Chaturthi!\n\n#MutualFunds #SIP #Investing #LongTermInvesting #WealthCreation #FinancialPlanning #FinancialGoals #Prosperity #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Uavl3odPteM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Uavl3odPteM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Uavl3odPteM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Uavl3odPteM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Uavl3odPteM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/Uavl3odPteM/sardefault.jpg",
+        "width": 640,
+        "height": 1138
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "🙏 Happy Ganesh Chaturthi!",
+      "description": "May Lord Ganesha’s blessings guide your investment journey towards long-term wealth creation and help you move closer to your financial goals. 🌺✨\n\n🙏 Happy Ganesh Chaturthi!\n\n#MutualFunds #SIP #Investing #LongTermInvesting #WealthCreation #FinancialPlanning #FinancialGoals #Prosperity #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT43S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1682",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

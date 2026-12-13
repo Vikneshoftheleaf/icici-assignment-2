@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "z4J9JPZxtVOlR2o9tD21x2p2jAs",
+  "id": "VjyouT5YRPk",
+  "snippet": {
+    "publishedAt": "2025-03-20T09:03:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Unlock your Savings Potential with ICICI Prudential Savings Fund",
+    "description": "Looking for a way to grow your savings without the volatility of the equity market? ICICI Prudential Savings Fund is a debt scheme designed to maximise income by investing in debt and money market instruments while maintaining optimum balance of yield, safety, and liquidity. With investments in well-researched debt instruments, this scheme seeks to generate reasonable returns.\n\nWatch the video to learn more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/VjyouT5YRPk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/VjyouT5YRPk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/VjyouT5YRPk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/VjyouT5YRPk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/VjyouT5YRPk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Unlock your Savings Potential with ICICI Prudential Savings Fund",
+      "description": "Looking for a way to grow your savings without the volatility of the equity market? ICICI Prudential Savings Fund is a debt scheme designed to maximise income by investing in debt and money market instruments while maintaining optimum balance of yield, safety, and liquidity. With investments in well-researched debt instruments, this scheme seeks to generate reasonable returns.\n\nWatch the video to learn more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2874",
+    "likeCount": "50",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

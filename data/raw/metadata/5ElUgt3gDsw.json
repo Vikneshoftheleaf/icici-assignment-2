@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ixXSp_yHjj2kdYvdKlmxcHq81UY",
+  "id": "5ElUgt3gDsw",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:25:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are Debt Funds? - Watch in Kannada |  ICICI Prudential Mutual Fund",
+    "description": "Are you looking to diversify your investment portfolio?\nDebt mutual funds could be the answer. They invest in fixed income securities, such as government bonds, corporate bonds, treasury bills etc. Watch to know more!\n\nCome join our community, follow us on: \n               \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MutualFundCorner #DebtMutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/5ElUgt3gDsw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/5ElUgt3gDsw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/5ElUgt3gDsw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/5ElUgt3gDsw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/5ElUgt3gDsw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are Debt Funds? - Watch in Kannada |  ICICI Prudential Mutual Fund",
+      "description": "Are you looking to diversify your investment portfolio?\nDebt mutual funds could be the answer. They invest in fixed income securities, such as government bonds, corporate bonds, treasury bills etc. Watch to know more!\n\nCome join our community, follow us on: \n               \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MutualFundCorner #DebtMutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "77151",
+    "likeCount": "196",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

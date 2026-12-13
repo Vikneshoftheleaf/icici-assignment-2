@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "HdEeQmccLHgfyiTwxkD_8hwD4-Q",
+  "id": "XYky7sHpz8I",
+  "snippet": {
+    "publishedAt": "2025-07-18T08:35:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Active Momentum Fund Closes on 22nd July Invest now!",
+    "description": "Trends don’t wait, and neither should your investments. ICICI Prudential Active Momentum Fund aims to help you stay in sync with the market’s rhythm. Invest now! \n\nNFO closes on July 22.\n\n#ICICIPrudentialMutualFund #MomentumFund #NFOClosingSoon  #MutualFundsIndia #ActiveInvesting #InvestmentOpportunity",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/XYky7sHpz8I/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/XYky7sHpz8I/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/XYky7sHpz8I/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/XYky7sHpz8I/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/XYky7sHpz8I/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Active Momentum Fund Closes on 22nd July Invest now!",
+      "description": "Trends don’t wait, and neither should your investments. ICICI Prudential Active Momentum Fund aims to help you stay in sync with the market’s rhythm. Invest now! \n\nNFO closes on July 22.\n\n#ICICIPrudentialMutualFund #MomentumFund #NFOClosingSoon  #MutualFundsIndia #ActiveInvesting #InvestmentOpportunity"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT20S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7456",
+    "likeCount": "19",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

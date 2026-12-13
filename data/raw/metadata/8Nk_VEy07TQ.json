@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "A69e4MXiwVrdCKGrC78s2xnO6B0",
+  "id": "8Nk_VEy07TQ",
+  "snippet": {
+    "publishedAt": "2024-05-14T12:02:37Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Business Cycle Fund Explained | ICICI Prudential Mutual Fund",
+    "description": "Imagine an investment that adapts to the economy, just like you adjust your driving. Different sectors perform differently during economic cycles. The Business Cycle Fund does the strategic investing for you, automatically adjusting your holdings to aim for maximum benefits.\n\nExplore more at:  https://bit.ly/3WH7jkm\n\n#ICICIPrudentialMutualFund #MutualFund #Investments #SIP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/8Nk_VEy07TQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/8Nk_VEy07TQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/8Nk_VEy07TQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/8Nk_VEy07TQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/8Nk_VEy07TQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Business Cycle Fund Explained | ICICI Prudential Mutual Fund",
+      "description": "Imagine an investment that adapts to the economy, just like you adjust your driving. Different sectors perform differently during economic cycles. The Business Cycle Fund does the strategic investing for you, automatically adjusting your holdings to aim for maximum benefits.\n\nExplore more at:  https://bit.ly/3WH7jkm\n\n#ICICIPrudentialMutualFund #MutualFund #Investments #SIP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2332",
+    "likeCount": "27",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

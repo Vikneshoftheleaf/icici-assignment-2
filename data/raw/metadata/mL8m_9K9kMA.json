@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "aKoBhkb2LVOlb9wsDEjnmEonIps",
+  "id": "mL8m_9K9kMA",
+  "snippet": {
+    "publishedAt": "2022-10-18T08:31:00Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Opportunities, Delivered! | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+    "description": "Want one more reason to celebrate? Now you can join the development of the swiftly growing industry around the world! With ICICI Prudential Transportation and Logistics Fund, start the journey before October 20th, hurry! \n\nTo know more, click here: https://bit.ly/3TrQa9j\n\n#ICICIPrudentialMutualFund #Investments #Transportation #Logistics",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/mL8m_9K9kMA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/mL8m_9K9kMA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/mL8m_9K9kMA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/mL8m_9K9kMA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/mL8m_9K9kMA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Opportunities, Delivered! | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+      "description": "Want one more reason to celebrate? Now you can join the development of the swiftly growing industry around the world! With ICICI Prudential Transportation and Logistics Fund, start the journey before October 20th, hurry! \n\nTo know more, click here: https://bit.ly/3TrQa9j\n\n#ICICIPrudentialMutualFund #Investments #Transportation #Logistics"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2577",
+    "likeCount": "58",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

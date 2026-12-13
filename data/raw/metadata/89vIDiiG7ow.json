@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ekratydPdwQuqKQFM5Dl1_uhkgQ",
+  "id": "89vIDiiG7ow",
+  "snippet": {
+    "publishedAt": "2024-02-13T11:06:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Understanding ICICI Prudential Business Cycle Fund with Mr. Anish Tawakley",
+    "description": "Break free from the hassle of switching funds depending upon the market cycles with the ICICI Prudential Business Cycle Fund! While you stay invested, your portfolio can keep adapting to different market conditions. Here's Mr. Anish Tawakley, Deputy CIO - Equity, ICICI Prudential AMC explaining the strategy used by this fund for long term wealth generation.\n\nWatch the entire video to understand how you can invest in the fund.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #BusinessCycleFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/89vIDiiG7ow/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/89vIDiiG7ow/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/89vIDiiG7ow/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/89vIDiiG7ow/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/89vIDiiG7ow/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Understanding ICICI Prudential Business Cycle Fund with Mr. Anish Tawakley",
+      "description": "Break free from the hassle of switching funds depending upon the market cycles with the ICICI Prudential Business Cycle Fund! While you stay invested, your portfolio can keep adapting to different market conditions. Here's Mr. Anish Tawakley, Deputy CIO - Equity, ICICI Prudential AMC explaining the strategy used by this fund for long term wealth generation.\n\nWatch the entire video to understand how you can invest in the fund.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #BusinessCycleFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M7S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "9360",
+    "likeCount": "120",
+    "favoriteCount": "0",
+    "commentCount": "10"
+  }
+}

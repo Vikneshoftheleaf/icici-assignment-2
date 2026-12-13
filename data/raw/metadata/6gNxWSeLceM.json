@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "UCdN0HCkoGU-V-SPciYpVN9BlzA",
+  "id": "6gNxWSeLceM",
+  "snippet": {
+    "publishedAt": "2024-08-28T07:16:36Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Welcome to Finance Flashback - Season 2!",
+    "description": "Welcome to Season 2 of Finance Flashback by ICICI Prudential Mutual Fund—the podcast where we dive into history’s most intriguing investment stories and uncover the timeless lessons they hold. On the show, we learn how history’s biggest financial legends built their fortunes and you can use their strategies to boost your own investments.\n\nJoin Paritosh Anand as he unravels these powerful stories and translates them into practical advice for today’s investors.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/6gNxWSeLceM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/6gNxWSeLceM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/6gNxWSeLceM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/6gNxWSeLceM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/6gNxWSeLceM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Welcome to Finance Flashback - Season 2!",
+      "description": "Welcome to Season 2 of Finance Flashback by ICICI Prudential Mutual Fund—the podcast where we dive into history’s most intriguing investment stories and uncover the timeless lessons they hold. On the show, we learn how history’s biggest financial legends built their fortunes and you can use their strategies to boost your own investments.\n\nJoin Paritosh Anand as he unravels these powerful stories and translates them into practical advice for today’s investors."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "394404",
+    "likeCount": "23",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

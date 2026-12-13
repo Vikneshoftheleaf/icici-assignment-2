@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "GqC5zsqHCrA_bTLAbkLKcZB_QvA",
+  "id": "ZjuvSmwYDJw",
+  "snippet": {
+    "publishedAt": "2022-04-05T03:34:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Aim to capitalize on India’s housing trends | ICICI Prudential Housing Opportunities Fund",
+    "description": "Our new fund offer with a housing theme is here to potentially boost your portfolio. Invest in the ICICI Prudential Housing Opportunities Fund before the NFO closes on 11th april 2022. \n\nKnow more here - https://bit.ly/3LxVFiO \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZjuvSmwYDJw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZjuvSmwYDJw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZjuvSmwYDJw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZjuvSmwYDJw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZjuvSmwYDJw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Aim to capitalize on India’s housing trends | ICICI Prudential Housing Opportunities Fund",
+      "description": "Our new fund offer with a housing theme is here to potentially boost your portfolio. Invest in the ICICI Prudential Housing Opportunities Fund before the NFO closes on 11th april 2022. \n\nKnow more here - https://bit.ly/3LxVFiO \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1270",
+    "likeCount": "15",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

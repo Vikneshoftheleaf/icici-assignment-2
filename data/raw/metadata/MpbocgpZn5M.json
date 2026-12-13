@@ -1,0 +1,86 @@
+{
+  "kind": "youtube#video",
+  "etag": "4BsPhhMLEiUTBrV3CBJa71Yc8TM",
+  "id": "MpbocgpZn5M",
+  "snippet": {
+    "publishedAt": "2026-08-19T12:30:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What Decides This Fund's Equity Level Daily? | Ft. Mr. Rajat Chandak | Fund Manager Series",
+    "description": "How does the fund decide its equity level every day?\nAn in-house model suggests the equity level of the fund on a daily basis, built on 4-5 factors.\nValuation is one parameter, using the market's price-to-book. Macro variables also go in, like crude oil prices, since India depends on huge imports for its energy needs, so rising crude makes the model cautious.\nCurrency is looked at in reverse. A depreciating rupee is seen a little positively, as export competitiveness improves. Interest rates are also a factor, since rising rates typically cool the economy.\n\nKnow more about the ICICI Prudential Balanced Advantage Fund. Visit our website to learn more.\n\nWatch the full conversation with Mr. Rajat Chandak on our YouTube channel.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #MutualFund #BalancedAdvantageFund #AssetAllocationModel #MarketValuations",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/MpbocgpZn5M/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/MpbocgpZn5M/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/MpbocgpZn5M/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/MpbocgpZn5M/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/MpbocgpZn5M/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/MpbocgpZn5M/sardefault.jpg",
+        "width": 1536,
+        "height": 2731
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "what decides equity level daily",
+      "rajat chandak",
+      "icici prudential mutual fund",
+      "fund manager series",
+      "dynamic asset allocation model",
+      "balanced advantage fund equity allocation",
+      "daily equity rebalancing",
+      "in house valuation model",
+      "asset allocation strategy",
+      "hybrid mutual funds india",
+      "equity valuation parameters",
+      "market valuation model",
+      "risk management in mutual funds",
+      "smart asset allocation",
+      "mutual fund fund manager insights",
+      "equity debt rebalancing",
+      "investing strategy"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What Decides This Fund's Equity Level Daily? | Ft. Mr. Rajat Chandak | Fund Manager Series",
+      "description": "How does the fund decide its equity level every day?\nAn in-house model suggests the equity level of the fund on a daily basis, built on 4-5 factors.\nValuation is one parameter, using the market's price-to-book. Macro variables also go in, like crude oil prices, since India depends on huge imports for its energy needs, so rising crude makes the model cautious.\nCurrency is looked at in reverse. A depreciating rupee is seen a little positively, as export competitiveness improves. Interest rates are also a factor, since rising rates typically cool the economy.\n\nKnow more about the ICICI Prudential Balanced Advantage Fund. Visit our website to learn more.\n\nWatch the full conversation with Mr. Rajat Chandak on our YouTube channel.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #MutualFund #BalancedAdvantageFund #AssetAllocationModel #MarketValuations"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "957",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

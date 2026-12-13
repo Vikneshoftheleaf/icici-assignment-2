@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "WtJiGUfXYdIWH7Bl7zcmSml4Cpo",
+  "id": "onxWIRJW1Ww",
+  "snippet": {
+    "publishedAt": "2023-07-12T03:30:12Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Mutual Fund Calculator? - Watch in Kannada | ICICI Prudential Mutual Fund",
+    "description": "Planning your finances is much easier with a Mutual Fund Calculator. This calculator helps you understand how much your lumpsum investment can be worth in the future. Start here: http://bit.ly/3ENFFrQ\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MutualFundCorner #FinShorts #MutualFundCalculator \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/onxWIRJW1Ww/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/onxWIRJW1Ww/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/onxWIRJW1Ww/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/onxWIRJW1Ww/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/onxWIRJW1Ww/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Mutual Fund Calculator? - Watch in Kannada | ICICI Prudential Mutual Fund",
+      "description": "Planning your finances is much easier with a Mutual Fund Calculator. This calculator helps you understand how much your lumpsum investment can be worth in the future. Start here: http://bit.ly/3ENFFrQ\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MutualFundCorner #FinShorts #MutualFundCalculator \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "145652",
+    "likeCount": "475",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "qqyhE0B2a4gkrqW3EBCZYPgWvAs",
+  "id": "eWzQgN_-pfk",
+  "snippet": {
+    "publishedAt": "2020-12-31T12:39:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund Presents Tarakki Talks with S. Naren. (Market Outlook 2021)",
+    "description": "Mr. S Naren, ED & CIO at ICICI Prudential AMC shares his views on the Market Outlook for 2021 and our latest NFO ICICI Prudential Business Cycle Fund on #TarakkiTalks.\n(December 28th, 2020)\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/eWzQgN_-pfk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/eWzQgN_-pfk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/eWzQgN_-pfk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/eWzQgN_-pfk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/eWzQgN_-pfk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund Presents Tarakki Talks with S. Naren. (Market Outlook 2021)",
+      "description": "Mr. S Naren, ED & CIO at ICICI Prudential AMC shares his views on the Market Outlook for 2021 and our latest NFO ICICI Prudential Business Cycle Fund on #TarakkiTalks.\n(December 28th, 2020)\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT23M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7661",
+    "likeCount": "146",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

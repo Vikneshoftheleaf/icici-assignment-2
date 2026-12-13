@@ -1,0 +1,94 @@
+{
+  "kind": "youtube#video",
+  "etag": "w4W6x5Auvu674mlGDeTjkFpdfcs",
+  "id": "5YaJWS65Sn8",
+  "snippet": {
+    "publishedAt": "2026-09-28T14:30:13Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Why Investors Are Talking About SIFs",
+    "description": "A new investment option between mutual funds, PMS and AIF - understand the risks before taking the next step. \n\n#Investing #Finance #Wealth",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/5YaJWS65Sn8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/5YaJWS65Sn8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/5YaJWS65Sn8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/5YaJWS65Sn8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/5YaJWS65Sn8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/5YaJWS65Sn8/sardefault.jpg",
+        "width": 900,
+        "height": 1600
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "icici prudential mutual fund",
+      "investing for beginners",
+      "financial planning",
+      "wealth creation",
+      "investment tips",
+      "icici prudential amc",
+      "equity mutual funds",
+      "sip",
+      "mutual fund",
+      "mutual fund india",
+      "icici mf",
+      "systematic investment plan",
+      "s naren latest interview",
+      "personal finance",
+      "mutual funds",
+      "sif investment",
+      "what is sif",
+      "sif explained",
+      "invest in sif",
+      "icici sif",
+      "specialised investment fund",
+      "icici prudential",
+      "sif funds in india",
+      "what is sif investment",
+      "icici mutual fund"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Why Investors Are Talking About SIFs",
+      "description": "A new investment option between mutual funds, PMS and AIF - understand the risks before taking the next step. \n\n#Investing #Finance #Wealth"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2126",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "-7fB-tZo8VUPmwOsj8yk0b0Ghbs",
+  "id": "4KvN4v04wv4",
+  "snippet": {
+    "publishedAt": "2023-09-21T06:13:03Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Small Cap 250 Index? | ETF World | ICICI Prudential Mutual Fund",
+    "description": "Can early investments be a wise decision? With Small Cap companies, that might work in your favor. With ICICI Prudential Small Cap 250 Index Fund, you can start learning how to make the most of small cap opportunities. Explore here https://www.icicipruamc.com and watch the video for more!\n\n#ICICIPrudentialMutualFund #SmallCapIndex #ETFWorld #ETF #Investment #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/4KvN4v04wv4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/4KvN4v04wv4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/4KvN4v04wv4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/4KvN4v04wv4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/4KvN4v04wv4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Small Cap 250 Index? | ETF World | ICICI Prudential Mutual Fund",
+      "description": "Can early investments be a wise decision? With Small Cap companies, that might work in your favor. With ICICI Prudential Small Cap 250 Index Fund, you can start learning how to make the most of small cap opportunities. Explore here https://www.icicipruamc.com and watch the video for more!\n\n#ICICIPrudentialMutualFund #SmallCapIndex #ETFWorld #ETF #Investment #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M18S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "985",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

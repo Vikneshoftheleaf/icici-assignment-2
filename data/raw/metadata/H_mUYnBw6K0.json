@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "AzD5E99lLqqJkmdqW5HH7KdZSCU",
+  "id": "H_mUYnBw6K0",
+  "snippet": {
+    "publishedAt": "2022-01-08T03:45:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Expert Speaks with Mr. Chintan Haria | ICICI Prudential Silver ETF",
+    "description": "Get to know the functionality, benefits & why invest in ICICI Prudential Silver ETF (India's First Silver ETF) now with Mr. Chintan Haria, Product development & Strategy head, ICICI Prudential AMC. Click on the link to know more: https://bit.ly/3HMYmee\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/H_mUYnBw6K0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/H_mUYnBw6K0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/H_mUYnBw6K0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/H_mUYnBw6K0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/H_mUYnBw6K0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Expert Speaks with Mr. Chintan Haria | ICICI Prudential Silver ETF",
+      "description": "Get to know the functionality, benefits & why invest in ICICI Prudential Silver ETF (India's First Silver ETF) now with Mr. Chintan Haria, Product development & Strategy head, ICICI Prudential AMC. Click on the link to know more: https://bit.ly/3HMYmee\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M37S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "819",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

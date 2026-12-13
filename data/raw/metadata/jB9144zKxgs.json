@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "MaYEiakWaShONAzgmFveiPx-F1A",
+  "id": "jB9144zKxgs",
+  "snippet": {
+    "publishedAt": "2020-03-06T13:39:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Funds | Every Modern Nari Ever ft. paisa #SheCanSheInvests",
+    "description": "To all women. This Women's Day, we celebrate your Tarakki, to celebrate you. You can achieve every goal if you start early & invest regularly, & make smart investment decisions. \nTo read more about how to invest for your future visit https://www.icicipruamc.com/learn-about-mutual-funds  \n#HappyWomensDay #SheCanSheInvests #TarakkiKarein\n\nConnect with us on:\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jB9144zKxgs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jB9144zKxgs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jB9144zKxgs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jB9144zKxgs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jB9144zKxgs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Funds | Every Modern Nari Ever ft. paisa #SheCanSheInvests",
+      "description": "To all women. This Women's Day, we celebrate your Tarakki, to celebrate you. You can achieve every goal if you start early & invest regularly, & make smart investment decisions. \nTo read more about how to invest for your future visit https://www.icicipruamc.com/learn-about-mutual-funds  \n#HappyWomensDay #SheCanSheInvests #TarakkiKarein\n\nConnect with us on:\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M43S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1005731",
+    "likeCount": "57",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

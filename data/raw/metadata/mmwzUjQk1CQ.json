@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "yHprS2NeSVKRc_Hj0wbwjjLpvbk",
+  "id": "mmwzUjQk1CQ",
+  "snippet": {
+    "publishedAt": "2020-05-27T12:19:32Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - WhatsApp Assistance",
+    "description": "Tap. Type. Send. Managing investments is now that easy! Access account statements, get valuations and even Lumpsum & SIP purchases all on a single chat. Reach out to us from the comfort of your home! Save 022-33247600 in your phone and say Hi to us :)\nReach Us Now: http://wa.me/912233247600?text=Hi\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/mmwzUjQk1CQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/mmwzUjQk1CQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/mmwzUjQk1CQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/mmwzUjQk1CQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/mmwzUjQk1CQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - WhatsApp Assistance",
+      "description": "Tap. Type. Send. Managing investments is now that easy! Access account statements, get valuations and even Lumpsum & SIP purchases all on a single chat. Reach out to us from the comfort of your home! Save 022-33247600 in your phone and say Hi to us :)\nReach Us Now: http://wa.me/912233247600?text=Hi\n\n\nConnect with us\nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "12168",
+    "likeCount": "95",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

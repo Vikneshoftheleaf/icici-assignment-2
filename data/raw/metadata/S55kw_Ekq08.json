@@ -1,0 +1,81 @@
+{
+  "kind": "youtube#video",
+  "etag": "dYxd-Lyul5k1tzNM3IXzCOj4sOk",
+  "id": "S55kw_Ekq08",
+  "snippet": {
+    "publishedAt": "2018-06-18T07:42:17Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "નિવેશ કરો BHARAT 22 ETF અને ICICI Prudential BHARAT 22 FOF માં",
+    "description": "Presenting ICICI Prudential Mutual Fund's BHARAT 22 ETF, an investment vehicle that could allow you to benefit from some of the best in-class, large-scale, professionally managed public and private sector companies.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/S55kw_Ekq08/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/S55kw_Ekq08/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/S55kw_Ekq08/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/S55kw_Ekq08/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/S55kw_Ekq08/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Bharat 22 etf",
+      "ETF",
+      "ICICI Prudential",
+      "ICICI Pru MF",
+      "icici pru amc",
+      "mutual funds",
+      "icici prudential bharat 22",
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "નિવેશ કરો BHARAT 22 ETF અને ICICI Prudential BHARAT 22 FOF માં",
+      "description": "Presenting ICICI Prudential Mutual Fund's BHARAT 22 ETF, an investment vehicle that could allow you to benefit from some of the best in-class, large-scale, professionally managed public and private sector companies."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "499",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

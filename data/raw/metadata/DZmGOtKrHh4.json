@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "4sUasLU9oH0Th2S1lBY4IsKekLw",
+  "id": "DZmGOtKrHh4",
+  "snippet": {
+    "publishedAt": "2025-08-25T10:43:36Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Emergency Fund Not Earning? Try Liquid Funds Instead",
+    "description": "Tired of your emergency fund just sitting idle without earning interest? A Liquid Fund could be your smarter solution; it aims for reasonable returns with lower risk, and with Instant Redemption, even gives you instant access to your money whenever you need it. With Liquid Funds, you truly get the best of both worlds: safety plus growth. \nWatch the video to learn more!\n\n#LiquidFund #EmergencyFund #SmartInvesting #ICICIPrudentialMutualFund #DebtFunds #MoneyMarketFunds #MutualFundInvesting #LowRiskInvestments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DZmGOtKrHh4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DZmGOtKrHh4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DZmGOtKrHh4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DZmGOtKrHh4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/DZmGOtKrHh4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Emergency Fund Not Earning? Try Liquid Funds Instead",
+      "description": "Tired of your emergency fund just sitting idle without earning interest? A Liquid Fund could be your smarter solution; it aims for reasonable returns with lower risk, and with Instant Redemption, even gives you instant access to your money whenever you need it. With Liquid Funds, you truly get the best of both worlds: safety plus growth. \nWatch the video to learn more!\n\n#LiquidFund #EmergencyFund #SmartInvesting #ICICIPrudentialMutualFund #DebtFunds #MoneyMarketFunds #MutualFundInvesting #LowRiskInvestments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "15595",
+    "likeCount": "85",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "GTLD4R668BPJlPn5aNxD5R3PXXE",
+  "id": "ckOAPdBSgBg",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:06:46Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Infrastructure Fund | ICICI Prudential Mutual Fund - Malayalam",
+    "description": "Who knew, smoother roads could lead to strong portfolios!\nICICI Prudential Infrastructure Fund invests in the growing infrastructure of the country by selecting the stocks that are behind this growth.\n\nWatch the video to know all about it and aim to benefit from the growth story.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #Infrastructure",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ckOAPdBSgBg/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ckOAPdBSgBg/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ckOAPdBSgBg/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ckOAPdBSgBg/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ckOAPdBSgBg/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Infrastructure Fund | ICICI Prudential Mutual Fund - Malayalam",
+      "description": "Who knew, smoother roads could lead to strong portfolios!\nICICI Prudential Infrastructure Fund invests in the growing infrastructure of the country by selecting the stocks that are behind this growth.\n\nWatch the video to know all about it and aim to benefit from the growth story.\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #Infrastructure"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M38S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "136",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "f0JKxdKuGXTPlVElpiUfBh4oNUY",
+  "id": "jKx-r0rSWpI",
+  "snippet": {
+    "publishedAt": "2025-08-27T06:57:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Ganesh Chaturthi",
+    "description": "On this auspicious day, let’s remember: wisdom is wealth. The more you learn about Mutual Funds, the stronger your steps towards the future. \nHappy Ganesh Chaturthi ✨\n\n#GaneshChaturthi #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jKx-r0rSWpI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jKx-r0rSWpI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jKx-r0rSWpI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jKx-r0rSWpI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jKx-r0rSWpI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Ganesh Chaturthi",
+      "description": "On this auspicious day, let’s remember: wisdom is wealth. The more you learn about Mutual Funds, the stronger your steps towards the future. \nHappy Ganesh Chaturthi ✨\n\n#GaneshChaturthi #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "10214",
+    "likeCount": "58",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

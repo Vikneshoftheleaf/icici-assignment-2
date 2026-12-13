@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "zXRhv1MToTUwf2XLC8DRoEQ_oes",
+  "id": "y46TlqdXhLw",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:21:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is an NFO? - Watch in Malayalam | ICICI Prudential Mutual Fund | #MutualFundCorner",
+    "description": "A new fund offer is like discovering something new. Find new ways to invest and grow your portfolio by keeping a tab on the NFOs to invest in a future first manner! \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #NFO #Future #Investment #MutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/y46TlqdXhLw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/y46TlqdXhLw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/y46TlqdXhLw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/y46TlqdXhLw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/y46TlqdXhLw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is an NFO? - Watch in Malayalam | ICICI Prudential Mutual Fund | #MutualFundCorner",
+      "description": "A new fund offer is like discovering something new. Find new ways to invest and grow your portfolio by keeping a tab on the NFOs to invest in a future first manner! \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #NFO #Future #Investment #MutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3890",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

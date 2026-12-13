@@ -1,0 +1,80 @@
+{
+  "kind": "youtube#video",
+  "etag": "MXLXV9SxCAHqDlz_KgIbQwqReaU",
+  "id": "1jheTmzPfU0",
+  "snippet": {
+    "publishedAt": "2024-03-14T05:25:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is a Mutual Fund Factsheet? | ICICI Prudential Mutual Fund | Fundly Talks",
+    "description": "How to read a mutual fund factsheet? Learn what a fund factsheet is, key metrics to analyze, portfolio holdings, and performance tables. #MutualFundFactsheet #MutualFunds #Investing #ICICIPrudentialMF\n\n📌 About This Video:\nBefore investing in any mutual fund scheme, understanding its key facts and figures is essential. In this episode of #FundlyTalks, we present the ultimate guide on How to Read a Mutual Fund Factsheet.\n\nLearn how Asset Management Companies (AMCs) update factsheets every month, what basic scheme details mean (NAV, AUM, Exit Load, Riskometer), how to evaluate fund manager track records, how to analyze portfolio holdings & sector allocation, and how to read performance comparison tables against benchmarks.\n\n🔍 What You Will Learn:\n• What is a mutual fund factsheet and why is it updated monthly?\n• Basic Scheme Info: NAV, AUM, benchmark index, minimum investment, and exit load\n• Understanding the Scheme Riskometer\n• Checking fund manager experience & track record\n• Portfolio Breakdown: Top 10 holdings and sector allocation\n• Performance Analysis: Historical returns vs benchmark & additional benchmark\n• Expense ratio, cost implications, and risk-return ratios\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction to Fundly Talks: What is a Mutual Fund Factsheet?\n00:13 – Why Factsheets Matter for Investors\n00:41 – Section 1: Basic Scheme Details & Riskometer (NAV, AUM, Benchmark)\n00:59 – Section 2: Fund Manager Credentials & Experience\n01:11 – Section 3: Portfolio Breakdown (Holdings & Sector Allocation)\n01:31 – Section 4: Performance Analysis & Historical Returns\n02:05 – Section 5: Expense Ratio & Key Risk-Return Ratios\n02:30 – Summary & Conclusion\n02:52 – Outro & Mandatory Disclaimer",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/1jheTmzPfU0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/1jheTmzPfU0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/1jheTmzPfU0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/1jheTmzPfU0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/1jheTmzPfU0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "what is mutual fund factsheet",
+      "mutual fund factsheet analysis",
+      "mutual fund factsheet explained",
+      "how to choose mutual funds",
+      "mutual fund portfolio holdings",
+      "fund factsheet key metrics",
+      "icici prudential mutual fund",
+      "fundly talks",
+      "mutual fund nav and aum",
+      "riskometer in mutual funds",
+      "mutual fund performance analysis",
+      "mutual fund returns vs benchmark",
+      "expense ratio mutual funds",
+      "mutual fund basics for beginners",
+      "investing in mutual funds",
+      "how to read mutual fund factsheet"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "What is a Mutual Fund Factsheet? | ICICI Prudential Mutual Fund | Fundly Talks",
+      "description": "How to read a mutual fund factsheet? Learn what a fund factsheet is, key metrics to analyze, portfolio holdings, and performance tables. #MutualFundFactsheet #MutualFunds #Investing #ICICIPrudentialMF\n\n📌 About This Video:\nBefore investing in any mutual fund scheme, understanding its key facts and figures is essential. In this episode of #FundlyTalks, we present the ultimate guide on How to Read a Mutual Fund Factsheet.\n\nLearn how Asset Management Companies (AMCs) update factsheets every month, what basic scheme details mean (NAV, AUM, Exit Load, Riskometer), how to evaluate fund manager track records, how to analyze portfolio holdings & sector allocation, and how to read performance comparison tables against benchmarks.\n\n🔍 What You Will Learn:\n• What is a mutual fund factsheet and why is it updated monthly?\n• Basic Scheme Info: NAV, AUM, benchmark index, minimum investment, and exit load\n• Understanding the Scheme Riskometer\n• Checking fund manager experience & track record\n• Portfolio Breakdown: Top 10 holdings and sector allocation\n• Performance Analysis: Historical returns vs benchmark & additional benchmark\n• Expense ratio, cost implications, and risk-return ratios\n\n⏱️ Timestamps / Chapters:\n00:00 – Introduction to Fundly Talks: What is a Mutual Fund Factsheet?\n00:13 – Why Factsheets Matter for Investors\n00:41 – Section 1: Basic Scheme Details & Riskometer (NAV, AUM, Benchmark)\n00:59 – Section 2: Fund Manager Credentials & Experience\n01:11 – Section 3: Portfolio Breakdown (Holdings & Sector Allocation)\n01:31 – Section 4: Performance Analysis & Historical Returns\n02:05 – Section 5: Expense Ratio & Key Risk-Return Ratios\n02:30 – Summary & Conclusion\n02:52 – Outro & Mandatory Disclaimer"
+    },
+    "defaultAudioLanguage": "en-IN"
+  },
+  "contentDetails": {
+    "duration": "PT2M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1180",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

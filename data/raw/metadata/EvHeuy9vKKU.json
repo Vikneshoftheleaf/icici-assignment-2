@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "acU8eYD6AlqI0mshmh23zHDPvVI",
+  "id": "EvHeuy9vKKU",
+  "snippet": {
+    "publishedAt": "2025-07-18T08:33:22Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Active Momentum Fund Closes on 22nd July",
+    "description": "Just like chartbusters, momentum stocks thrive once they gather the right pace. ICICI Prudential Active Momentum Fund aims to catch the beat and ride the climb. Explore it now!\n\nNFO closes on July 22.\n\n#ICICIPrudentialMutualFund #MomentumFund #NFOClosingSoon  #MutualFundsIndia #ActiveInvesting #InvestmentOpportunity",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/EvHeuy9vKKU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/EvHeuy9vKKU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/EvHeuy9vKKU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/EvHeuy9vKKU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/EvHeuy9vKKU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Active Momentum Fund Closes on 22nd July",
+      "description": "Just like chartbusters, momentum stocks thrive once they gather the right pace. ICICI Prudential Active Momentum Fund aims to catch the beat and ride the climb. Explore it now!\n\nNFO closes on July 22.\n\n#ICICIPrudentialMutualFund #MomentumFund #NFOClosingSoon  #MutualFundsIndia #ActiveInvesting #InvestmentOpportunity"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "6216",
+    "likeCount": "30",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

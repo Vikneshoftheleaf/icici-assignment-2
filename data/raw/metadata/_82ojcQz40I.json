@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "gX9DD6RHQRwyovR7abVISwQtLrg",
+  "id": "_82ojcQz40I",
+  "snippet": {
+    "publishedAt": "2025-10-02T10:12:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Dussehra!",
+    "description": "This Dussehra, defeat the evils of delay, doubt, and distraction. 🏹\nLet the goodness of disciplined investment in a Mutual Funds guide your wealth towards growth. ✨\nWith Systematic Investment Plan (SIP), you invest regularly and stay on track towards your financial goals. \nHappy Dussehra!\n\n#ICICIPrudentialMutualFund #Dussehra2025 #HappyDussehra #GrowthStory",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_82ojcQz40I/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_82ojcQz40I/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_82ojcQz40I/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_82ojcQz40I/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_82ojcQz40I/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Dussehra!",
+      "description": "This Dussehra, defeat the evils of delay, doubt, and distraction. 🏹\nLet the goodness of disciplined investment in a Mutual Funds guide your wealth towards growth. ✨\nWith Systematic Investment Plan (SIP), you invest regularly and stay on track towards your financial goals. \nHappy Dussehra!\n\n#ICICIPrudentialMutualFund #Dussehra2025 #HappyDussehra #GrowthStory"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3170",
+    "likeCount": "13",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

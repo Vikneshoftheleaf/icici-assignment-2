@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "0NB4mqaqY_HBGAFKDDM3MZhonZs",
+  "id": "fryG7HFVQSQ",
+  "snippet": {
+    "publishedAt": "2023-09-21T06:12:39Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Advantages of ETF | ETF World | ICICI Prudential Mutual Fund",
+    "description": "Lower expense ratios, Index tracking, passive investments, trading flexibility and diversification are just a few. Watch the video to know what ETF schemes can do for your portfolio and your long term financial plan! \n\n#ICICIPrudentialMutualFund #ETFFund #ETFWorld #ETF #Investment #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fryG7HFVQSQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fryG7HFVQSQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fryG7HFVQSQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fryG7HFVQSQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fryG7HFVQSQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Advantages of ETF | ETF World | ICICI Prudential Mutual Fund",
+      "description": "Lower expense ratios, Index tracking, passive investments, trading flexibility and diversification are just a few. Watch the video to know what ETF schemes can do for your portfolio and your long term financial plan! \n\n#ICICIPrudentialMutualFund #ETFFund #ETFWorld #ETF #Investment #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "857",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

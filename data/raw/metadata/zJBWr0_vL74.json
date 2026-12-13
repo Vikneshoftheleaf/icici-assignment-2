@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "qp-6Bb67QMBfv16qlXH7rpMC_P4",
+  "id": "zJBWr0_vL74",
+  "snippet": {
+    "publishedAt": "2022-01-21T03:41:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "An opportunity to take your portfolio global",
+    "description": "Here’s your chance to diversify your portfolio by investing in global companies like oil & gold and expand your horizons. Invest in the ICICI Prudential Strategic Metals and Energy Equity Fund of Fund today! Hurry, NFO closes on January 31st 2022.\nLink:  https://bit.ly/33Ho8lM\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zJBWr0_vL74/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zJBWr0_vL74/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zJBWr0_vL74/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zJBWr0_vL74/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zJBWr0_vL74/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "An opportunity to take your portfolio global",
+      "description": "Here’s your chance to diversify your portfolio by investing in global companies like oil & gold and expand your horizons. Invest in the ICICI Prudential Strategic Metals and Energy Equity Fund of Fund today! Hurry, NFO closes on January 31st 2022.\nLink:  https://bit.ly/33Ho8lM\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT49S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1471",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

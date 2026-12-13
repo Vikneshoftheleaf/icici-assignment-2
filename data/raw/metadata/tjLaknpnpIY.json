@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "VJRfgsyKs24C9nj3Dx2lHTzLXL4",
+  "id": "tjLaknpnpIY",
+  "snippet": {
+    "publishedAt": "2025-11-14T05:30:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Children’s Fund: The Gift That Lets Kids Dream Big",
+    "description": "Every year, we gift our children toys and games that bring a smile, but what if this Children’s Day, you could give something more meaningful? With Children’s Fund, you can empower your little ones to dream big, explore their own path, and start building a future they aspire to. Because the most valuable gift isn’t just for today, it’s for their tomorrow. Nurture their dreams and help them become the little investors of a brighter future. Watch the video to learn more! \n\n#ChildrensFund #MutualFundsForChildren #SmartParenting #EducationPlanning #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/tjLaknpnpIY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/tjLaknpnpIY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/tjLaknpnpIY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/tjLaknpnpIY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/tjLaknpnpIY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Children’s Fund: The Gift That Lets Kids Dream Big",
+      "description": "Every year, we gift our children toys and games that bring a smile, but what if this Children’s Day, you could give something more meaningful? With Children’s Fund, you can empower your little ones to dream big, explore their own path, and start building a future they aspire to. Because the most valuable gift isn’t just for today, it’s for their tomorrow. Nurture their dreams and help them become the little investors of a brighter future. Watch the video to learn more! \n\n#ChildrensFund #MutualFundsForChildren #SmartParenting #EducationPlanning #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4513",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

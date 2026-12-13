@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "I8LDSdv8wVyrgt_6IYN32sjyh6I",
+  "id": "mERH2qIjZNY",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:15:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Want to Invest in Global Leaders? Meet ICICI Prudential MNC Fund- Telugu",
+    "description": "We use MNC services every day, but what if we could grow with them too? With ICICI Prudential MNC Fund, you get the opportunity to get exposure towards top multinational companies (MNCs)! This equity scheme aims to generate long term capital appreciation by investing in MNCs with a strong presence in India. If you're looking for a smart way to get exposure towards globally renowned brands, this could be a great option!\nWatch the video to learn more!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/mERH2qIjZNY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/mERH2qIjZNY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/mERH2qIjZNY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/mERH2qIjZNY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/mERH2qIjZNY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Want to Invest in Global Leaders? Meet ICICI Prudential MNC Fund- Telugu",
+      "description": "We use MNC services every day, but what if we could grow with them too? With ICICI Prudential MNC Fund, you get the opportunity to get exposure towards top multinational companies (MNCs)! This equity scheme aims to generate long term capital appreciation by investing in MNCs with a strong presence in India. If you're looking for a smart way to get exposure towards globally renowned brands, this could be a great option!\nWatch the video to learn more!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M38S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "786",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

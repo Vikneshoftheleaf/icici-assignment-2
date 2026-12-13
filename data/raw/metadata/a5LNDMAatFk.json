@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "9I79EZFYBdFC9X2p1OiuPqLBeM0",
+  "id": "a5LNDMAatFk",
+  "snippet": {
+    "publishedAt": "2020-10-28T10:43:50Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund Presents #ETFSimplified",
+    "description": "Exchange Traded Funds or ETFs are passively managed funds that trade like stocks on an exchange and aim to generate returns, subject to tracking error, by replicating its underlying index. The investors can easily buy and sell their units in #ETFs at any given point of time on the stock market. Want to know more about these funds?\n\nIn this #ETFSimplified live session, Mr. Nitin Kabadi, Head of ETF Business - ICICI Prudential Mutual Fund, is here to help you understand the basic of ETFs. Watch this video to get some insights, how to get started with these funds and how they differ from index funds.\n\nSession starts at: 2:32\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/a5LNDMAatFk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/a5LNDMAatFk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/a5LNDMAatFk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/a5LNDMAatFk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/a5LNDMAatFk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund Presents #ETFSimplified",
+      "description": "Exchange Traded Funds or ETFs are passively managed funds that trade like stocks on an exchange and aim to generate returns, subject to tracking error, by replicating its underlying index. The investors can easily buy and sell their units in #ETFs at any given point of time on the stock market. Want to know more about these funds?\n\nIn this #ETFSimplified live session, Mr. Nitin Kabadi, Head of ETF Business - ICICI Prudential Mutual Fund, is here to help you understand the basic of ETFs. Watch this video to get some insights, how to get started with these funds and how they differ from index funds.\n\nSession starts at: 2:32\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT11M15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "980",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

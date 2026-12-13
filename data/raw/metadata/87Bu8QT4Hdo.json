@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "YjdEC8fp766OgSDW_XSYRd3vpKE",
+  "id": "87Bu8QT4Hdo",
+  "snippet": {
+    "publishedAt": "2026-09-22T08:30:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Is investing really just arithmetic?",
+    "description": "Mr. S Naren, ED & CIO, ICICI Prudential AMC, decodes a belief most investors hold, that investing is a numbers game. In his words, it is far from arithmetic; it is a set of probabilistic judgments that can go right or can go wrong.\n\nThat is exactly why asset allocation matters, and why a focus on large cap stocks adds a layer of safety, since a good chunk of them will surely continue to exist. As he recalls from the '90s cycle, it was only some of the smallest companies that actually failed.\n\n#SankaranNaren #ICICIPrudentialAMC #AssetAllocation #InvestingWisdom #LargeCap",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/87Bu8QT4Hdo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/87Bu8QT4Hdo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/87Bu8QT4Hdo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/87Bu8QT4Hdo/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/87Bu8QT4Hdo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/87Bu8QT4Hdo/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Is investing really just arithmetic?",
+      "description": "Mr. S Naren, ED & CIO, ICICI Prudential AMC, decodes a belief most investors hold, that investing is a numbers game. In his words, it is far from arithmetic; it is a set of probabilistic judgments that can go right or can go wrong.\n\nThat is exactly why asset allocation matters, and why a focus on large cap stocks adds a layer of safety, since a good chunk of them will surely continue to exist. As he recalls from the '90s cycle, it was only some of the smallest companies that actually failed.\n\n#SankaranNaren #ICICIPrudentialAMC #AssetAllocation #InvestingWisdom #LargeCap"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT45S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "18873",
+    "likeCount": "65",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

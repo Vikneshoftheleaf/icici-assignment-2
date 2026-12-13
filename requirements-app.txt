@@ -1,0 +1,7 @@
+-r requirements-kb.txt
+Flask>=3.0,<4
+google-genai>=1.0,<2
+python-dotenv>=1.0,<2
+Markdown>=3.7,<4
+bleach>=6.2,<7
+openpyxl>=3.1,<4

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "EhqU33smL7F0e9B_RCB79NJALgQ",
+  "id": "n9uri-2ecX8",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:08:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Thematic Advantage Fund (FOF) | ICICI Prudential Mutual Fund - Malayalam",
+    "description": "Tired of researching the next big theme to invest? Here's a Scheme, that does it for you. \n\nICICI Prudential Thematic Advantage Fund (FOF) is a Fund of Funds Scheme that allocates funds between various sectors and themes so you don't miss out on any opportunity.\n\nWatch the video to know more!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #ThematicInvesting",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/n9uri-2ecX8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/n9uri-2ecX8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/n9uri-2ecX8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/n9uri-2ecX8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/n9uri-2ecX8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Thematic Advantage Fund (FOF) | ICICI Prudential Mutual Fund - Malayalam",
+      "description": "Tired of researching the next big theme to invest? Here's a Scheme, that does it for you. \n\nICICI Prudential Thematic Advantage Fund (FOF) is a Fund of Funds Scheme that allocates funds between various sectors and themes so you don't miss out on any opportunity.\n\nWatch the video to know more!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #ThematicInvesting"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1075453",
+    "likeCount": "5669",
+    "favoriteCount": "0",
+    "commentCount": "64"
+  }
+}

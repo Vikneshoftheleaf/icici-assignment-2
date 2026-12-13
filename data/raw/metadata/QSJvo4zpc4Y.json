@@ -1,0 +1,72 @@
+{
+  "kind": "youtube#video",
+  "etag": "YjKc4QPxFPHME9vGSxh5sRh-nVY",
+  "id": "QSJvo4zpc4Y",
+  "snippet": {
+    "publishedAt": "2016-05-16T12:30:12Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF-Market Outlook - 2015",
+    "description": "Sankaran Naren-CIO, ICICI Prudential AMC Ltd. shares his views on what is the Market Outlook of 2015.\n\nConnect With Us:\nWebsite: http://www.icicipruamc.com/\nFacebook: https://www.facebook.com/iciciprumf\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: http://www.linkedin.com/company/38882...",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/QSJvo4zpc4Y/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/QSJvo4zpc4Y/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/QSJvo4zpc4Y/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/QSJvo4zpc4Y/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/QSJvo4zpc4Y/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Microsoft Outlook (Software)",
+      "Market (Building Function)",
+      "Finance (Industry)",
+      "Finance",
+      "MutualFunds",
+      "MutualFund",
+      "Year2015",
+      "FinancialYear",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF-Market Outlook - 2015",
+      "description": "Sankaran Naren-CIO, ICICI Prudential AMC Ltd. shares his views on what is the Market Outlook of 2015.\n\nConnect With Us:\nWebsite: http://www.icicipruamc.com/\nFacebook: https://www.facebook.com/iciciprumf\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: http://www.linkedin.com/company/38882..."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT4M5S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1579",
+    "likeCount": "5",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

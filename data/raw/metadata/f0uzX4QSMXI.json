@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "-C9RBdmdWyesKm4gnISV9c7Q81E",
+  "id": "f0uzX4QSMXI",
+  "snippet": {
+    "publishedAt": "2023-01-23T11:47:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are ETFs? | Mutual Fund Corner | ICICI Prudential Mutual Fund",
+    "description": "Exchanged Traded Funds are just like mutual funds but the only difference is that they are a basket of stocks. Investing in an Exchange Traded Fund is an efficient way to diversify your portfolio without the need to select individual stocks and bonds. So diversify your portfolio today and invest in ETF schemes!\n\nCome join our community, follow us on\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/f0uzX4QSMXI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/f0uzX4QSMXI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/f0uzX4QSMXI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/f0uzX4QSMXI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/f0uzX4QSMXI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are ETFs? | Mutual Fund Corner | ICICI Prudential Mutual Fund",
+      "description": "Exchanged Traded Funds are just like mutual funds but the only difference is that they are a basket of stocks. Investing in an Exchange Traded Fund is an efficient way to diversify your portfolio without the need to select individual stocks and bonds. So diversify your portfolio today and invest in ETF schemes!\n\nCome join our community, follow us on\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M22S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "215",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

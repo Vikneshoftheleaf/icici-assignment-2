@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "HtALiuAhS1MrKvDB7tCWDx0Ydq4",
+  "id": "Ig4WE9gYld0",
+  "snippet": {
+    "publishedAt": "2026-09-15T13:30:21Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Why Flexibility Matters When Markets Change 🏏",
+    "description": "In cricket, having options matters when the game changes. 🏏\n\nFlexi Cap Funds work with a similar idea — giving fund managers the flexibility to invest across large-cap, mid-cap and small-cap companies, in line with the fund’s investment objective and strategy as market conditions change.\n\nExplore how Flexi Cap Funds bring flexibility to equity investing. 📊\n\nDisclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Ig4WE9gYld0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Ig4WE9gYld0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Ig4WE9gYld0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Ig4WE9gYld0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Ig4WE9gYld0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/Ig4WE9gYld0/sardefault.jpg",
+        "width": 900,
+        "height": 1600
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Why Flexibility Matters When Markets Change 🏏",
+      "description": "In cricket, having options matters when the game changes. 🏏\n\nFlexi Cap Funds work with a similar idea — giving fund managers the flexibility to invest across large-cap, mid-cap and small-cap companies, in line with the fund’s investment objective and strategy as market conditions change.\n\nExplore how Flexi Cap Funds bring flexibility to equity investing. 📊\n\nDisclaimer: Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing.\n\n#FlexiCapFunds #MutualFund #Investing #FinancialPlanning #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "752",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "gPI6dfq3cUJdiPUIZQrkB0m9I-k",
+  "id": "H0br2bq0ExM",
+  "snippet": {
+    "publishedAt": "2019-12-25T07:55:15Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Get set for a SIP-Hop welcome to the Year of SIP!",
+    "description": "New year ke liye ho jao taiyyar, because yeh hai resolutions achieve karne ka saal! Get set for a SIP-Hop welcome to the Year of SIP!\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/H0br2bq0ExM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/H0br2bq0ExM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/H0br2bq0ExM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/H0br2bq0ExM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/H0br2bq0ExM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Get set for a SIP-Hop welcome to the Year of SIP!",
+      "description": "New year ke liye ho jao taiyyar, because yeh hai resolutions achieve karne ka saal! Get set for a SIP-Hop welcome to the Year of SIP!\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1575222",
+    "likeCount": "25",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

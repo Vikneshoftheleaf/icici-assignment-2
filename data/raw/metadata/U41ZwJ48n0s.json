@@ -1,0 +1,91 @@
+{
+  "kind": "youtube#video",
+  "etag": "gFB81d9BCa6pBAJvI39BQXSxU2g",
+  "id": "U41ZwJ48n0s",
+  "snippet": {
+    "publishedAt": "2026-11-03T14:30:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is a credit risk fund? | Ft. Mr. Akhil Kakkar | Fund Manager Series",
+    "description": "A credit risk fund is a fixed income fund that aims to earn through carry, which is interest income, by investing in high interest rate bonds.\nAs per SEBI categorisation, it must invest at least 65% of its portfolio in AA and below rated corporates.\n\nMr. Akhil Kakkar, Senior Fund Manager, Fixed Income, ICICI Prudential AMC, explains this in the latest episode of the Fund Manager Series.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #CreditRiskFund #FixedIncome",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/U41ZwJ48n0s/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/U41ZwJ48n0s/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/U41ZwJ48n0s/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/U41ZwJ48n0s/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/U41ZwJ48n0s/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/U41ZwJ48n0s/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "icici prudential mutual fund",
+      "retirement planning",
+      "investing for beginners",
+      "money management",
+      "financial freedom",
+      "financial literacy mutual funds",
+      "financial planning",
+      "wealth creation",
+      "investment tips",
+      "icici prudential amc",
+      "sip investment",
+      "debt mutual funds",
+      "equity mutual funds",
+      "mutual fund",
+      "s naren latest interview",
+      "personal finance",
+      "stock market news",
+      "debt funds",
+      "should you invest in a credit risk fund?",
+      "credit risk fund",
+      "credit risk funds",
+      "What is a credit risk fund?"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-IN",
+    "localized": {
+      "title": "What is a credit risk fund? | Ft. Mr. Akhil Kakkar | Fund Manager Series",
+      "description": "A credit risk fund is a fixed income fund that aims to earn through carry, which is interest income, by investing in high interest rate bonds.\nAs per SEBI categorisation, it must invest at least 65% of its portfolio in AA and below rated corporates.\n\nMr. Akhil Kakkar, Senior Fund Manager, Fixed Income, ICICI Prudential AMC, explains this in the latest episode of the Fund Manager Series.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #CreditRiskFund #FixedIncome"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1212",
+    "likeCount": "6",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

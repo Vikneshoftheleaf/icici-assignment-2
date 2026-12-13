@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "hJPlceAj8e9nhWai5XW8BWePFJs",
+  "id": "hlW3ULf-6Qk",
+  "snippet": {
+    "publishedAt": "2020-06-29T10:51:15Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Buy Low and Sell High Strategy| ICICI Prudential Balanced Advantage Fund",
+    "description": "Worried about timing the market right? Our Product Communication Head Manish R. explains the ICICI Prudential Balanced Advantage Fund that can help you aim to maximise your returns in volatile markets. To learn more about this evergreen investment, visit www.icicipruamc.com",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hlW3ULf-6Qk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hlW3ULf-6Qk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hlW3ULf-6Qk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hlW3ULf-6Qk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hlW3ULf-6Qk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Buy Low and Sell High Strategy| ICICI Prudential Balanced Advantage Fund",
+      "description": "Worried about timing the market right? Our Product Communication Head Manish R. explains the ICICI Prudential Balanced Advantage Fund that can help you aim to maximise your returns in volatile markets. To learn more about this evergreen investment, visit www.icicipruamc.com"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2054",
+    "likeCount": "43",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

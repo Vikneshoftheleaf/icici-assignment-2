@@ -1,0 +1,68 @@
+{
+  "kind": "youtube#video",
+  "etag": "mEOcsMTmhjHSNYTvpWUiAh4E0P4",
+  "id": "ZO1f7wyMtaU",
+  "snippet": {
+    "publishedAt": "2016-12-05T15:43:57Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Medical Advantage Feature from ICICI Prudential Mutual Fund",
+    "description": "Avail the added benefit of cashless hospitalization with the unique Medical Advantage Feature from ICICI Prudential Mutual Fund.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ZO1f7wyMtaU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ZO1f7wyMtaU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ZO1f7wyMtaU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ZO1f7wyMtaU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ZO1f7wyMtaU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "medical",
+      "investment",
+      "mutual fund",
+      "health",
+      "cashless"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Medical Advantage Feature from ICICI Prudential Mutual Fund",
+      "description": "Avail the added benefit of cashless hospitalization with the unique Medical Advantage Feature from ICICI Prudential Mutual Fund."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2797",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

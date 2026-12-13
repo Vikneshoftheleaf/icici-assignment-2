@@ -1,0 +1,82 @@
+{
+  "kind": "youtube#video",
+  "etag": "CUJov8hEf7mxNJdq18ntSLQVoz4",
+  "id": "8DwG1q9VWfo",
+  "snippet": {
+    "publishedAt": "2019-04-25T05:17:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Way Forward - Market Outlook & Product Recommendations",
+    "description": "Sankaran Naren, Executive Director & CIO, ICICI Prudential AMC, shares his views on the market outlook and what products and investment styles investors should look at in the present scenario.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/8DwG1q9VWfo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/8DwG1q9VWfo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/8DwG1q9VWfo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "naren",
+      "sankaran",
+      "ed",
+      "cio",
+      "executive",
+      "director",
+      "chief",
+      "investment",
+      "officer",
+      "icici",
+      "prudential",
+      "amc",
+      "asset",
+      "management",
+      "company",
+      "mutual",
+      "fund",
+      "money",
+      "invest",
+      "market",
+      "outlook",
+      "product",
+      "recommendations",
+      "election",
+      "sip",
+      "volatility",
+      "debt",
+      "equity"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Way Forward - Market Outlook & Product Recommendations",
+      "description": "Sankaran Naren, Executive Director & CIO, ICICI Prudential AMC, shares his views on the market outlook and what products and investment styles investors should look at in the present scenario."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2305",
+    "likeCount": "20",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

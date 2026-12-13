@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "D5oiSpZGNHQtDF9LEA33H9BoDj8",
+  "id": "oACpQ9UY-gk",
+  "snippet": {
+    "publishedAt": "2022-10-03T09:51:47Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Follow The New Route | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+    "description": "Enter the new era of investments and jump onto the wagon travelling towards possible growth with ICICI Prudential Transportation and Logistics Fund! Hurry as the NFO starts on October 6th to October 20th! \n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #NFO #transportation \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/oACpQ9UY-gk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/oACpQ9UY-gk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/oACpQ9UY-gk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/oACpQ9UY-gk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/oACpQ9UY-gk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Follow The New Route | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+      "description": "Enter the new era of investments and jump onto the wagon travelling towards possible growth with ICICI Prudential Transportation and Logistics Fund! Hurry as the NFO starts on October 6th to October 20th! \n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #NFO #transportation \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT24S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2156",
+    "likeCount": "34",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

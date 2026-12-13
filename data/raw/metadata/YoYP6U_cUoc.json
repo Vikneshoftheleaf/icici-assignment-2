@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Ojuo_4pZDEvjuMOP1TMrSaE3k2g",
+  "id": "YoYP6U_cUoc",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:26:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are Solution Oriented Funds? #MutualFundCorner | ICICI Prudential Mutual Fund- Kannada",
+    "description": "Solution Oriented Funds are designed to help you achieve your financial goals with ease. Whether you’re planning for your child's future or your own retirement, these schemes offer customized solutions to meet your specific needs. Discover how these schemes provide a blend of growth and stability through carefully curated portfolios of equity and debt instruments.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/YoYP6U_cUoc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/YoYP6U_cUoc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/YoYP6U_cUoc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/YoYP6U_cUoc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/YoYP6U_cUoc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are Solution Oriented Funds? #MutualFundCorner | ICICI Prudential Mutual Fund- Kannada",
+      "description": "Solution Oriented Funds are designed to help you achieve your financial goals with ease. Whether you’re planning for your child's future or your own retirement, these schemes offer customized solutions to meet your specific needs. Discover how these schemes provide a blend of growth and stability through carefully curated portfolios of equity and debt instruments."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1527",
+    "likeCount": "18",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

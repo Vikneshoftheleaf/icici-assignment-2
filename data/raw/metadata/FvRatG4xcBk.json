@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "lpLw0YcPCfxYZQTyWh-DPjlrfeI",
+  "id": "FvRatG4xcBk",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:25:52Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Discover the ICICI Prudential Value Discovery Fund: Watch in Tamil | ICICI Prudential Mutual Fund",
+    "description": "ICICI Prudential Value Discovery Fund follows a method of investing known as value investing. This means, it helps you invest in quality stocks at a discount. Watch the video to know more!\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#FunWithFunds #MutualFund #Investments #ValueDiscoveryFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/FvRatG4xcBk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/FvRatG4xcBk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/FvRatG4xcBk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/FvRatG4xcBk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/FvRatG4xcBk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Discover the ICICI Prudential Value Discovery Fund: Watch in Tamil | ICICI Prudential Mutual Fund",
+      "description": "ICICI Prudential Value Discovery Fund follows a method of investing known as value investing. This means, it helps you invest in quality stocks at a discount. Watch the video to know more!\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#FunWithFunds #MutualFund #Investments #ValueDiscoveryFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "72789",
+    "likeCount": "242",
+    "favoriteCount": "0",
+    "commentCount": "6"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#video",
+  "etag": "gyEbYcTpmVD8Yh5wmsdIjFcEUZs",
+  "id": "OA_0yuPnPWc",
+  "snippet": {
+    "publishedAt": "2020-09-18T06:07:24Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund & CNBC-TV18 present Smart Investor - An Investor Education Program.",
+    "description": "Watch the exclusive investor education series with Pankaj Mathpal & Sumaira Abidi discussing investments in Mutual Funds during volatile times with the aim to create long term wealth for investors.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/OA_0yuPnPWc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/OA_0yuPnPWc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/OA_0yuPnPWc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/OA_0yuPnPWc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#Investor #WhereToInvest #InvestmentEducation #ManageYourFinances #ICICIPrudential #MutualFund"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund & CNBC-TV18 present Smart Investor - An Investor Education Program.",
+      "description": "Watch the exclusive investor education series with Pankaj Mathpal & Sumaira Abidi discussing investments in Mutual Funds during volatile times with the aim to create long term wealth for investors."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT39M5S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1335",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

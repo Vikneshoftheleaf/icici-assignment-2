@@ -1,0 +1,72 @@
+{
+  "kind": "youtube#video",
+  "etag": "l4qMbnB6Oeha83pNsQWHijabZtQ",
+  "id": "xMfc1nLtbVQ",
+  "snippet": {
+    "publishedAt": "2016-06-23T05:02:55Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF- Market Outlook June 2016 with Mr. Chintan Haria",
+    "description": "This is the Market Outlook for the month of June 2016 presented by Mr. Chintan Haria, Fund Manager and Head - Product Development and Strategy, ICICI Prudential Mutual Fund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xMfc1nLtbVQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xMfc1nLtbVQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xMfc1nLtbVQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xMfc1nLtbVQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "iciciprumf",
+      "ICICIPRUMF",
+      "ICICI Prudential Mutual Fund",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Investing",
+      "Investments",
+      "Mutual Funds sahi hai",
+      "Best Mutual Funds",
+      "Top mutual funds",
+      "SIP",
+      "Systematic Investment Plans",
+      "ICICIPRUAMC",
+      "ICICI Prudential asset management company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF- Market Outlook June 2016 with Mr. Chintan Haria",
+      "description": "This is the Market Outlook for the month of June 2016 presented by Mr. Chintan Haria, Fund Manager and Head - Product Development and Strategy, ICICI Prudential Mutual Fund"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT4M10S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "374",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

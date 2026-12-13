@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "RR-CGxxJkWc1GMhdeUV0C49KYiQ",
+  "id": "3PhpleFECN0",
+  "snippet": {
+    "publishedAt": "2026-07-08T07:30:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Value Investing Made Simple",
+    "description": "Would you pay ₹1 Crore for a ₹50 Lakh flat?\n\nThen why buy overpriced stocks just because everyone else is?\n\nValue Funds focus on fundamentally strong companies trading below their true worth like buying ₹100 value at ₹70–80.\n\nLess hype. More value. Better long-term investing. 📈\n\n#profittiger #finance #mutualfunds #valuefunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3PhpleFECN0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3PhpleFECN0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3PhpleFECN0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3PhpleFECN0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3PhpleFECN0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Value Investing Made Simple",
+      "description": "Would you pay ₹1 Crore for a ₹50 Lakh flat?\n\nThen why buy overpriced stocks just because everyone else is?\n\nValue Funds focus on fundamentally strong companies trading below their true worth like buying ₹100 value at ₹70–80.\n\nLess hype. More value. Better long-term investing. 📈\n\n#profittiger #finance #mutualfunds #valuefunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT57S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2845",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

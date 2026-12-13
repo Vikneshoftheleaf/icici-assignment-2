@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "mzjMZ9Nw2VzEYqTuhLVLHdNg7cc",
+  "id": "zeiAqH1RO2A",
+  "snippet": {
+    "publishedAt": "2020-06-08T10:47:26Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "We are live with Mr. Chintan Haria on #TarakkiTalks!",
+    "description": "Discover the way forward for your Finances on #TarakkiTalks.\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zeiAqH1RO2A/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zeiAqH1RO2A/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zeiAqH1RO2A/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zeiAqH1RO2A/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zeiAqH1RO2A/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "We are live with Mr. Chintan Haria on #TarakkiTalks!",
+      "description": "Discover the way forward for your Finances on #TarakkiTalks.\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en-US"
+  },
+  "contentDetails": {
+    "duration": "PT15M11S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "765",
+    "likeCount": "18",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

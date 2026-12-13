@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "Q68Mi4GwxDcUNys1DOMYJynYJqM",
+  "id": "VRws74-aofU",
+  "snippet": {
+    "publishedAt": "2026-05-13T05:10:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Investing Secrets Revealed for 2026! | Ft. Rajat Chandak | Fund Manager Series",
+    "description": "Thinking of stopping your Systematic Investment Plan (SIP)? \nNot sure if that’s the right move in today’s market? Confused between Flexi Cap, Mid Cap, and Small Cap funds? Then you can’t miss this episode.\nMr. Rajat Chandak - Senior Fund Manager at ICICI Prudential AMC, answers all these questions in the 4th episode of our Fund Manager Series, hosted by Kushal Lodha. The trailer is live, and the main episode will be dropping soon, stay tuned!\n\n#FundManagerSeries #ICICIPrudentialMutualFund #FlexiCapFund #MutualFundsIndia #InvestmentInsights #WealthCreation #EquityInvesting #LongTermInvesting #InvestmentPlanning #FundManagement",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/VRws74-aofU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/VRws74-aofU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/VRws74-aofU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/VRws74-aofU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/VRws74-aofU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/VRws74-aofU/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Investing Secrets Revealed for 2026! | Ft. Rajat Chandak | Fund Manager Series",
+      "description": "Thinking of stopping your Systematic Investment Plan (SIP)? \nNot sure if that’s the right move in today’s market? Confused between Flexi Cap, Mid Cap, and Small Cap funds? Then you can’t miss this episode.\nMr. Rajat Chandak - Senior Fund Manager at ICICI Prudential AMC, answers all these questions in the 4th episode of our Fund Manager Series, hosted by Kushal Lodha. The trailer is live, and the main episode will be dropping soon, stay tuned!\n\n#FundManagerSeries #ICICIPrudentialMutualFund #FlexiCapFund #MutualFundsIndia #InvestmentInsights #WealthCreation #EquityInvesting #LongTermInvesting #InvestmentPlanning #FundManagement"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "434950",
+    "likeCount": "20",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

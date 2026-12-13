@@ -1,0 +1,87 @@
+{
+  "kind": "youtube#video",
+  "etag": "V4clg_rdTKmffgQVxQE9jgoLb9U",
+  "id": "M5SZoVSIcRo",
+  "snippet": {
+    "publishedAt": "2015-03-05T11:58:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF- Launch of ICICI Prudential - India Recovery Fund",
+    "description": "Aim to benefit from India's economic revival with ICICI Prudential India Recovery Fund Series - 1 \n\nICICI Prudential india Recovery Fund is a 3.5 year close-ended  equity scheme that aims to provide long-term capital appreciation by taking exposure in those stock/sectors that are more aligned with the growing economy and are likely yo grow at a faster pace. \n\nKey benefits: \n\nInvest in sectors aligned with the growing economy\nAims provide long-term capital appreciation\nAims to declare commensurate dividends\n\nInvest in ICICI Prudential India Recovery Fund Series - 1 today!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/M5SZoVSIcRo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/M5SZoVSIcRo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/M5SZoVSIcRo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/M5SZoVSIcRo/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/M5SZoVSIcRo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#Investments",
+      "#MoneyMarket",
+      "#Returns",
+      "#HappyReturns",
+      "#Planning",
+      "#LongTerm",
+      "#ShortTerm",
+      "#Finance",
+      "#NFO",
+      "#ProductLaunch",
+      "India (Country)",
+      "Business",
+      "Trading",
+      "ICICI Prudential (Business Operation)",
+      "Stock",
+      "Stocks",
+      "Analysis",
+      "Mutual Fund (Industry)",
+      "Economy",
+      "News",
+      "Business (EP)",
+      "Futures",
+      "iciciprumf"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF- Launch of ICICI Prudential - India Recovery Fund",
+      "description": "Aim to benefit from India's economic revival with ICICI Prudential India Recovery Fund Series - 1 \n\nICICI Prudential india Recovery Fund is a 3.5 year close-ended  equity scheme that aims to provide long-term capital appreciation by taking exposure in those stock/sectors that are more aligned with the growing economy and are likely yo grow at a faster pace. \n\nKey benefits: \n\nInvest in sectors aligned with the growing economy\nAims provide long-term capital appreciation\nAims to declare commensurate dividends\n\nInvest in ICICI Prudential India Recovery Fund Series - 1 today!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT35S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "202012",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

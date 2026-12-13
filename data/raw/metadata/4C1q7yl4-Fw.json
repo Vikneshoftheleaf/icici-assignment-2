@@ -1,0 +1,90 @@
+{
+  "kind": "youtube#video",
+  "etag": "BmXXM-fx3DoC-KoUft7BUzAoMAA",
+  "id": "4C1q7yl4-Fw",
+  "snippet": {
+    "publishedAt": "2016-02-02T13:31:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICIPruMF - Dhan Ki Baat",
+    "description": "Sankaran Naren-CIO, ICICI Prudential AMC Ltd. shares his views on the Market Outlook for the Year.\n\nTo learn more about KYC requirements, SEBI registered Mutual Funds and grievance redressal visit www.icicipruamc.com/note \n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/4C1q7yl4-Fw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/4C1q7yl4-Fw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/4C1q7yl4-Fw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/4C1q7yl4-Fw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/4C1q7yl4-Fw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "mutual fund",
+      "stock market",
+      "finance",
+      "investment",
+      "iciciprumf",
+      "microsoft outlook",
+      "market building",
+      "ICICIPRUMF",
+      "ICICI Prudential Mutual Fund",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Investing",
+      "Investments",
+      "Mutual Funds sahi hai",
+      "Best Mutual Funds",
+      "Top mutual funds",
+      "ICICIPRUAMC",
+      "ICICI Prudential asset management company",
+      "Right SIP",
+      "Investment amount",
+      "investor education",
+      "investment tips",
+      "financial advisor",
+      "financial help",
+      "advisor",
+      "IFA",
+      "distributor"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICIPruMF - Dhan Ki Baat",
+      "description": "Sankaran Naren-CIO, ICICI Prudential AMC Ltd. shares his views on the Market Outlook for the Year.\n\nTo learn more about KYC requirements, SEBI registered Mutual Funds and grievance redressal visit www.icicipruamc.com/note \n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT10M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2195",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

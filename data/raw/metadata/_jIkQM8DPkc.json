@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "6Tv_jlA2kE3GChEcKgjL3pmHrX0",
+  "id": "_jIkQM8DPkc",
+  "snippet": {
+    "publishedAt": "2026-07-01T17:12:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Buy the Dip, Build Wealth",
+    "description": "When the market falls, most people see risk. Smart investors see discounts.\n\nSome of the best wealth-building opportunities appear when quality businesses are available at lower prices. The key is not to follow the noise, but to focus on value.\n\nRemember, fortunes are often built during market downturns and enjoyed during market upswings.\n\n#ValueInvesting #StockMarket #MutualFunds #Investing #PersonalFinance\n\n(WealthCreation LongTermInvesting FinancialFreedom MoneyManagement InvestSmart LearnWithCAmanav)",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_jIkQM8DPkc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_jIkQM8DPkc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_jIkQM8DPkc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_jIkQM8DPkc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_jIkQM8DPkc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Buy the Dip, Build Wealth",
+      "description": "When the market falls, most people see risk. Smart investors see discounts.\n\nSome of the best wealth-building opportunities appear when quality businesses are available at lower prices. The key is not to follow the noise, but to focus on value.\n\nRemember, fortunes are often built during market downturns and enjoyed during market upswings.\n\n#ValueInvesting #StockMarket #MutualFunds #Investing #PersonalFinance\n\n(WealthCreation LongTermInvesting FinancialFreedom MoneyManagement InvestSmart LearnWithCAmanav)"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3003",
+    "likeCount": "11",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

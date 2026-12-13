@@ -1,0 +1,85 @@
+{
+  "kind": "youtube#video",
+  "etag": "AbOTrc6VzTXtInYJZqi3l98LZJ4",
+  "id": "jOPzuvlSBcs",
+  "snippet": {
+    "publishedAt": "2019-02-05T06:16:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Retirement Fund - All You Need To Know",
+    "description": "Retirement only means that it is time for a new adventure; make sure you are well prepared for it! Find out in the video what the ICICI Prudential Retirement Fund has on offer that can help you live your dream retirement. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jOPzuvlSBcs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jOPzuvlSBcs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jOPzuvlSBcs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jOPzuvlSBcs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jOPzuvlSBcs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "retirement",
+      "mutual funds",
+      "mutual fund",
+      "future",
+      "investments",
+      "mf",
+      "sip",
+      "systematic investment plan",
+      "icici",
+      "prudential",
+      "iciciprumf",
+      "ipru",
+      "iprumf",
+      "amc",
+      "asset management company",
+      "icici amc",
+      "invest",
+      "investment",
+      "money",
+      "growth",
+      "tarakki",
+      "compounding"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Retirement Fund - All You Need To Know",
+      "description": "Retirement only means that it is time for a new adventure; make sure you are well prepared for it! Find out in the video what the ICICI Prudential Retirement Fund has on offer that can help you live your dream retirement. Subscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT3M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "6123",
+    "likeCount": "59",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "kind": "youtube#video",
+  "etag": "crhiyFkzET0zv6IZiGUN0tk9D6s",
+  "id": "zbTBzOIMRgU",
+  "snippet": {
+    "publishedAt": "2015-01-30T16:46:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "IPRUTOUCH – A Mobile Application for Mutual Fund Distributors",
+    "description": "Presenting IPRUTOUCH, our Distributor Mobile and Tablet Application that helps you simplify your business by providing you access to key information and updates at your fingertips.\nIt also gives you the ability to transact without any paperwork on behalf of your investors, both old and new. It’s very simple!\nSo what are you waiting for? Download IPRUTOUCH today! \nSimply search for and download IPRUTOUCH from Google Play or the App Store, enter your details and experience convenience at your fingertips!\n• Google Play Store – https://goo.gl/oVFZxJ\n• App Store – https://goo.gl/MQzk5t\nTo know more, visit https://www.icicipruamc.com/  \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zbTBzOIMRgU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zbTBzOIMRgU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zbTBzOIMRgU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zbTBzOIMRgU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zbTBzOIMRgU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "ICICIPruMF",
+      "ICICI Prudential Asset Management Company",
+      "Mutual Fund",
+      "Mutual Funds",
+      "Best Mutual Funds",
+      "Top Mutual Funds",
+      "IPRUTOUCH",
+      "Mutual Fund Mobile Application",
+      "Invest in Mutual Funds",
+      "Mobile Investing",
+      "Best Mutual Fund App",
+      "Mutual Fund App for Distributors"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "IPRUTOUCH – A Mobile Application for Mutual Fund Distributors",
+      "description": "Presenting IPRUTOUCH, our Distributor Mobile and Tablet Application that helps you simplify your business by providing you access to key information and updates at your fingertips.\nIt also gives you the ability to transact without any paperwork on behalf of your investors, both old and new. It’s very simple!\nSo what are you waiting for? Download IPRUTOUCH today! \nSimply search for and download IPRUTOUCH from Google Play or the App Store, enter your details and experience convenience at your fingertips!\n• Google Play Store – https://goo.gl/oVFZxJ\n• App Store – https://goo.gl/MQzk5t\nTo know more, visit https://www.icicipruamc.com/  \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7676",
+    "likeCount": "30",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "Ej4rxJxAqQTfZb7cgRssNR5llIs",
+  "id": "cY5ZCWT06FM",
+  "snippet": {
+    "publishedAt": "2026-09-15T06:05:02Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What the gurus say about flows and valuations",
+    "description": "Can money flows alone decide what an asset class is truly worth?\n\nMr. S Naren, ED & CIO, ICICI Prudential AMC, decodes one of the most misunderstood forces in the market. Flows can drive valuations for the next 2 to 3 years, but as every investing guru has maintained, they cannot determine the value of an asset class in the long run.\n\nHis takeaway for long-term investors is simple, before you think of the very long term, make sure valuations are in your comfort zone.\n\nMutual fund investments are subject to market risks, read all scheme related documents carefully.\n\n#SankaranNaren #ICICIPrudentialAMC #MarketInsights #LongTermInvesting #Valuations",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/cY5ZCWT06FM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/cY5ZCWT06FM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/cY5ZCWT06FM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/cY5ZCWT06FM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/cY5ZCWT06FM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/cY5ZCWT06FM/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What the gurus say about flows and valuations",
+      "description": "Can money flows alone decide what an asset class is truly worth?\n\nMr. S Naren, ED & CIO, ICICI Prudential AMC, decodes one of the most misunderstood forces in the market. Flows can drive valuations for the next 2 to 3 years, but as every investing guru has maintained, they cannot determine the value of an asset class in the long run.\n\nHis takeaway for long-term investors is simple, before you think of the very long term, make sure valuations are in your comfort zone.\n\nMutual fund investments are subject to market risks, read all scheme related documents carefully.\n\n#SankaranNaren #ICICIPrudentialAMC #MarketInsights #LongTermInvesting #Valuations"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "63072",
+    "likeCount": "131",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

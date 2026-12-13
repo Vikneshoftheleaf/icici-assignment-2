@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "j5Ljm7tzqdru1S1wJWE9yE-Z6XU",
+  "id": "_o9KXuWrNak",
+  "snippet": {
+    "publishedAt": "2022-07-08T15:04:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Decode the market | Confluence Investor Meet 2022",
+    "description": "Join us for the Confluence Investor Meet 2022 with the experts - Mr. Nimesh Shah, MD & CEO, ICICI Prudential AMC, Mr. Manish Banthia, Senior Fund Manager - Fixed Income and Mr. Chintan Haria, Head - Product Development and Strategy.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_o9KXuWrNak/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_o9KXuWrNak/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_o9KXuWrNak/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_o9KXuWrNak/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_o9KXuWrNak/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Decode the market | Confluence Investor Meet 2022",
+      "description": "Join us for the Confluence Investor Meet 2022 with the experts - Mr. Nimesh Shah, MD & CEO, ICICI Prudential AMC, Mr. Manish Banthia, Senior Fund Manager - Fixed Income and Mr. Chintan Haria, Head - Product Development and Strategy."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1H31M51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "6135",
+    "likeCount": "237",
+    "favoriteCount": "0",
+    "commentCount": "7"
+  }
+}

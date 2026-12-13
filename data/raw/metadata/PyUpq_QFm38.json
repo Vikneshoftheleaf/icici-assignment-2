@@ -1,0 +1,92 @@
+{
+  "kind": "youtube#video",
+  "etag": "2R9wzl6E5vTdgNGdpuwRnq2nMo0",
+  "id": "PyUpq_QFm38",
+  "snippet": {
+    "publishedAt": "2026-10-11T02:30:30Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Navratri! 🪔",
+    "description": "Celebrate the nine nights of Navratri with devotion and joy. 💃 \nLet every step bring you closer to your financial goals. ✨\nHappy Navratri! 🪔\n\n#NavratriCelebration #Navratri2026 #Garba #InvestmentPlanning #MutualFunds #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/PyUpq_QFm38/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/PyUpq_QFm38/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/PyUpq_QFm38/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/PyUpq_QFm38/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/PyUpq_QFm38/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/PyUpq_QFm38/sardefault.jpg",
+        "width": 642,
+        "height": 1141
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "icici prudential mutual fund",
+      "retirement planning",
+      "investing for beginners",
+      "money management",
+      "financial freedom",
+      "financial literacy mutual funds",
+      "financial planning",
+      "wealth creation",
+      "what is sip",
+      "investment tips",
+      "nav",
+      "icici prudential amc",
+      "sip investment",
+      "debt mutual funds",
+      "tax saving mutual funds",
+      "equity mutual funds",
+      "sip",
+      "mutual fund",
+      "mutual fund india",
+      "icici mf",
+      "hybrid funds",
+      "systematic investment plan",
+      "s naren latest interview"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Navratri! 🪔",
+      "description": "Celebrate the nine nights of Navratri with devotion and joy. 💃 \nLet every step bring you closer to your financial goals. ✨\nHappy Navratri! 🪔\n\n#NavratriCelebration #Navratri2026 #Garba #InvestmentPlanning #MutualFunds #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1366",
+    "likeCount": "10",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "kind": "youtube#video",
+  "etag": "KvHuHQsCH0TOU7m-6x0tmOnGpyU",
+  "id": "chTaArgc2-s",
+  "snippet": {
+    "publishedAt": "2019-11-07T12:00:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The SIP HOP Song",
+    "description": "Here's a Rap to inspire you to Invest Smart and aim to achieve your financial goals faster. Keep it real. Ab jyaada soch mat, chal kuch smart kar, SIP start kar! Follow the link to read more about how investing through a SIP can help you plan for your dreams - http://bit.ly/SIP-Hop\n\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/chTaArgc2-s/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/chTaArgc2-s/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/chTaArgc2-s/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/chTaArgc2-s/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/chTaArgc2-s/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "SIP",
+      "Mutual Funds",
+      "Systematic Investment Plans",
+      "investments"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The SIP HOP Song",
+      "description": "Here's a Rap to inspire you to Invest Smart and aim to achieve your financial goals faster. Keep it real. Ab jyaada soch mat, chal kuch smart kar, SIP start kar! Follow the link to read more about how investing through a SIP can help you plan for your dreams - http://bit.ly/SIP-Hop\n\n\nConnect with us on: \nFacebook: https://www.facebook.com/iciciprumf/\nTwitter: https://twitter.com/ICICIPruMF\nLinkedIn: https://www.linkedin.com/company/icici-prudential-amc-ltd\nSlideShare: https://www.slideshare.net/iciciprumf"
+    },
+    "defaultAudioLanguage": "hi"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1459757",
+    "likeCount": "493",
+    "favoriteCount": "0",
+    "commentCount": "25"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "WYlRxyriWImV9h3YZs_-wc0wAdA",
+  "id": "l3j91AnWlvs",
+  "snippet": {
+    "publishedAt": "2025-10-20T02:30:45Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Diwali!",
+    "description": "This Diwali, may every spark light up your dreams ✨🪔\nWishing you joy, growth, and endless possibilities from all of us at #ICICIPrudentialMutualFund.\n\n#HappyDiwali #FestivalOfLights",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/l3j91AnWlvs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/l3j91AnWlvs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/l3j91AnWlvs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/l3j91AnWlvs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/l3j91AnWlvs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Diwali!",
+      "description": "This Diwali, may every spark light up your dreams ✨🪔\nWishing you joy, growth, and endless possibilities from all of us at #ICICIPrudentialMutualFund.\n\n#HappyDiwali #FestivalOfLights"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3421",
+    "likeCount": "17",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "3X0xl1qudWsHABFipJf_hdwSEQ8",
+  "id": "U_eb_CjBUDE",
+  "snippet": {
+    "publishedAt": "2026-01-07T05:40:15Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "SIF Key Features | Derivatives, Risk Management & Mutual Fund Benefits",
+    "description": "A Specialized Investment Fund (SIF) combines the simplicity of Mutual Funds with advanced risk management strategies, all under the regulatory oversight of SEBI (Securities and Exchange Board of India). SIFs allow fund managers to use derivative strategies such as long–short, covered calls, unhedged shots, and selling index options, while offering daily NAVs (Net Asset Values) and the same taxation benefits as Mutual Funds. Designed for investors with a minimum investment of ₹10 lakh, SIFs bridge traditional investing and advanced portfolio management, giving you a smarter way to navigate market volatility. In this video, we break down key features of SIF, how it works, and why it might be the next step for investors looking for both flexibility and regulatory safety. Watch it now! \n\n#SpecializedInvestmentFund #SIFEKeyFeatures #AdvancedInvesting #MutualFundsIndia\n#SEBIRegulated #DailyNAV #PortfolioManagement #DerivativeStrategies #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/U_eb_CjBUDE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/U_eb_CjBUDE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/U_eb_CjBUDE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/U_eb_CjBUDE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/U_eb_CjBUDE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "SIF Key Features | Derivatives, Risk Management & Mutual Fund Benefits",
+      "description": "A Specialized Investment Fund (SIF) combines the simplicity of Mutual Funds with advanced risk management strategies, all under the regulatory oversight of SEBI (Securities and Exchange Board of India). SIFs allow fund managers to use derivative strategies such as long–short, covered calls, unhedged shots, and selling index options, while offering daily NAVs (Net Asset Values) and the same taxation benefits as Mutual Funds. Designed for investors with a minimum investment of ₹10 lakh, SIFs bridge traditional investing and advanced portfolio management, giving you a smarter way to navigate market volatility. In this video, we break down key features of SIF, how it works, and why it might be the next step for investors looking for both flexibility and regulatory safety. Watch it now! \n\n#SpecializedInvestmentFund #SIFEKeyFeatures #AdvancedInvesting #MutualFundsIndia\n#SEBIRegulated #DailyNAV #PortfolioManagement #DerivativeStrategies #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "13801",
+    "likeCount": "65",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

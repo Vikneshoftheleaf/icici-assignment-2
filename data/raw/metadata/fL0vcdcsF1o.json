@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "qPWxH3Z-_TyQfrCvFc1KlSRjxCA",
+  "id": "fL0vcdcsF1o",
+  "snippet": {
+    "publishedAt": "2026-04-19T04:30:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Sectors with most growth potential! | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+    "description": "Most investors chase what’s rising, but real value often lies where no one’s looking.\nIn our first Fund Manager Series episode, hosted by Shivank Joshi, our Senior Fund Manager, Dharmesh Kakkad shares a simple philosophy: start with what has underperformed, then evaluate it from an ownership lens. Ignored sectors can hold real potential, if you know how to spot them. The key is finding value without falling into value traps.\nTune in for a fresh take on disciplined investing. Watch the first episode here: https://bit.ly/4ueoI1l\n\n#FundManagerSeries #ValueInvesting  #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fL0vcdcsF1o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fL0vcdcsF1o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fL0vcdcsF1o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fL0vcdcsF1o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fL0vcdcsF1o/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Sectors with most growth potential! | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+      "description": "Most investors chase what’s rising, but real value often lies where no one’s looking.\nIn our first Fund Manager Series episode, hosted by Shivank Joshi, our Senior Fund Manager, Dharmesh Kakkad shares a simple philosophy: start with what has underperformed, then evaluate it from an ownership lens. Ignored sectors can hold real potential, if you know how to spot them. The key is finding value without falling into value traps.\nTune in for a fresh take on disciplined investing. Watch the first episode here: https://bit.ly/4ueoI1l\n\n#FundManagerSeries #ValueInvesting  #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "143394",
+    "likeCount": "161",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

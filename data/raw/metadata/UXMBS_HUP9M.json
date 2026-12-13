@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZSzEvXw_gZ2t-gIrSfIBpqut5eg",
+  "id": "UXMBS_HUP9M",
+  "snippet": {
+    "publishedAt": "2020-11-18T13:55:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What are Liquid Exchange Traded Funds? | ICICI Prudential Mutual Fund",
+    "description": "Liquid Exchange Traded Funds (#ETFs) are funds that invest in short term maturity instruments such as Tri-Party Repos (TREPS*), and other money market instruments. These types of ETFs aims to provide returns that closely correspond to returns of the underlying market index, subject to tracking error**.\nInvestors who want to park their idle cash in a hassle-free manner between trades can invest in this type of ETFs. Since they are listed and traded on stock exchange, you can buy and sell your units anytime you want at real time prices during the trading day. These funds can be suitable for investors who are seeking for higher liquidity in their investment portfolio.\n\n*TREPS means a repo contract where a third entity (apart from the borrower and lender) call a Tri-Party Agent, acts as an intermediary between the two parties to the repo to facilitate services like collateral selection, payment and settlement, custody and management during the life of the transaction. (Source: www.ccilindia.com)\n\n**Tracking Error: defined as the standard deviation of the difference between a) daily returns of the index and b) the NAV (net asset value) plus dividend declared, if any, of the Scheme. The performance of the index fund may not be commensurate with the performance of their respective index on any given day or over any given period. Such variations are commonly referred to as the tracking error.\n\n#ExchangeTradedFunds\n\nWatch this short video to learn more about Liquid Exchange Traded Funds.\n\nIn our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds for you. Stay tuned for more such educational videos.\n\nKnow More Here: https://bit.ly/2UA879n\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/UXMBS_HUP9M/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/UXMBS_HUP9M/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/UXMBS_HUP9M/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/UXMBS_HUP9M/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/UXMBS_HUP9M/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What are Liquid Exchange Traded Funds? | ICICI Prudential Mutual Fund",
+      "description": "Liquid Exchange Traded Funds (#ETFs) are funds that invest in short term maturity instruments such as Tri-Party Repos (TREPS*), and other money market instruments. These types of ETFs aims to provide returns that closely correspond to returns of the underlying market index, subject to tracking error**.\nInvestors who want to park their idle cash in a hassle-free manner between trades can invest in this type of ETFs. Since they are listed and traded on stock exchange, you can buy and sell your units anytime you want at real time prices during the trading day. These funds can be suitable for investors who are seeking for higher liquidity in their investment portfolio.\n\n*TREPS means a repo contract where a third entity (apart from the borrower and lender) call a Tri-Party Agent, acts as an intermediary between the two parties to the repo to facilitate services like collateral selection, payment and settlement, custody and management during the life of the transaction. (Source: www.ccilindia.com)\n\n**Tracking Error: defined as the standard deviation of the difference between a) daily returns of the index and b) the NAV (net asset value) plus dividend declared, if any, of the Scheme. The performance of the index fund may not be commensurate with the performance of their respective index on any given day or over any given period. Such variations are commonly referred to as the tracking error.\n\n#ExchangeTradedFunds\n\nWatch this short video to learn more about Liquid Exchange Traded Funds.\n\nIn our #ETFSimplified series, we will be explaining the basics of Exchange Traded Funds for you. Stay tuned for more such educational videos.\n\nKnow More Here: https://bit.ly/2UA879n\n\nETF Playlist Link: https://bit.ly/etf-playlist\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "185412",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

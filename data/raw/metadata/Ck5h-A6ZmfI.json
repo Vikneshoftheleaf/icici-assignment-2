@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "e7WqXkXd4uVqaT8LoO1gVV8ftcQ",
+  "id": "Ck5h-A6ZmfI",
+  "snippet": {
+    "publishedAt": "2020-11-06T13:54:17Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "S. Naren, ED and CIO ICICI Prudential Mutual Fund, #YehDiwaliBAFWali.",
+    "description": "S. Naren, ED & CIO- ICICI Prudential Mutual Fund addressing investors on #YehDiwaliBAFWali.\nWatch more to know why ICICI Prudential Balanced Advantage Fund can be the right way towards your investment journey.\nKnow more about ICICI Prudential Balanced Advantage Fund : https://bit.ly/353R59F",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Ck5h-A6ZmfI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Ck5h-A6ZmfI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Ck5h-A6ZmfI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Ck5h-A6ZmfI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Ck5h-A6ZmfI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "S. Naren, ED and CIO ICICI Prudential Mutual Fund, #YehDiwaliBAFWali.",
+      "description": "S. Naren, ED & CIO- ICICI Prudential Mutual Fund addressing investors on #YehDiwaliBAFWali.\nWatch more to know why ICICI Prudential Balanced Advantage Fund can be the right way towards your investment journey.\nKnow more about ICICI Prudential Balanced Advantage Fund : https://bit.ly/353R59F"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M38S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1019",
+    "likeCount": "35",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

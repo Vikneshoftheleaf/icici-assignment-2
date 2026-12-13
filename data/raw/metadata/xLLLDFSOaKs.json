@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "YD_qGHPrxCJt70DLiZfzZHL7G3s",
+  "id": "xLLLDFSOaKs",
+  "snippet": {
+    "publishedAt": "2023-07-08T22:30:05Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Types of Mutual Funds - Watch in Malayalam | ICICI Prudential Mutual Fund",
+    "description": "There are various types of Mutual Fund schemes available like Debt for fixed income, Equity for growth and Hybrid for those that want both. Invest as per your needs and your aspirations in different types of Mutual Funds. Watch the video to learn more!\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FinShorts #MFCorner",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xLLLDFSOaKs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xLLLDFSOaKs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xLLLDFSOaKs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xLLLDFSOaKs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xLLLDFSOaKs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Types of Mutual Funds - Watch in Malayalam | ICICI Prudential Mutual Fund",
+      "description": "There are various types of Mutual Fund schemes available like Debt for fixed income, Equity for growth and Hybrid for those that want both. Invest as per your needs and your aspirations in different types of Mutual Funds. Watch the video to learn more!\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFunds #FinShorts #MFCorner"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "61203",
+    "likeCount": "152",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

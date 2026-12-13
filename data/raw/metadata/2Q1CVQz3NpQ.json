@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "xYmBF6wSflYXCvfpvwnKfyxwYXQ",
+  "id": "2Q1CVQz3NpQ",
+  "snippet": {
+    "publishedAt": "2025-07-10T02:30:01Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Guru Purnima - ICICI Prudential Mutual Fund",
+    "description": "Some Gurus guide not with words, but with consistency, patience, and time. This Guru Purnima, we honour the quiet mentor who helps you grow steadily.\n\n#GuruPurnima2025 #MutualFundsIndia #LongTermInvesting #FinancialWisdom #DisciplinePays #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/2Q1CVQz3NpQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/2Q1CVQz3NpQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/2Q1CVQz3NpQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/2Q1CVQz3NpQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/2Q1CVQz3NpQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Guru Purnima - ICICI Prudential Mutual Fund",
+      "description": "Some Gurus guide not with words, but with consistency, patience, and time. This Guru Purnima, we honour the quiet mentor who helps you grow steadily.\n\n#GuruPurnima2025 #MutualFundsIndia #LongTermInvesting #FinancialWisdom #DisciplinePays #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4259",
+    "likeCount": "31",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "YvZpf9yXj-xPTcn2bdN-bVn5oM8",
+  "id": "_AfRDve6TpY",
+  "snippet": {
+    "publishedAt": "2026-09-24T10:30:13Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "The Tax You Pay Every Time You Switch Funds | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+    "description": "Every time you move money from one scheme to another, a little bit leaks out.\n\nAn investor managing this on his own has to keep monitoring the allocation and keep switching in and out, and every one of those switches is a tax event. Inside a fund of funds, the rebalancing between schemes does not create a tax liability for the investor. That liability arises only when the investor redeems from the fund itself. So along with taking the timing decision off the investor's plate, the structure also makes the rebalancing more tax efficient. That's how Mr. Dharmesh Kakkad - Senior Fund Manager at ICICI Prudential AMC, managing the ICICI Prudential Dynamic Asset Allocation Active FOF - explains why the structure works the way it does, to host Kushal Lodha, in this episode of the Senior Fund Manager Series.\n\nWant more such insights straight from the experts?\n\nThe Senior Fund Manager Series is now live, go watch it on our channel!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DynamicAssetAllocation #TaxEfficiency",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/_AfRDve6TpY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/_AfRDve6TpY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/_AfRDve6TpY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/_AfRDve6TpY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/_AfRDve6TpY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "shortsAspectRatio": {
+        "url": "https://i.ytimg.com/vi/_AfRDve6TpY/sardefault.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Tax You Pay Every Time You Switch Funds | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+      "description": "Every time you move money from one scheme to another, a little bit leaks out.\n\nAn investor managing this on his own has to keep monitoring the allocation and keep switching in and out, and every one of those switches is a tax event. Inside a fund of funds, the rebalancing between schemes does not create a tax liability for the investor. That liability arises only when the investor redeems from the fund itself. So along with taking the timing decision off the investor's plate, the structure also makes the rebalancing more tax efficient. That's how Mr. Dharmesh Kakkad - Senior Fund Manager at ICICI Prudential AMC, managing the ICICI Prudential Dynamic Asset Allocation Active FOF - explains why the structure works the way it does, to host Kushal Lodha, in this episode of the Senior Fund Manager Series.\n\nWant more such insights straight from the experts?\n\nThe Senior Fund Manager Series is now live, go watch it on our channel!\n\n#ICICIPrudentialMutualFund #ICICIPrudentialAMC #FundManagerSeries #DynamicAssetAllocation #TaxEfficiency"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1011",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

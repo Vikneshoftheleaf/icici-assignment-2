@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "xOVxnLnkZ9wRVElZXvhSHXy-3NM",
+  "id": "6IrcAZzI6ro",
+  "snippet": {
+    "publishedAt": "2025-07-08T12:50:55Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Why Momentum Investing Works? ICICI Prudential Active Momentum Fund Explained by Ms. Manasvi Shah",
+    "description": "It’s not just about price. Or chasing trends. Our fund manager,\nMs. Manasvi Shah explains how the scheme approaches momentum and why it focuses on both earnings/estimates and price momentum. Watch to learn more about the NFO - ICICI Prudential Active Momentum Fund!\n\n#MomentumFund #ICICIPrudentialMutualFund #SmartInvesting #EarningsMomentum #PriceMomentum #MutualFundsIndia #NFO2025",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/6IrcAZzI6ro/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/6IrcAZzI6ro/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/6IrcAZzI6ro/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/6IrcAZzI6ro/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/6IrcAZzI6ro/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Why Momentum Investing Works? ICICI Prudential Active Momentum Fund Explained by Ms. Manasvi Shah",
+      "description": "It’s not just about price. Or chasing trends. Our fund manager,\nMs. Manasvi Shah explains how the scheme approaches momentum and why it focuses on both earnings/estimates and price momentum. Watch to learn more about the NFO - ICICI Prudential Active Momentum Fund!\n\n#MomentumFund #ICICIPrudentialMutualFund #SmartInvesting #EarningsMomentum #PriceMomentum #MutualFundsIndia #NFO2025"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7593",
+    "likeCount": "64",
+    "favoriteCount": "0",
+    "commentCount": "18"
+  }
+}

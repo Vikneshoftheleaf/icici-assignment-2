@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "mUoYBwJpJ64DJSvR8s78H48jluE",
+  "id": "7cNR_Riqy0s",
+  "snippet": {
+    "publishedAt": "2025-12-04T05:27:49Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Betting on Tech? Why ICICI Prudential Nifty IT Index Fund Could Be Your Next Big Move - In Oriya",
+    "description": "The digital and technology wave continues to grow globally. ICICI Prudential Nifty IT Index Fund gives access to top Indian IT companies powering global transformation. Explore long-term potential, sector outlook, and how to invest for potential wealth creation through tech. Ideal for futuristic & growth-focused investors.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/7cNR_Riqy0s/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/7cNR_Riqy0s/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/7cNR_Riqy0s/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/7cNR_Riqy0s/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/7cNR_Riqy0s/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Betting on Tech? Why ICICI Prudential Nifty IT Index Fund Could Be Your Next Big Move - In Oriya",
+      "description": "The digital and technology wave continues to grow globally. ICICI Prudential Nifty IT Index Fund gives access to top Indian IT companies powering global transformation. Explore long-term potential, sector outlook, and how to invest for potential wealth creation through tech. Ideal for futuristic & growth-focused investors."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M57S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "87",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

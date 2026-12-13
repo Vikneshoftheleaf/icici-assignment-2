@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "MJ12gR_oGca9JHGkqOTs-bME5Kk",
+  "id": "yR5oliNZi4o",
+  "snippet": {
+    "publishedAt": "2020-04-09T15:18:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - Ghar Baithe Kuch Smart Karein? | SIP Smart Investors",
+    "description": "Getting used to a digital life? Planning for your dreams isn't far behind! Start a SIP today and take a step towards achieving your financial goals.\nA Systematic Investment Plan or SIP is a quick and convenient way to invest calculated amounts of money at fixed intervals in Mutual Funds.\nToh ghar baithe, kuch smart karo, SIP Star Karo.\nRead more here - https://www.icicipruamc.com/sip-smart-investor\n#StaySafe #TarakkiKarein #MutualFunds #SIP",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/yR5oliNZi4o/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/yR5oliNZi4o/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/yR5oliNZi4o/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/yR5oliNZi4o/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/yR5oliNZi4o/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - Ghar Baithe Kuch Smart Karein? | SIP Smart Investors",
+      "description": "Getting used to a digital life? Planning for your dreams isn't far behind! Start a SIP today and take a step towards achieving your financial goals.\nA Systematic Investment Plan or SIP is a quick and convenient way to invest calculated amounts of money at fixed intervals in Mutual Funds.\nToh ghar baithe, kuch smart karo, SIP Star Karo.\nRead more here - https://www.icicipruamc.com/sip-smart-investor\n#StaySafe #TarakkiKarein #MutualFunds #SIP"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4008130",
+    "likeCount": "86",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

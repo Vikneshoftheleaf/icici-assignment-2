@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Y0kayU65Lhn94WgvTh8l4Ln7Axw",
+  "id": "JzXM4bCSxB4",
+  "snippet": {
+    "publishedAt": "2026-03-06T10:59:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Fixed Income Outlook | US - Iran War: Impact on Policy, Economy and Rates",
+    "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Monthly Outlook on Fixed Income for March 2026. The ongoing war between US - Iran has added to geopolitical uncertainties for markets. Further, the restriction on passage at the Strait of Hormuz has once again brought back focus on supply chain disruption and the flow of oil. With no clear end to the war, there is concern regarding the impact of supply chain disruptions on economic growth, policies and prices. Watch the full video and learn how to position your fixed income investments with clear and actionable insights.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/JzXM4bCSxB4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/JzXM4bCSxB4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/JzXM4bCSxB4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/JzXM4bCSxB4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/JzXM4bCSxB4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Fixed Income Outlook | US - Iran War: Impact on Policy, Economy and Rates",
+      "description": "Join Mr. Manish Banthia, Chief Investment Officer – Fixed Income, as he presents the Monthly Outlook on Fixed Income for March 2026. The ongoing war between US - Iran has added to geopolitical uncertainties for markets. Further, the restriction on passage at the Strait of Hormuz has once again brought back focus on supply chain disruption and the flow of oil. With no clear end to the war, there is concern regarding the impact of supply chain disruptions on economic growth, policies and prices. Watch the full video and learn how to position your fixed income investments with clear and actionable insights."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5764",
+    "likeCount": "2697",
+    "favoriteCount": "0",
+    "commentCount": "15"
+  }
+}

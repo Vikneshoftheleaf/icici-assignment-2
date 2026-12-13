@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "sDnymP8l0H-IbnwxHZDbBh_c07o",
+  "id": "uL4CScfb2Hw",
+  "snippet": {
+    "publishedAt": "2023-05-29T11:10:14Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What Are Mutual Funds? - Watch in Kannada | ICICI Prudential Mutual Fund",
+    "description": "Mutual Funds have benefits especially for those who are just starting their investment journey. If you’ve always wanted to know what mutual funds\nare, you’ve come to the right place. Watch the video to understand mutual funds and how they work.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFundCorner #MutualFunds #FinShorts",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/uL4CScfb2Hw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/uL4CScfb2Hw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/uL4CScfb2Hw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/uL4CScfb2Hw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/uL4CScfb2Hw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What Are Mutual Funds? - Watch in Kannada | ICICI Prudential Mutual Fund",
+      "description": "Mutual Funds have benefits especially for those who are just starting their investment journey. If you’ve always wanted to know what mutual funds\nare, you’ve come to the right place. Watch the video to understand mutual funds and how they work.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFundCorner #MutualFunds #FinShorts"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "22407",
+    "likeCount": "62",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "IxBPKqKpxs5ni_bJN7Rp3QPB_m8",
+  "id": "byie1EgwkbE",
+  "snippet": {
+    "publishedAt": "2025-05-16T12:33:53Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Finance Makeover Show | Ep 5 - An ICICI Prudential Mutual Fund Initiative",
+    "description": "Ready to take control of your financial future? In this video, we explore how SIPs can help you start your investment journey early, with minimum capital and find the fund that fits you best—equity funds, debt funds, or hybrid funds. Join us for an insightful conversation on achieving financial freedom with ICICI Prudential Mutual Fund and ET Now presents “The Financial Makeover.” Learn from real-life examples and expert advice on how collective efforts can lead to financial freedom. \n\nStart your journey to financial freedom today! \n\n#FinancialFreedom #Investments #MutualFunds #FinancialFuture",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/byie1EgwkbE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/byie1EgwkbE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/byie1EgwkbE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/byie1EgwkbE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/byie1EgwkbE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Finance Makeover Show | Ep 5 - An ICICI Prudential Mutual Fund Initiative",
+      "description": "Ready to take control of your financial future? In this video, we explore how SIPs can help you start your investment journey early, with minimum capital and find the fund that fits you best—equity funds, debt funds, or hybrid funds. Join us for an insightful conversation on achieving financial freedom with ICICI Prudential Mutual Fund and ET Now presents “The Financial Makeover.” Learn from real-life examples and expert advice on how collective efforts can lead to financial freedom. \n\nStart your journey to financial freedom today! \n\n#FinancialFreedom #Investments #MutualFunds #FinancialFuture"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT18M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "496",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

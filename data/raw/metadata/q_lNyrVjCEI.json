@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "SRrt3DDY0hZHGbwJKxerJJfsrGs",
+  "id": "q_lNyrVjCEI",
+  "snippet": {
+    "publishedAt": "2020-12-28T09:26:09Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Business Cycle Fund NFO",
+    "description": "A fund that aims to identify and invest in opportunities across sectors / themes / market caps, based on prevailing business cycles.\nIntroducing ICICI Prudential Business Cycle Fund.\nNFO Opens Tomorrow!\n\n#StayTuned\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/q_lNyrVjCEI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/q_lNyrVjCEI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/q_lNyrVjCEI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/q_lNyrVjCEI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/q_lNyrVjCEI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Business Cycle Fund NFO",
+      "description": "A fund that aims to identify and invest in opportunities across sectors / themes / market caps, based on prevailing business cycles.\nIntroducing ICICI Prudential Business Cycle Fund.\nNFO Opens Tomorrow!\n\n#StayTuned\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT3M7S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7434",
+    "likeCount": "114",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "93kCzDxZ7v0kFdkhXDZ3Okf_Sv0",
+  "id": "DWW4dDq1aFk",
+  "snippet": {
+    "publishedAt": "2025-02-27T04:38:23Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Finance Makeover Show | Ep 3 - An ICICI Prudential Mutual Fund Initiative",
+    "description": "Are wedding expenses causing you stress? Is travel depleting your savings? Are you spending beyond your budget? Want to know how to manage your money better? Join Navin Punjabi, Academician and Financial Expert only on ICICI Prudential Mutual Fund present \"The Finance Makeover\" in partnership with ET Now, where we transform worries into investment wins!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DWW4dDq1aFk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DWW4dDq1aFk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DWW4dDq1aFk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DWW4dDq1aFk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/DWW4dDq1aFk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Finance Makeover Show | Ep 3 - An ICICI Prudential Mutual Fund Initiative",
+      "description": "Are wedding expenses causing you stress? Is travel depleting your savings? Are you spending beyond your budget? Want to know how to manage your money better? Join Navin Punjabi, Academician and Financial Expert only on ICICI Prudential Mutual Fund present \"The Finance Makeover\" in partnership with ET Now, where we transform worries into investment wins!"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT14M11S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1608",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

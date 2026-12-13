@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "6iIEofQXr_GRo3iZVwiMuv7IFc8",
+  "id": "x6M8lHkHEck",
+  "snippet": {
+    "publishedAt": "2023-01-13T12:12:10Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Value Fund",
+    "description": "Presenting the ICICI Prudential Value Fund, it identifies and invests in stocks that are available for a bargain at that point in time and because these companies are strong they have the potential to bounce back which may benefit your investment game. Sounds like a great opportunity? Watch the video to learn more.\n\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#FunWithFunds #MutualFund #Investments #ValueFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/x6M8lHkHEck/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/x6M8lHkHEck/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/x6M8lHkHEck/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/x6M8lHkHEck/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/x6M8lHkHEck/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Value Fund",
+      "description": "Presenting the ICICI Prudential Value Fund, it identifies and invests in stocks that are available for a bargain at that point in time and because these companies are strong they have the potential to bounce back which may benefit your investment game. Sounds like a great opportunity? Watch the video to learn more.\n\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#FunWithFunds #MutualFund #Investments #ValueFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "369611",
+    "likeCount": "1185",
+    "favoriteCount": "0",
+    "commentCount": "16"
+  }
+}

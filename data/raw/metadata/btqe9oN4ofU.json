@@ -1,0 +1,80 @@
+{
+  "kind": "youtube#video",
+  "etag": "wbqFwEAZJYxrt5oHxVXaAXPykaE",
+  "id": "btqe9oN4ofU",
+  "snippet": {
+    "publishedAt": "2018-06-15T10:07:38Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest in BHARAT 22 ETF & ICICI Prudential BHARAT 22 FOF",
+    "description": "Presenting ICICI Prudential Mutual Fund's BHARAT 22 ETF, an investment vehicle that could allow you to benefit from some of the best in-class, large-scale, professionally managed public and private sector companies.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/btqe9oN4ofU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/btqe9oN4ofU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/btqe9oN4ofU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/btqe9oN4ofU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/btqe9oN4ofU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "BHARAT 22 ETF",
+      "BHARAT ETF",
+      "Mutual Funds",
+      "ETF",
+      "ETFs",
+      "ICICI Prudential",
+      "ICICIPruMF",
+      "ICICIPruAMC",
+      "ICICI Prudential Mutual Fund",
+      "icicipruamc",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest in BHARAT 22 ETF & ICICI Prudential BHARAT 22 FOF",
+      "description": "Presenting ICICI Prudential Mutual Fund's BHARAT 22 ETF, an investment vehicle that could allow you to benefit from some of the best in-class, large-scale, professionally managed public and private sector companies."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2497436",
+    "likeCount": "34",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

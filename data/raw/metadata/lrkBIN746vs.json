@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "nvYjYtJ_ubGD6QbQ1ccfMDynRJY",
+  "id": "lrkBIN746vs",
+  "snippet": {
+    "publishedAt": "2026-01-26T02:30:48Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Happy Republic Day!",
+    "description": "Wishing you a Republic Day built on strong values and even stronger dreams.\nBecause a future worth celebrating is one we invest in, patiently and proudly.\nHappy Republic Day 🇮🇳✨\n\n#RepublicDay #FutureReadyIndia #InvestingForTomorrow #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/lrkBIN746vs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/lrkBIN746vs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/lrkBIN746vs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/lrkBIN746vs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/lrkBIN746vs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Happy Republic Day!",
+      "description": "Wishing you a Republic Day built on strong values and even stronger dreams.\nBecause a future worth celebrating is one we invest in, patiently and proudly.\nHappy Republic Day 🇮🇳✨\n\n#RepublicDay #FutureReadyIndia #InvestingForTomorrow #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3088",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

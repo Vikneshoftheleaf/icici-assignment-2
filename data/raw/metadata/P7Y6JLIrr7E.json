@@ -1,0 +1,82 @@
+{
+  "kind": "youtube#video",
+  "etag": "aGM0Gp_qjXkc5a7Sn4vXGvWAlbc",
+  "id": "P7Y6JLIrr7E",
+  "snippet": {
+    "publishedAt": "2018-01-02T04:48:21Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Value Fund - Series 19",
+    "description": "This new year, give your money a new beginning and the potential to grow. ICICI Prudential Mutual Fund wishes you a happy and prosperous new year. Tarakki Karein! \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/P7Y6JLIrr7E/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/P7Y6JLIrr7E/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/P7Y6JLIrr7E/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/P7Y6JLIrr7E/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/P7Y6JLIrr7E/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Mutual Fund",
+      "New Year",
+      "NFO",
+      "Growth",
+      "Rural",
+      "Infrastructure",
+      "icici prudential",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Value Fund - Series 19",
+      "description": "This new year, give your money a new beginning and the potential to grow. ICICI Prudential Mutual Fund wishes you a happy and prosperous new year. Tarakki Karein! \nSubscribe to our channel for more interesting updates: http://goo.gl/vDHlwp \nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT3M34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "3516",
+    "likeCount": "16",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

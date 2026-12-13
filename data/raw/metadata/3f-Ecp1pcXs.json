@@ -1,0 +1,80 @@
+{
+  "kind": "youtube#video",
+  "etag": "6k-_deA9KeTVvfVvEyrVdUkj8GY",
+  "id": "3f-Ecp1pcXs",
+  "snippet": {
+    "publishedAt": "2018-01-01T12:37:54Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund wishes you a Happy New Year!",
+    "description": "This New Year, let's leave behind the flaws, and hope to progress the right way!\n\nICICI Prudential Mutual Fund wishes everyone a Happy & Prosperous 2018!",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/3f-Ecp1pcXs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/3f-Ecp1pcXs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/3f-Ecp1pcXs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/3f-Ecp1pcXs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/3f-Ecp1pcXs/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "mutual fund",
+      "new year",
+      "happy new year",
+      "2018",
+      "icici prudential",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund wishes you a Happy New Year!",
+      "description": "This New Year, let's leave behind the flaws, and hope to progress the right way!\n\nICICI Prudential Mutual Fund wishes everyone a Happy & Prosperous 2018!"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M41S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1207",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

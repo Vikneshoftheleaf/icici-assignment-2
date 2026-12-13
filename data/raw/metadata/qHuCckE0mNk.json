@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "DHfpwqhNifOXIgRiSBA59uvsXE0",
+  "id": "qHuCckE0mNk",
+  "snippet": {
+    "publishedAt": "2024-03-20T02:30:20Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Equity & Debt Fund | ICICI Prudential Mutual Fund",
+    "description": "Aim to strike a balance between equity and debt with ICICI Prudential Equity & Debt Fund. Watch the video to know more about the hybrid scheme.\n\n#ICICIPrudentialMutualFund #Equity #Debt #Equity&Debt #Investment #Hybrid #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/qHuCckE0mNk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/qHuCckE0mNk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/qHuCckE0mNk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/qHuCckE0mNk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/qHuCckE0mNk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Equity & Debt Fund | ICICI Prudential Mutual Fund",
+      "description": "Aim to strike a balance between equity and debt with ICICI Prudential Equity & Debt Fund. Watch the video to know more about the hybrid scheme.\n\n#ICICIPrudentialMutualFund #Equity #Debt #Equity&Debt #Investment #Hybrid #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5797",
+    "likeCount": "59",
+    "favoriteCount": "0",
+    "commentCount": "13"
+  }
+}

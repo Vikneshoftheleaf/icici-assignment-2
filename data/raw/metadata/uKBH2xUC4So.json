@@ -1,0 +1,73 @@
+{
+  "kind": "youtube#video",
+  "etag": "fnZuO_Od7V2zI1qTIxX9GkjqF8c",
+  "id": "uKBH2xUC4So",
+  "snippet": {
+    "publishedAt": "2021-06-18T14:21:27Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Experts take on ICICI Prudential FlexiCap Fund",
+    "description": "Still wondering if the ICICI Prudential FlexiCap Fund is the right fit for you? Let the experts weigh in! Watch S. Naren, ED & CIO, ICICI Prudential AMC, and Rajat Chandak, Senior Fund Manager, MF Equity, ICICI Prudential AMC as they breakdown the benefit and need for a flexible portfolio not only for the current scenario but also in preparation for market volatility in the future.\n\nKnow more at https://bit.ly/2Sb77Le",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/uKBH2xUC4So/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/uKBH2xUC4So/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/uKBH2xUC4So/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/uKBH2xUC4So/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/uKBH2xUC4So/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#FlexiCap",
+      "#Investing",
+      "#Diversification",
+      "#SmallCap",
+      "#MidCap",
+      "#LargeCap",
+      "#NewOpportunities",
+      "#Equity",
+      "#MutualFund"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Experts take on ICICI Prudential FlexiCap Fund",
+      "description": "Still wondering if the ICICI Prudential FlexiCap Fund is the right fit for you? Let the experts weigh in! Watch S. Naren, ED & CIO, ICICI Prudential AMC, and Rajat Chandak, Senior Fund Manager, MF Equity, ICICI Prudential AMC as they breakdown the benefit and need for a flexible portfolio not only for the current scenario but also in preparation for market volatility in the future.\n\nKnow more at https://bit.ly/2Sb77Le"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT5M16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "7279",
+    "likeCount": "101",
+    "favoriteCount": "0",
+    "commentCount": "4"
+  }
+}

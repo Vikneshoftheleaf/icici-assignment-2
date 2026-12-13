@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "WthB-ecIRCpVw2z7w1L_lStfAPo",
+  "id": "joMp0CNXBm4",
+  "snippet": {
+    "publishedAt": "2022-02-10T09:46:59Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Learn about ICICI Prudential Nifty Bank Index Fund",
+    "description": "The ICICI Prudential Nifty Bank Index Fund is an open ended scheme that tracks the Nifty Bank Index and is a low cost way to invest in India's Banks. Banks are the lifeblood of the economy and are expected to steadily grow with it. Add banking to your portfolio if you wish to participate in this rise!\nKnow more here - https://bit.ly/3sqnEsy \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/joMp0CNXBm4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/joMp0CNXBm4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/joMp0CNXBm4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/joMp0CNXBm4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/joMp0CNXBm4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Learn about ICICI Prudential Nifty Bank Index Fund",
+      "description": "The ICICI Prudential Nifty Bank Index Fund is an open ended scheme that tracks the Nifty Bank Index and is a low cost way to invest in India's Banks. Banks are the lifeblood of the economy and are expected to steadily grow with it. Add banking to your portfolio if you wish to participate in this rise!\nKnow more here - https://bit.ly/3sqnEsy \n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1565",
+    "likeCount": "23",
+    "favoriteCount": "0",
+    "commentCount": "5"
+  }
+}

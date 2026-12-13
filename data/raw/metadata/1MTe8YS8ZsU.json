@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "7rugM9kYFRqS6g1pKfm18ow2-Yc",
+  "id": "1MTe8YS8ZsU",
+  "snippet": {
+    "publishedAt": "2024-07-12T03:00:32Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Invest for a greener tomorrow - ICICI Prudential Energy Opportunities Fund",
+    "description": "Thanks to growing industrialization, favorable Goverment policies, and increasing urbanization, the demand for renewable energy like natural gas is expected to grow 5 times by 2050 in India. Be a part of this energy revolution with the ICICI Prudential Energy Opportunities Fund, which invests in sectors like Gas transmission, LNG terminals, City gas distribution, bioenergy, alternate fuels & more for long-term financial growth. Watch the video to learn more. \n\nClick here to know more : https://bit.ly/4fomTYK\n\n#ICICIPrudentialEnergyOpportunitiesFund #ICICIPrudentialMutualFund #Investments #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/1MTe8YS8ZsU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/1MTe8YS8ZsU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/1MTe8YS8ZsU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/1MTe8YS8ZsU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/1MTe8YS8ZsU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Invest for a greener tomorrow - ICICI Prudential Energy Opportunities Fund",
+      "description": "Thanks to growing industrialization, favorable Goverment policies, and increasing urbanization, the demand for renewable energy like natural gas is expected to grow 5 times by 2050 in India. Be a part of this energy revolution with the ICICI Prudential Energy Opportunities Fund, which invests in sectors like Gas transmission, LNG terminals, City gas distribution, bioenergy, alternate fuels & more for long-term financial growth. Watch the video to learn more. \n\nClick here to know more : https://bit.ly/4fomTYK\n\n#ICICIPrudentialEnergyOpportunitiesFund #ICICIPrudentialMutualFund #Investments #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1306",
+    "likeCount": "9",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

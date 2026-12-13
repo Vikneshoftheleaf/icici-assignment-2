@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "VsoCjK5vJydxIxP9QBMzLJiDuQg",
+  "id": "X9kAjlRMyBQ",
+  "snippet": {
+    "publishedAt": "2024-11-25T04:40:42Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Ihab Dalwai Talks Investment Styles | Know Your Fund Manager With Larissa Fernand",
+    "description": "Knowing the market cycles, the investment options available and the need of the investor are part of the golden formula for creating a consistent investment style. In talks with Ihab Dalwai, Fund Manager - MF Equity at ICICI Prudential AMC, Larissa Fernand explores different ways of investing and brings to light how experts anticipate the market in attempts to maximise investor gain. Watch the video for a deeper understanding!\n\n#Investments #KnowYourFundManager #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/X9kAjlRMyBQ/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/X9kAjlRMyBQ/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/X9kAjlRMyBQ/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/X9kAjlRMyBQ/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/X9kAjlRMyBQ/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Ihab Dalwai Talks Investment Styles | Know Your Fund Manager With Larissa Fernand",
+      "description": "Knowing the market cycles, the investment options available and the need of the investor are part of the golden formula for creating a consistent investment style. In talks with Ihab Dalwai, Fund Manager - MF Equity at ICICI Prudential AMC, Larissa Fernand explores different ways of investing and brings to light how experts anticipate the market in attempts to maximise investor gain. Watch the video for a deeper understanding!\n\n#Investments #KnowYourFundManager #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT21M59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1552",
+    "likeCount": "22",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

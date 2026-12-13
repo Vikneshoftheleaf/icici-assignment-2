@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "15oLpToY7XNoZHCg6nDQRR_c-kE",
+  "id": "NjTGVVQtHdc",
+  "snippet": {
+    "publishedAt": "2023-03-30T10:24:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Innovation and Investments - Stay Tuned! | ICICI Prudential Mutual Fund",
+    "description": "Keep an eye out if you want to make the best use of innovative trends in the world for your financial growth!\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Innovation #Tech #Portfolio #MutualFund #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/NjTGVVQtHdc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/NjTGVVQtHdc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/NjTGVVQtHdc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/NjTGVVQtHdc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/NjTGVVQtHdc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Innovation and Investments - Stay Tuned! | ICICI Prudential Mutual Fund",
+      "description": "Keep an eye out if you want to make the best use of innovative trends in the world for your financial growth!\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Innovation #Tech #Portfolio #MutualFund #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT25S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2910",
+    "likeCount": "94",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

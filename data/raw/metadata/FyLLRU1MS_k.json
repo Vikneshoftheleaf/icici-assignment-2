@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "v_stBG48qWX8fzVk0Vyll3Cjt_A",
+  "id": "FyLLRU1MS_k",
+  "snippet": {
+    "publishedAt": "2021-09-02T06:41:18Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Introducing ICICI Prudential Alpha Low Volume 30 ETF FOF",
+    "description": "A multi-factor investment approach that aims to generate alpha and helps diversify your portfolio - the ICICI Prudential Alpha Low Volume 30 ETF FOF exposes you to a combination of more than one factor. \nTo know more watch the video & visit https://bit.ly/38wul2Q\nNFO period: 1st September 2021 - 15th September 2021.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/FyLLRU1MS_k/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/FyLLRU1MS_k/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/FyLLRU1MS_k/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/FyLLRU1MS_k/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/FyLLRU1MS_k/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Introducing ICICI Prudential Alpha Low Volume 30 ETF FOF",
+      "description": "A multi-factor investment approach that aims to generate alpha and helps diversify your portfolio - the ICICI Prudential Alpha Low Volume 30 ETF FOF exposes you to a combination of more than one factor. \nTo know more watch the video & visit https://bit.ly/38wul2Q\nNFO period: 1st September 2021 - 15th September 2021.\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M58S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1843",
+    "likeCount": "26",
+    "favoriteCount": "0",
+    "commentCount": "1"
+  }
+}

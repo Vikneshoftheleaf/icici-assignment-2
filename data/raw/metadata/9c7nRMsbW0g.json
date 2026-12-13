@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#video",
+  "etag": "XtOsi1j7bMe-YpkgZFVYy8eF0Y8",
+  "id": "9c7nRMsbW0g",
+  "snippet": {
+    "publishedAt": "2020-08-25T10:24:50Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund - Smart Investor - Your Path To Financial Freedom",
+    "description": "This year we celebrate the freedom month by talking about how to achieve Financial Freedom and explaining why is it important to invest and how should one start investing.\nICICI Prudential Mutual Fund & CNBC-TV18 present Smart Investor - An exclusive Investor Education Series with Mr. Chintan Haria, Product Development & Strategy Head - ICICI Prudential Mutual Fund & Surabhi Upadhyay, Deputy Editor, CNBC-TV18  sharing insights to help you achieve financial freedom & understand how Mutual Funds can help you reach your goals.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/9c7nRMsbW0g/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/9c7nRMsbW0g/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/9c7nRMsbW0g/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/9c7nRMsbW0g/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "#Investor #WhereToInvest #InvestmentEducation #ManageYourFinances #ICICIPrudential #MutualFunds"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund - Smart Investor - Your Path To Financial Freedom",
+      "description": "This year we celebrate the freedom month by talking about how to achieve Financial Freedom and explaining why is it important to invest and how should one start investing.\nICICI Prudential Mutual Fund & CNBC-TV18 present Smart Investor - An exclusive Investor Education Series with Mr. Chintan Haria, Product Development & Strategy Head - ICICI Prudential Mutual Fund & Surabhi Upadhyay, Deputy Editor, CNBC-TV18  sharing insights to help you achieve financial freedom & understand how Mutual Funds can help you reach your goals."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT37M37S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2165",
+    "likeCount": "19",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

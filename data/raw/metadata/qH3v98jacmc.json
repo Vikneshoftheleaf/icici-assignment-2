@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "jWL7k9tq36Ey0Wq9_j9ysNw-C4o",
+  "id": "qH3v98jacmc",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:19:43Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Exit Load? | Watch in Malayalam | ICICI Prudential Mutual Fund",
+    "description": "Just like some of your bookings or orders have cancellation charges, mutual funds too can have exit load in case you redeem the investments before a specific time period. Exit load is different for different schemes. So before you invest, keep a good sense of the exit load of the scheme. Watch the video to know more!\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #ExitLoad #Investments #MutualFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/qH3v98jacmc/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/qH3v98jacmc/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/qH3v98jacmc/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/qH3v98jacmc/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/qH3v98jacmc/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Exit Load? | Watch in Malayalam | ICICI Prudential Mutual Fund",
+      "description": "Just like some of your bookings or orders have cancellation charges, mutual funds too can have exit load in case you redeem the investments before a specific time period. Exit load is different for different schemes. So before you invest, keep a good sense of the exit load of the scheme. Watch the video to know more!\n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #ExitLoad #Investments #MutualFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "424359",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

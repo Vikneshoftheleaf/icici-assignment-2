@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "DdrEIYdDghcFvlQQHArchnOsYiA",
+  "id": "MNr5xRVXzsw",
+  "snippet": {
+    "publishedAt": "2023-04-18T10:46:35Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Innovation is Everywhere, Is It In Your Portfolio? | NFO Launch | ICICI Prudential Innovation Fund",
+    "description": "We bring the innovation that is changing how we live, to your fingertips to change the way you invest. Be a part of the constant revolution that is innovative technologies with ICICI Prudential Innovation Fund before the NFO ends on 24th April. \n\nHurry here: http://bit.ly/3KTGUcE\n\n#ICICIPrudentialMutualFund #Tech #Innovation #Growth #Investment #MutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/MNr5xRVXzsw/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/MNr5xRVXzsw/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/MNr5xRVXzsw/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/MNr5xRVXzsw/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/MNr5xRVXzsw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Innovation is Everywhere, Is It In Your Portfolio? | NFO Launch | ICICI Prudential Innovation Fund",
+      "description": "We bring the innovation that is changing how we live, to your fingertips to change the way you invest. Be a part of the constant revolution that is innovative technologies with ICICI Prudential Innovation Fund before the NFO ends on 24th April. \n\nHurry here: http://bit.ly/3KTGUcE\n\n#ICICIPrudentialMutualFund #Tech #Innovation #Growth #Investment #MutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5802",
+    "likeCount": "144",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

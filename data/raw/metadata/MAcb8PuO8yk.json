@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "XTR9h15ekIlMZIn2sHXCbIZiT1E",
+  "id": "MAcb8PuO8yk",
+  "snippet": {
+    "publishedAt": "2026-02-23T04:28:24Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Value Fund - Watch in Telugu",
+    "description": "Take a dive into the world of value investing with ICICI Prudential Value Fund. A fund for the risk taker and a patient investor. Discover the bottom-up approach of the fund that selects stocks with good  potential at low values while also maintaining quality across sectors.\n\nWatch now to explore the essence of value investing!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments \n#ICICIPrudentialValueFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/MAcb8PuO8yk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/MAcb8PuO8yk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/MAcb8PuO8yk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/MAcb8PuO8yk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/MAcb8PuO8yk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/MAcb8PuO8yk/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Value Fund - Watch in Telugu",
+      "description": "Take a dive into the world of value investing with ICICI Prudential Value Fund. A fund for the risk taker and a patient investor. Discover the bottom-up approach of the fund that selects stocks with good  potential at low values while also maintaining quality across sectors.\n\nWatch now to explore the essence of value investing!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments \n#ICICIPrudentialValueFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M29S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "114",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

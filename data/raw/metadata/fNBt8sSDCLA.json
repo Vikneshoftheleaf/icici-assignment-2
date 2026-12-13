@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "9VT1l8i4ZWl-Uj4gFAqByVwg2bo",
+  "id": "fNBt8sSDCLA",
+  "snippet": {
+    "publishedAt": "2021-12-30T03:50:19Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Multiple Problems? Aim for a simple solution | ICICI Prudential Passive Multi-Asset FOF",
+    "description": "From selection to timing, optimizing your portfolio is the most important part of managing it. With asset allocation, the ICICI Prudential Passive Multi-Asset FOF does this and much more. To know more, watch the full video & click on the link - https://bit.ly/3Hj5gb2 \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fNBt8sSDCLA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fNBt8sSDCLA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fNBt8sSDCLA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fNBt8sSDCLA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fNBt8sSDCLA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Multiple Problems? Aim for a simple solution | ICICI Prudential Passive Multi-Asset FOF",
+      "description": "From selection to timing, optimizing your portfolio is the most important part of managing it. With asset allocation, the ICICI Prudential Passive Multi-Asset FOF does this and much more. To know more, watch the full video & click on the link - https://bit.ly/3Hj5gb2 \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "5233",
+    "likeCount": "63",
+    "favoriteCount": "0",
+    "commentCount": "17"
+  }
+}

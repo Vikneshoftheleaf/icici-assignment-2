@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ln5LNfWuIouxaHuoCYCZVWJkKAs",
+  "id": "g2bPKlB1-K8",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:20:40Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "What is Sensex? #MutualFundCorner - Watch in Malayalam | ICICI Prudential Mutual Fund",
+    "description": "Sensex is an index on the Bombay Stock Exchange (BSE) that is made up of 30  stocks. It can help people get an idea about stock market trends. Watch the video to learn more about the workings of the Sensex index.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts #SensexIndex",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/g2bPKlB1-K8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/g2bPKlB1-K8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/g2bPKlB1-K8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/g2bPKlB1-K8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/g2bPKlB1-K8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "What is Sensex? #MutualFundCorner - Watch in Malayalam | ICICI Prudential Mutual Fund",
+      "description": "Sensex is an index on the Bombay Stock Exchange (BSE) that is made up of 30  stocks. It can help people get an idea about stock market trends. Watch the video to learn more about the workings of the Sensex index.\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #MFCorner #FinShorts #SensexIndex"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "86990",
+    "likeCount": "230",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

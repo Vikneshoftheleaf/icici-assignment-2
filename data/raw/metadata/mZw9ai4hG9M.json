@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "_8bT46Cld4rr1C9goRBy4PjzE6w",
+  "id": "mZw9ai4hG9M",
+  "snippet": {
+    "publishedAt": "2023-07-08T14:30:14Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "NAV (Net Asset Value) in Mutual Funds - Watch in Tamil | ICICI Prudential Mutual Fund",
+    "description": "Net Asset Value or NAV is the price at which you buy or sell your Mutual Fund units. Watch the video to learn more about NAV and how it is calculated. \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #NAV #MFCorner #FinShorts",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/mZw9ai4hG9M/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/mZw9ai4hG9M/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/mZw9ai4hG9M/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/mZw9ai4hG9M/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/mZw9ai4hG9M/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "NAV (Net Asset Value) in Mutual Funds - Watch in Tamil | ICICI Prudential Mutual Fund",
+      "description": "Net Asset Value or NAV is the price at which you buy or sell your Mutual Fund units. Watch the video to learn more about NAV and how it is calculated. \n\nCome join our community, follow us on:\n\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy\nLinkedIn: https://bit.ly/2IKzxqc\n\n#ICICIPrudentialMutualFund #Investments #MutualFund #NAV #MFCorner #FinShorts"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M44S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "31792",
+    "likeCount": "119",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

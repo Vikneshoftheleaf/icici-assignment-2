@@ -1,0 +1,65 @@
+{
+  "kind": "youtube#video",
+  "etag": "e1FQ0rA-LFwoMx61kqzGQVdTpw0",
+  "id": "g2NNVoCggYs",
+  "snippet": {
+    "publishedAt": "2020-08-01T13:52:57Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Alpha Low Vol 30 ETF",
+    "description": "Our Head of Product Development & Strategy - Mr. Chintan Haria explains the ICICI Prudential Alpha Low Vol 30 ETF (An open-ended Index Exchange Traded Fund tracking Nifty Alpha Low-Volatility 30 Index)\n\nNew Fund Offer Opens on: August 03, 2020 New Fund Offer Closes on: August 10, 2020\n \nRead more about the NFO on our website - https://www.icicipruamc.com/mutual-funds/new-fund-offers\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/g2NNVoCggYs/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/g2NNVoCggYs/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/g2NNVoCggYs/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/g2NNVoCggYs/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "Mutual Funds",
+      "NFO",
+      "Investing",
+      "Exchange Traded Funds",
+      "Volatility",
+      "ETF"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Alpha Low Vol 30 ETF",
+      "description": "Our Head of Product Development & Strategy - Mr. Chintan Haria explains the ICICI Prudential Alpha Low Vol 30 ETF (An open-ended Index Exchange Traded Fund tracking Nifty Alpha Low-Volatility 30 Index)\n\nNew Fund Offer Opens on: August 03, 2020 New Fund Offer Closes on: August 10, 2020\n \nRead more about the NFO on our website - https://www.icicipruamc.com/mutual-funds/new-fund-offers\n\nMutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT4M37S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4431",
+    "likeCount": "54",
+    "favoriteCount": "0",
+    "commentCount": "21"
+  }
+}

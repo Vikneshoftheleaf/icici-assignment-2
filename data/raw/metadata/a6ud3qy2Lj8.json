@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "kGa9KXz91RDReW76pHkgL2CrU7E",
+  "id": "a6ud3qy2Lj8",
+  "snippet": {
+    "publishedAt": "2022-10-13T11:41:27Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Aim to diversify your portfolio | ICICI Prudential Transportation and Logistics Fund",
+    "description": "The phenomenal growth of the E-commerce platform in India and the delivery process that comes with it, has led to potential growth of the transportation and logistics businesses. The #ICICIPrudentialTransportationAndLogisticsFund aims to generate long-term capital appreciation so you can aim to grow your portfolio with this fund today!\n\nTo know more, click the link here: https://bit.ly/3Vo8EJq\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/a6ud3qy2Lj8/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/a6ud3qy2Lj8/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/a6ud3qy2Lj8/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/a6ud3qy2Lj8/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/a6ud3qy2Lj8/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Aim to diversify your portfolio | ICICI Prudential Transportation and Logistics Fund",
+      "description": "The phenomenal growth of the E-commerce platform in India and the delivery process that comes with it, has led to potential growth of the transportation and logistics businesses. The #ICICIPrudentialTransportationAndLogisticsFund aims to generate long-term capital appreciation so you can aim to grow your portfolio with this fund today!\n\nTo know more, click the link here: https://bit.ly/3Vo8EJq\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "407268",
+    "likeCount": "21",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "youtube#video",
+  "etag": "DiobxkQfKn1s4lJnWyPntlC1ReU",
+  "id": "ujZhhygBj5Y",
+  "snippet": {
+    "publishedAt": "2024-11-13T08:15:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Mr. S. Naren offers his expert insights on the ICICI Prudential Equity Minimum Variance Fund",
+    "description": "Mr. S. Naren, ED & CIO - ICICI Prudential AMC, highlights the rising market valuations since 2020, stressing the importance of asset allocation and hybrid investments. In this context, the launch of the ICICI Prudential Equity Minimum Variance Fund is key. It invests in low-volatility, large-cap stocks from the Nifty 50 index, offering the benefits of both large-cap stability and reduced risk. Watch the video to learn more. \n\nDon't miss the NFO period: November 18–December 2, 2024.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/ujZhhygBj5Y/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/ujZhhygBj5Y/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/ujZhhygBj5Y/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/ujZhhygBj5Y/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/ujZhhygBj5Y/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "s naren latest interview",
+      "s naren intervies",
+      "s naren",
+      "s naren icici",
+      "s naren icici prudential",
+      "s naren exclusive interview",
+      "icici prudential mutual fund",
+      "s naren of icici prudential",
+      "s naren icici mutual fund",
+      "icici prudential"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Mr. S. Naren offers his expert insights on the ICICI Prudential Equity Minimum Variance Fund",
+      "description": "Mr. S. Naren, ED & CIO - ICICI Prudential AMC, highlights the rising market valuations since 2020, stressing the importance of asset allocation and hybrid investments. In this context, the launch of the ICICI Prudential Equity Minimum Variance Fund is key. It invests in low-volatility, large-cap stocks from the Nifty 50 index, offering the benefits of both large-cap stability and reduced risk. Watch the video to learn more. \n\nDon't miss the NFO period: November 18–December 2, 2024."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "37162",
+    "likeCount": "168",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

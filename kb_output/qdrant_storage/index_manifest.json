@@ -1,0 +1,10 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "dense_dimensions": 384,
+  "dense_metric": "cosine",
+  "lexical_search": "Qdrant BM25 on search_text",
+  "collections": [
+    "youtube_video_metadata",
+    "youtube_transcript_chunks"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "ZnE4OjJwWxllha9MTgPGlxetKWI",
+  "id": "S9eWFoDl2m4",
+  "snippet": {
+    "publishedAt": "2022-10-18T08:30:54Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "New World, New Opportunities | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+    "description": "Change is the only constant and it is a fast process, specially when it comes to the transportation and the logistics industry. Attempt to match its pace with ICICI Prudential Transportation and Logistics Fund. NFO closes on October 20th, hurry! \n\nTo know more, click here: https://bit.ly/3TrQa9j\n\n#ICICIPrudentialMutualFund #Investments #Transportation #Logistics",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/S9eWFoDl2m4/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/S9eWFoDl2m4/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/S9eWFoDl2m4/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/S9eWFoDl2m4/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/S9eWFoDl2m4/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "New World, New Opportunities | NFO Launch | ICICI Prudential Transportation and Logistics Fund",
+      "description": "Change is the only constant and it is a fast process, specially when it comes to the transportation and the logistics industry. Attempt to match its pace with ICICI Prudential Transportation and Logistics Fund. NFO closes on October 20th, hurry! \n\nTo know more, click here: https://bit.ly/3TrQa9j\n\n#ICICIPrudentialMutualFund #Investments #Transportation #Logistics"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT36S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2293",
+    "likeCount": "44",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

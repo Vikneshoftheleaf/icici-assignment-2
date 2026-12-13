@@ -1,0 +1,83 @@
+{
+  "kind": "youtube#video",
+  "etag": "RzzZAkdDh61S_laEtdQIQlhrBRE",
+  "id": "11roMZt7dwA",
+  "snippet": {
+    "publishedAt": "2018-09-21T13:23:12Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Understanding the ICICI Prudential Manufacture in India Fund",
+    "description": "Our extensive research tells us that owing to the current market levels, rupee depreciation and high monthly trade deficit numbers, the manufacturing sector is one of the themes that can benefit from the present scenario. The ICICI Prudential Manufacture in India Fund allows you to invest in wide variety of sectors like auto, auto ancillaries, pharmaceuticals, oil & gas, chemicals, electrical and electronic goods, power, consumer non-durables, capital goods and defense manufacturing and aim to deliver a good investor experience over 3 to 5 years.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/11roMZt7dwA/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/11roMZt7dwA/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/11roMZt7dwA/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/11roMZt7dwA/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/11roMZt7dwA/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "mutual",
+      "fund",
+      "new",
+      "offer",
+      "nfo",
+      "new fund offer",
+      "manufacture",
+      "manufacture in india",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Understanding the ICICI Prudential Manufacture in India Fund",
+      "description": "Our extensive research tells us that owing to the current market levels, rupee depreciation and high monthly trade deficit numbers, the manufacturing sector is one of the themes that can benefit from the present scenario. The ICICI Prudential Manufacture in India Fund allows you to invest in wide variety of sectors like auto, auto ancillaries, pharmaceuticals, oil & gas, chemicals, electrical and electronic goods, power, consumer non-durables, capital goods and defense manufacturing and aim to deliver a good investor experience over 3 to 5 years."
+    }
+  },
+  "contentDetails": {
+    "duration": "PT2M17S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4433",
+    "likeCount": "30",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

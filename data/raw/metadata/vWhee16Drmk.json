@@ -1,0 +1,83 @@
+{
+  "kind": "youtube#video",
+  "etag": "TBdXI4MT3_2QZJH94kMshY_KHJU",
+  "id": "vWhee16Drmk",
+  "snippet": {
+    "publishedAt": "2018-10-27T17:51:37Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Yeh Diwali SIP Wali",
+    "description": "Diwali ki chamak dhamak aur \"Ek Behtar kal\" ka chota sa sabak... Here's our latest film on #YehDiwaliSIPwali with a simple message on how a small step today may lead to a brighter tomorrow...\n\nWish you a Happy Diwali and an equally Happy After Diwali! :')",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/vWhee16Drmk/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/vWhee16Drmk/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/vWhee16Drmk/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/vWhee16Drmk/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/vWhee16Drmk/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "tags": [
+      "mutual funds",
+      "MF",
+      "MFsahihai",
+      "ICICI",
+      "SIP",
+      "best SIP",
+      "diwali",
+      "yeh diwali sip wali",
+      "ICICI Prudential Mutual Fund",
+      "ICICI Prudential",
+      "icicipruamc",
+      "ICICIPruMF",
+      "icici amc",
+      "ICICI Prudential AMC",
+      "icicipruamc.com",
+      "ICICI prudential fund",
+      "ipruamc",
+      "icici amc pru",
+      "ICICIPruAMC",
+      "ICICI Prudential Asset Management Company"
+    ],
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Yeh Diwali SIP Wali",
+      "description": "Diwali ki chamak dhamak aur \"Ek Behtar kal\" ka chota sa sabak... Here's our latest film on #YehDiwaliSIPwali with a simple message on how a small step today may lead to a brighter tomorrow...\n\nWish you a Happy Diwali and an equally Happy After Diwali! :')"
+    }
+  },
+  "contentDetails": {
+    "duration": "PT1M15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "202074",
+    "likeCount": "121",
+    "favoriteCount": "0",
+    "commentCount": "3"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "LnL-I6s5usvdcKRxHZ3Ls-xVeUA",
+  "id": "Xrtl8VvYV2g",
+  "snippet": {
+    "publishedAt": "2022-08-26T07:28:13Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Diversification is the Key | ICICI Prudential PSU Equity Fund",
+    "description": "Begin your investment journey today! Power your investments by Investing in the #ICICIPrudentialPSUEquityFund!\n\nTap to know more: https://bit.ly/3wyVHSl\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/Xrtl8VvYV2g/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/Xrtl8VvYV2g/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/Xrtl8VvYV2g/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/Xrtl8VvYV2g/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/Xrtl8VvYV2g/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Diversification is the Key | ICICI Prudential PSU Equity Fund",
+      "description": "Begin your investment journey today! Power your investments by Investing in the #ICICIPrudentialPSUEquityFund!\n\nTap to know more: https://bit.ly/3wyVHSl\n\nCome join our community, follow us on: \nFacebook: https://bit.ly/2H8D15G \nInstagram: https://bit.ly/2IRKQ05 \nTwitter: https://bit.ly/2HpGQmM \nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "534",
+    "likeCount": "7",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

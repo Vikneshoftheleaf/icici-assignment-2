@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "C8nntKCPUPCEufvdeaZeqgG4V2E",
+  "id": "BxnjWtdCaY0",
+  "snippet": {
+    "publishedAt": "2025-06-09T15:58:29Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Focused Equity Fund | ICICI Prudential Mutual Fund - Kannada",
+    "description": "Tired of researching the next big theme to invest? Here's a Scheme, that does it for you. \n\nICICI Prudential Thematic Advantage Fund (FOF) is a Fund of Funds Scheme that allocates funds between various sectors and themes so you don't miss out on any opportunity.\n\nWatch the video to know more!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #ThematicInvesting",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/BxnjWtdCaY0/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/BxnjWtdCaY0/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/BxnjWtdCaY0/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/BxnjWtdCaY0/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/BxnjWtdCaY0/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Focused Equity Fund | ICICI Prudential Mutual Fund - Kannada",
+      "description": "Tired of researching the next big theme to invest? Here's a Scheme, that does it for you. \n\nICICI Prudential Thematic Advantage Fund (FOF) is a Fund of Funds Scheme that allocates funds between various sectors and themes so you don't miss out on any opportunity.\n\nWatch the video to know more!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #ThematicInvesting"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "51",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

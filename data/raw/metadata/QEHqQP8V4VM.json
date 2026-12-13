@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#video",
+  "etag": "sNgyqjuNnu0CCg7bJKfZTvUy3Fc",
+  "id": "QEHqQP8V4VM",
+  "snippet": {
+    "publishedAt": "2025-06-09T18:02:59Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI PRUDENTIAL MULTI-ASSET FUND - Watch In Hindi",
+    "description": "Discover the intricacies of ICICI Prudential Multi-Asset Fund. Learn about its asset mix and the benefits of a well-diversified portfolio. Whether you're a seasoned investor or just starting out, this video equips you with the knowledge to make informed investment decisions.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialMultiAssetFund #MutualFunds #Investments",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/QEHqQP8V4VM/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/QEHqQP8V4VM/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/QEHqQP8V4VM/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/QEHqQP8V4VM/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/QEHqQP8V4VM/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "fhd": {
+        "url": "https://i.ytimg.com/vi/QEHqQP8V4VM/fhddefault.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI PRUDENTIAL MULTI-ASSET FUND - Watch In Hindi",
+      "description": "Discover the intricacies of ICICI Prudential Multi-Asset Fund. Learn about its asset mix and the benefits of a well-diversified portfolio. Whether you're a seasoned investor or just starting out, this video equips you with the knowledge to make informed investment decisions.\n\n#ICICIPrudentialMutualFund #ICICIPrudentialMultiAssetFund #MutualFunds #Investments"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "542907",
+    "likeCount": "3",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

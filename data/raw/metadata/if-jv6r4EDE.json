@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Jvc3oARfOJW9ln5BfiOFEA8aEk8",
+  "id": "if-jv6r4EDE",
+  "snippet": {
+    "publishedAt": "2021-04-16T08:45:14Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund & The Hindu BusinessLine present Decoding an ideal investor",
+    "description": "In this edition of Smart Investor, find out what it means to be an ideal investor with Aniruddha Chaudhuri, Head- Retail Sales, ICICI Prudential AMC and Parvatha Vardhini C, Senior Assistant Editor, The Hindu Business Line. Understand the importance of starting early and what it means to give your money the time to grow through compounding. Additionally, learn how to invest according to your risk appetite and capacity and the benefits of investing in a hybrid corpus. \n\nSaturday, 12th September 2020\n\nSmart Investor Playlist Link: http://bit.ly/3bP04xm\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/if-jv6r4EDE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/if-jv6r4EDE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/if-jv6r4EDE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/if-jv6r4EDE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/if-jv6r4EDE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund & The Hindu BusinessLine present Decoding an ideal investor",
+      "description": "In this edition of Smart Investor, find out what it means to be an ideal investor with Aniruddha Chaudhuri, Head- Retail Sales, ICICI Prudential AMC and Parvatha Vardhini C, Senior Assistant Editor, The Hindu Business Line. Understand the importance of starting early and what it means to give your money the time to grow through compounding. Additionally, learn how to invest according to your risk appetite and capacity and the benefits of investing in a hybrid corpus. \n\nSaturday, 12th September 2020\n\nSmart Investor Playlist Link: http://bit.ly/3bP04xm\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1H6M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "252",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

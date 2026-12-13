@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "qqE1frX0jWwy5oDKasA3y32imuw",
+  "id": "gKnihYK6teY",
+  "snippet": {
+    "publishedAt": "2020-10-01T08:20:43Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential ESG Fund NFO #TarakkiTalks",
+    "description": "ICICI Prudential ESG Fund aims to follow a sustainable investing approach.\nWatch to know why socially responsible investing is important.\nKnow More: https://www.icicipruamc.com/product-landing/icici-prudential-esg-fund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/gKnihYK6teY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/gKnihYK6teY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/gKnihYK6teY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/gKnihYK6teY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/gKnihYK6teY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "27",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential ESG Fund NFO #TarakkiTalks",
+      "description": "ICICI Prudential ESG Fund aims to follow a sustainable investing approach.\nWatch to know why socially responsible investing is important.\nKnow More: https://www.icicipruamc.com/product-landing/icici-prudential-esg-fund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT26M42S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1904",
+    "likeCount": "14",
+    "favoriteCount": "0",
+    "commentCount": "2"
+  }
+}

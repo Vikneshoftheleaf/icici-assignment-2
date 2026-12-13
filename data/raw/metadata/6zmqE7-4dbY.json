@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "m1_BwiuHDivSDNqy9rhmLfjYMUY",
+  "id": "6zmqE7-4dbY",
+  "snippet": {
+    "publishedAt": "2022-10-19T13:49:36Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Monthly Market Outlook | October 2022",
+    "description": "Gear up for the Monthly Market Outlook! Given the positive growth prospects of the economy we recommend you invest in schemes across different asset classes so that your portfolio stays diverse. Watch the video for a detailed analysis. \n\n#ICICIPrudentialMutualFund #Investments #MutualFund\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/6zmqE7-4dbY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/6zmqE7-4dbY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/6zmqE7-4dbY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/6zmqE7-4dbY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/6zmqE7-4dbY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Monthly Market Outlook | October 2022",
+      "description": "Gear up for the Monthly Market Outlook! Given the positive growth prospects of the economy we recommend you invest in schemes across different asset classes so that your portfolio stays diverse. Watch the video for a detailed analysis. \n\n#ICICIPrudentialMutualFund #Investments #MutualFund\n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "715",
+    "likeCount": "12",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

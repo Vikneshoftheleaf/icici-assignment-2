@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "LRTOn8NhR0f-c_9VnGA8RY428iE",
+  "id": "hH7Mp29oWns",
+  "snippet": {
+    "publishedAt": "2025-06-09T16:08:00Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Midcap Fund | ICICI Prudential Mutual Fund - Malayalam",
+    "description": "Always stuck with choices? Let us help!\n\nICICI Prudential Midcap Fund has a suitable combination of risk & reward. It can provide better growth potential as compared to Largecaps and better stability as compared to Smallcaps. \n\nWatch the video about ICICI Prudential Midcap Fund now!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #MidcapFunds",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/hH7Mp29oWns/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/hH7Mp29oWns/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/hH7Mp29oWns/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/hH7Mp29oWns/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/hH7Mp29oWns/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Midcap Fund | ICICI Prudential Mutual Fund - Malayalam",
+      "description": "Always stuck with choices? Let us help!\n\nICICI Prudential Midcap Fund has a suitable combination of risk & reward. It can provide better growth potential as compared to Largecaps and better stability as compared to Smallcaps. \n\nWatch the video about ICICI Prudential Midcap Fund now!\n\n#ICICIPrudentialMutualFund #MutualFunds #Investments #SIP #MidcapFunds"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M50S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "109",
+    "likeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

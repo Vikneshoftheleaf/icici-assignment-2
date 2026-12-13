@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "dBAs5XADiTcZ3_lKF1N12xdDzCE",
+  "id": "vjblSYmaKxU",
+  "snippet": {
+    "publishedAt": "2026-04-17T09:41:06Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Dharmesh Kakkad on navigating shifting market phases | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+    "description": "Dharmesh Kakkad, Senior Fund Manager from ICICI Prudential Mutual Fund shares his perspective on navigating changing market phases and what it takes to stay focused when markets test your patience. This is just a glimpse into how fund managers think. \nThe full episode drops soon. Watch this space for more details! \n\n#MutualFundsIndia #FundManagerSeries #TrailerOut #DharmeshKakkar #ICICIPrudentialMutualFund",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/vjblSYmaKxU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/vjblSYmaKxU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/vjblSYmaKxU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/vjblSYmaKxU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/vjblSYmaKxU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Dharmesh Kakkad on navigating shifting market phases | Ft. Mr. Dharmesh Kakkad | Fund Manager Series",
+      "description": "Dharmesh Kakkad, Senior Fund Manager from ICICI Prudential Mutual Fund shares his perspective on navigating changing market phases and what it takes to stay focused when markets test your patience. This is just a glimpse into how fund managers think. \nThe full episode drops soon. Watch this space for more details! \n\n#MutualFundsIndia #FundManagerSeries #TrailerOut #DharmeshKakkar #ICICIPrudentialMutualFund"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1M23S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "107101",
+    "likeCount": "8",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "wmOmbdQlkyH8B_Bz28-6PalpZTE",
+  "id": "D-XYiGec_Qo",
+  "snippet": {
+    "publishedAt": "2021-06-30T13:00:34Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Plan your market voyage with ICICI Prudential Flexicap Fund",
+    "description": "Add flexibility to your investment journey with ICICI Prudential Flexicap Fund. It’s an open ended equity scheme that invests across sectors and market caps in large, mid, and small cap companies. The scheme aims to seize opportunities with the help of the in-house model and work towards long term wealth creation for them. \n\nStill wondering? Head to https://bit.ly/2SmnzIw for more information. \nHurry! NFO launches on 28th June, 2021 - Closes 12th July, 2021.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/D-XYiGec_Qo/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/D-XYiGec_Qo/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/D-XYiGec_Qo/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/D-XYiGec_Qo/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/D-XYiGec_Qo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Plan your market voyage with ICICI Prudential Flexicap Fund",
+      "description": "Add flexibility to your investment journey with ICICI Prudential Flexicap Fund. It’s an open ended equity scheme that invests across sectors and market caps in large, mid, and small cap companies. The scheme aims to seize opportunities with the help of the in-house model and work towards long term wealth creation for them. \n\nStill wondering? Head to https://bit.ly/2SmnzIw for more information. \nHurry! NFO launches on 28th June, 2021 - Closes 12th July, 2021."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT2M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2766",
+    "likeCount": "51",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

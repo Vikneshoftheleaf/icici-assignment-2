@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "zkxehO7Sp33L1TDT0ahIBzkeQu0",
+  "id": "vI0L-oRVkeY",
+  "snippet": {
+    "publishedAt": "2021-05-18T11:08:55Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "ICICI Prudential Mutual Fund & The Hindu BusinessLine present - How to get Started",
+    "description": "Ever wondered why Mutual Funds are essential for long term wealth creation? Tune in for this edition of Smart Investor and let Dhirendra Kumar, Founder and CEO, Value Research take you through it all while in conversation with Lokeshwarri SK, Associate Editor, The Hindu Business Line. Learn why and how a tax-saving fund or an aggressive hybrid fund could be a good place to start for new investors and the mindset one should adopt as a regular investor. \n\nSaturday, 21st November 2020\n\nSmart Investor Playlist Link: http://bit.ly/3bP04xm\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/vI0L-oRVkeY/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/vI0L-oRVkeY/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/vI0L-oRVkeY/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/vI0L-oRVkeY/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/vI0L-oRVkeY/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "ICICI Prudential Mutual Fund & The Hindu BusinessLine present - How to get Started",
+      "description": "Ever wondered why Mutual Funds are essential for long term wealth creation? Tune in for this edition of Smart Investor and let Dhirendra Kumar, Founder and CEO, Value Research take you through it all while in conversation with Lokeshwarri SK, Associate Editor, The Hindu Business Line. Learn why and how a tax-saving fund or an aggressive hybrid fund could be a good place to start for new investors and the mindset one should adopt as a regular investor. \n\nSaturday, 21st November 2020\n\nSmart Investor Playlist Link: http://bit.ly/3bP04xm\n\nCome join our community, follow us on: \n\nFacebook: https://bit.ly/2H8D15G​\nInstagram: https://bit.ly/2IRKQ05​\nTwitter: https://bit.ly/2HpGQmM​\nQuora: https://bit.ly/37jCAQy​\nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1H16M55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "429",
+    "likeCount": "4",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

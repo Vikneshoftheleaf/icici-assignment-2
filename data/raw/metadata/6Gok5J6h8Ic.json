@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "8VAdTnxvUwdwITGa-i5bnt7kHDQ",
+  "id": "6Gok5J6h8Ic",
+  "snippet": {
+    "publishedAt": "2022-05-29T14:26:28Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "All Part of the Game | ICICI Prudential Balanced Advantage Fund",
+    "description": "Ups and downs are all part of the game - in cricket and in investing! It’s important to find the right balance with a fund. Choose the ICICI Prudential Balanced Advantage Fund today!\n\nKnow more here: https://bit.ly/3PHVi86 \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/6Gok5J6h8Ic/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/6Gok5J6h8Ic/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/6Gok5J6h8Ic/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/6Gok5J6h8Ic/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/6Gok5J6h8Ic/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "All Part of the Game | ICICI Prudential Balanced Advantage Fund",
+      "description": "Ups and downs are all part of the game - in cricket and in investing! It’s important to find the right balance with a fund. Choose the ICICI Prudential Balanced Advantage Fund today!\n\nKnow more here: https://bit.ly/3PHVi86 \n\nCome join our community, follow us on:\nFacebook: https://bit.ly/2H8D15G\nInstagram: https://bit.ly/2IRKQ05\nTwitter: https://bit.ly/2HpGQmM\nQuora: https://bit.ly/37jCAQy \nLinkedIn: https://bit.ly/2IKzxqc"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT40S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "4079",
+    "likeCount": "21",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

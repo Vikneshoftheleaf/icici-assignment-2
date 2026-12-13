@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "yXNzIYBLzJIXivUBSQfUPCWAalI",
+  "id": "BGtk-84HPSI",
+  "snippet": {
+    "publishedAt": "2022-03-23T10:09:56Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Coming soon... ICICI Prudential Housing Opportunities Fund",
+    "description": "As the property market rises, so too can your portfolio with it! Invest in the ICICI Prudential Housing Opportunities Fund and witness the rise of housing theme. Stay tuned to know more.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/BGtk-84HPSI/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/BGtk-84HPSI/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/BGtk-84HPSI/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/BGtk-84HPSI/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/BGtk-84HPSI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Coming soon... ICICI Prudential Housing Opportunities Fund",
+      "description": "As the property market rises, so too can your portfolio with it! Invest in the ICICI Prudential Housing Opportunities Fund and witness the rise of housing theme. Stay tuned to know more."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "1888",
+    "likeCount": "32",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "Jl0Kx2CMd7uvBbQKP2_HH81yzd4",
+  "id": "LfeQrNMHY-k",
+  "snippet": {
+    "publishedAt": "2024-09-13T10:36:16Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Episode 1 | Einstein's 8th Wonder of the World - Power of Compounding",
+    "description": "In this episode of Finance Flashback, we uncover the incredible power of compounding, famously dubbed the “eighth wonder of the world” by Albert Einstein. Join Paritosh Anand as we explore historical stories from Warren Buffett to Venice, and even Benjamin Franklin, showing how this timeless principle can help grow your wealth over time. Learn how small, consistent investments today can turn into financial success tomorrow.\n\n\n00:00 - Introduction to Einstein's 8th Wonder of the World - Compounding\n01:59 - Warren Buffett's Success through Compounding\n03:11 - How you can Harness Compounding with Mutual Funds\n04:04 - Historical Deep Dive on how Venice built wealth using Compounding\n05:29 - Benjamin Franklin's Legacy of Compounding\n06:26 - Compounding in Personal Growth and Financial Stability\n06:41 - Investing Small for Potential Better Rewards\n07:20 - Closing Thoughts",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/LfeQrNMHY-k/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/LfeQrNMHY-k/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/LfeQrNMHY-k/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/LfeQrNMHY-k/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/LfeQrNMHY-k/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Episode 1 | Einstein's 8th Wonder of the World - Power of Compounding",
+      "description": "In this episode of Finance Flashback, we uncover the incredible power of compounding, famously dubbed the “eighth wonder of the world” by Albert Einstein. Join Paritosh Anand as we explore historical stories from Warren Buffett to Venice, and even Benjamin Franklin, showing how this timeless principle can help grow your wealth over time. Learn how small, consistent investments today can turn into financial success tomorrow.\n\n\n00:00 - Introduction to Einstein's 8th Wonder of the World - Compounding\n01:59 - Warren Buffett's Success through Compounding\n03:11 - How you can Harness Compounding with Mutual Funds\n04:04 - Historical Deep Dive on how Venice built wealth using Compounding\n05:29 - Benjamin Franklin's Legacy of Compounding\n06:26 - Compounding in Personal Growth and Financial Stability\n06:41 - Investing Small for Potential Better Rewards\n07:20 - Closing Thoughts"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT7M54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "289512",
+    "likeCount": "564",
+    "favoriteCount": "0",
+    "commentCount": "8"
+  }
+}

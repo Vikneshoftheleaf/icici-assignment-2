@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#video",
+  "etag": "j0OIpKnMQqZnHAgbz7Pgz4Tq52I",
+  "id": "fDR_q8Zndog",
+  "snippet": {
+    "publishedAt": "2025-01-26T05:59:33Z",
+    "channelId": "UClGyZZrTsCNqUl99morKSXQ",
+    "title": "Episode 10: From Mesopotamia to Modern Markets - The Art of Risk Management",
+    "description": "What do ancient traders, Roman emperors, Dutch merchants, and legendary families like the Rothschilds have in common? They all mastered the art of risk management—and their timeless strategies can revolutionize how you invest today.  In this episode of Finance Flashback, we uncover the Mesopotamian origins of diversification to how the Romans balanced ambition with strategy, Dutch merchants’ early risk-limiting techniques and how Rothschild family’s emphasis on staying informed helped them excel in risk management. Discover how these ancient practices translate into modern investment strategies like diversification, setting financial boundaries, and staying flexible. Whether you're new to investing or a seasoned pro, these lessons are packed with actionable insights!  Like, share, and subscribe for more episodes exploring the roots of financial wisdom.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/fDR_q8Zndog/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/fDR_q8Zndog/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/fDR_q8Zndog/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/fDR_q8Zndog/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/fDR_q8Zndog/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "ICICI Prudential Mutual Fund",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "Episode 10: From Mesopotamia to Modern Markets - The Art of Risk Management",
+      "description": "What do ancient traders, Roman emperors, Dutch merchants, and legendary families like the Rothschilds have in common? They all mastered the art of risk management—and their timeless strategies can revolutionize how you invest today.  In this episode of Finance Flashback, we uncover the Mesopotamian origins of diversification to how the Romans balanced ambition with strategy, Dutch merchants’ early risk-limiting techniques and how Rothschild family’s emphasis on staying informed helped them excel in risk management. Discover how these ancient practices translate into modern investment strategies like diversification, setting financial boundaries, and staying flexible. Whether you're new to investing or a seasoned pro, these lessons are packed with actionable insights!  Like, share, and subscribe for more episodes exploring the roots of financial wisdom."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT5M34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+  },
+  "statistics": {
+    "viewCount": "2714",
+    "likeCount": "28",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  }
+}
