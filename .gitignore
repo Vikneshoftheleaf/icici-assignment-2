@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local source data and generated reports
+/data/
+/evaluation_reports/
+/kb_output/chunks.jsonl
+/kb_output/transcripts.jsonl
+/kb_output/failed.jsonl
+/kb_output/qdrant_storage/.lock
+*.sqlite-shm
+*.sqlite-wal
+
+# Keep kb_output/qdrant_storage and runtime_models/... model assets for Vercel.
+/runtime_models/**/model_fp32.onnx
+/runtime_models/**/.externalized/
+
+# Tool and build output
+/.vercel/
+/node_modules/
+/build/
+/dist/
+*.egg-info/
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
