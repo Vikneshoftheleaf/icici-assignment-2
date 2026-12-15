@@ -444,7 +444,7 @@ def main() -> None:
         build_chunks()
         return
 
-    api_key = "748ea1b889b45699de71739af0abd25ba0686b1e8849f6c1207fb556f8d27630"
+    api_key = "paste serp api key here"
     if not api_key:
         sys.exit("Set the SERPAPI_API_KEY environment variable first.")
 
