@@ -19,8 +19,12 @@ class ChatAppTests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertIn(b"Choose search mode", response.data)
         self.assertIn(b"Advanced", response.data)
+        self.assertIn(b"YT Assistant", response.data)
+        self.assertNotIn(b"RDO", response.data)
         self.assertIn(b"gemini-3.5-flash-lite", response.data)
         self.assertIn(b'id="source-drawer"', response.data)
+        self.assertIn(b'id="voice-button"', response.data)
+        self.assertIn(b'id="composer-hint" role="status" aria-live="polite"', response.data)
 
     def test_chat_frontend_assets_are_served_from_public(self):
         stylesheet = self.client.get("/chat.css")
@@ -30,6 +34,10 @@ class ChatAppTests(unittest.TestCase):
         self.assertIn(b".app", stylesheet.data)
         self.assertEqual(script.status_code, 200)
         self.assertIn(b"chat-form", script.data)
+        self.assertIn(b'voiceButton.addEventListener("click", startLiveVoice)', script.data)
+        self.assertIn(b"setVoiceStatus(\"Listening...\")", script.data)
+        self.assertIn(b"if (liveActive || liveStarting)", script.data)
+        self.assertIn(b"stopLiveVoice()", script.data)
         stylesheet.close()
         script.close()
 
@@ -108,7 +116,7 @@ class ChatAppTests(unittest.TestCase):
         ), patch.object(
             chat_app,
             "generate_answer",
-            return_value="The answer is supported by this clip [S2], not [S99].",
+            return_value="The answer is supported by these clips [S1, S2], not [S99].",
         ):
             response = self.client.post(
                 "/api/chat",
@@ -121,23 +129,44 @@ class ChatAppTests(unittest.TestCase):
 
         payload = response.get_json()
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(payload["answer"], "The answer is supported by this clip [S2], not [S99].")
-        self.assertEqual([source["ref"] for source in payload["sources"]], ["S2"])
-        self.assertEqual(payload["sources"][0]["title"], "Cited source")
+        self.assertEqual(
+            payload["answer"],
+            "The answer is supported by these clips [S1, S2], not [S99].",
+        )
+        self.assertEqual([source["ref"] for source in payload["sources"]], ["S1", "S2"])
+        self.assertEqual(payload["sources"][1]["title"], "Cited source")
         self.assertNotIn("context", payload["sources"][0])
         self.assertIn('href="#source-S2"', payload["answer_html"])
-        self.assertNotIn('href="#source-S1"', payload["answer_html"])
+        self.assertIn('href="#source-S1"', payload["answer_html"])
         self.assertNotIn('href="#source-S99"', payload["answer_html"])
 
     def test_only_cited_retrieved_sources_are_selected(self):
         sources = [{"ref": "S1"}, {"ref": "S2"}, {"ref": "S3"}]
 
         cited_sources = chat_app._cited_sources(
-            "First [S3], then [S1], then [S3] again and unknown [S9].",
+            "First [S3, S1], then [S3] again and unknown [S9].",
             sources,
         )
 
         self.assertEqual(cited_sources, [{"ref": "S3"}, {"ref": "S1"}])
+
+    def test_grouped_citations_are_rendered_as_links(self):
+        answer = (
+            "The topic is covered in [S1, S2, S9], while [S3] is also relevant "
+            "and [S4](http://127.0.0.1:5000/#source-S4) is a model-provided link."
+        )
+
+        rendered = chat_app.render_markdown_answer(
+            answer,
+            [{"ref": "S1"}, {"ref": "S2"}, {"ref": "S3"}, {"ref": "S4"}],
+        )
+
+        self.assertIn('<a href="#source-S1">S1</a>', rendered)
+        self.assertIn('<a href="#source-S2">S2</a>', rendered)
+        self.assertIn('<a href="#source-S3">S3</a>', rendered)
+        self.assertIn('<a href="#source-S4">S4</a>', rendered)
+        self.assertNotIn('href="#source-S9"', rendered)
+        self.assertNotIn("127.0.0.1", rendered)
 
     def test_answer_generation_sends_retrieved_citations_to_gemini(self):
         source = {
@@ -154,6 +183,76 @@ class ChatAppTests(unittest.TestCase):
         call = client.models.generate_content.call_args
         self.assertEqual(call.kwargs["model"], chat_app.GEMINI_MODEL)
         self.assertIn("[S1] Transcript", call.kwargs["contents"])
+        self.assertIn("YT Assistant", call.kwargs["config"].system_instruction)
+        self.assertIn("simple, everyday English", call.kwargs["config"].system_instruction)
+        self.assertIn("medium-length answer", call.kwargs["config"].system_instruction)
+        self.assertEqual(
+            call.kwargs["config"].max_output_tokens,
+            chat_app.MAX_OUTPUT_TOKENS,
+        )
+
+    def test_live_token_is_constrained_to_the_live_model_and_tool(self):
+        token = Mock(name="auth_tokens/live-token")
+        token.name = "auth_tokens/live-token"
+        client = Mock()
+        client.auth_tokens.create.return_value = token
+
+        with patch.object(chat_app, "get_live_client", return_value=client):
+            response = self.client.get("/api/live/token")
+
+        payload = response.get_json()
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(payload["token"], "auth_tokens/live-token")
+        self.assertEqual(payload["model"], chat_app.GEMINI_LIVE_MODEL)
+        self.assertEqual(
+            payload["setup"]["tools"][0]["functionDeclarations"][0]["name"],
+            "search_knowledge_base",
+        )
+        constraints = client.auth_tokens.create.call_args.kwargs["config"][
+            "live_connect_constraints"
+        ]
+        self.assertEqual(constraints["model"], chat_app.GEMINI_LIVE_MODEL)
+        self.assertEqual(
+            constraints["config"]["tools"][0]["functionDeclarations"][0]["name"],
+            "search_knowledge_base",
+        )
+
+    def test_live_tool_returns_cited_knowledge_evidence(self):
+        sources = [
+            {
+                "ref": "S1",
+                "kind": "Transcript",
+                "title": "Nifty 50 guide",
+                "url": "https://www.youtube.com/watch?v=nifty",
+                "language": "en",
+                "timestamp": "01:20",
+                "excerpt": "Nifty 50 explanation",
+                "content": "Nifty 50 explanation",
+            }
+        ]
+        with patch.object(chat_app, "retrieve_sources", return_value=sources):
+            response = self.client.post(
+                "/api/live/tool",
+                json={
+                    "name": "search_knowledge_base",
+                    "arguments": {"query": "Nifty 50", "mode": "advanced"},
+                },
+            )
+
+        payload = response.get_json()
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(payload["result"]["found"])
+        self.assertEqual(payload["result"]["evidence"][0]["ref"], "S1")
+        self.assertEqual(payload["sources"][0]["title"], "Nifty 50 guide")
+
+    def test_live_tool_rejects_unknown_functions(self):
+        response = self.client.post(
+            "/api/live/tool",
+            json={"name": "delete_everything", "arguments": {}},
+        )
+
+        self.assertEqual(response.status_code, 400)
+        self.assertIn("not available", response.get_json()["error"])
 
     def test_markdown_is_rendered_and_untrusted_html_is_removed(self):
         answer = (

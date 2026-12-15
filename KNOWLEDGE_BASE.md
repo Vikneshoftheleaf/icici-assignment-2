@@ -70,6 +70,7 @@ file without removing its current entries:
 ```env
 GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-3.5-flash-lite
+GEMINI_LIVE_MODEL=gemini-4-live
 ```
 
 ```powershell
@@ -83,6 +84,12 @@ with YouTube links. Answers support Markdown formatting. Click a citation or
 compact source title to open its details in the off-canvas panel. Each answer
 shows the end-to-end response time beneath it. Basic mode only queries video
 metadata; Advanced mode queries transcript chunks and metadata.
+
+The voice button starts a Gemini Live conversation. The browser uses a short-lived,
+restricted token from the server and connects directly to Gemini. When Gemini
+needs video knowledge, it calls the server-side `search_knowledge_base` tool,
+which searches the same Qdrant collection used by text chat. The voice session
+plays Gemini's audio response only after the research result is available.
 
 ## Deploy to Vercel
 

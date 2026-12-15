@@ -143,6 +143,7 @@ body.drawer-open { overflow: hidden; }
 .typing span:nth-child(2) { animation-delay: .14s; }
 .typing span:nth-child(3) { animation-delay: .28s; }
 @keyframes pulse { 0%, 60%, 100% { opacity: .35; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-3px); } }
+@keyframes voice-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(184, 74, 74, .22); } 50% { box-shadow: 0 0 0 5px rgba(184, 74, 74, 0); } }
 
 .composer-wrap { position: sticky; bottom: 0; padding: 12px 8px 18px; background: linear-gradient(180deg, rgba(245,247,251,0), rgba(245,247,251,.95) 18%); }
 .composer { padding: 11px 12px 10px 16px; border: 1px solid #dfe5ee; border-radius: 16px; background: #fff; box-shadow: var(--shadow); transition: border-color .15s ease, box-shadow .15s ease; }
@@ -151,6 +152,12 @@ body.drawer-open { overflow: hidden; }
 .composer textarea::placeholder { color: #9ba5b5; }
 .composer-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
 .composer-hint { color: #a0a9b8; font-size: 9px; }
+.composer-actions { display: flex; align-items: center; gap: 7px; }
+.voice-button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 10px; border: 1px solid #dbe5e3; border-radius: 9px; color: #315c5a; background: #f5faf8; font-size: 11px; font-weight: 700; transition: border-color .16s ease, background .16s ease, color .16s ease; }
+.voice-button:hover:not(:disabled) { border-color: #96c9be; background: #edf7f4; }
+.voice-button.is-active { border-color: #d56c6c; color: #fff; background: #b84a4a; animation: voice-pulse 1.4s infinite ease-in-out; }
+.voice-button:disabled { cursor: wait; opacity: .55; }
+.voice-button svg { width: 15px; height: 15px; }
 .send-button { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 0; border-radius: 9px; color: #fff; background: var(--teal); font-size: 11px; font-weight: 700; transition: background .16s ease, transform .16s ease; }
 .send-button:hover:not(:disabled) { background: var(--teal-dark); transform: translateY(-1px); }
 .send-button:disabled { cursor: wait; opacity: .65; }
