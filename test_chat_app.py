@@ -34,8 +34,15 @@ class ChatAppTests(unittest.TestCase):
         self.assertIn(b'id="voice-button"', response.data)
         self.assertIn(b'id="composer-hint" role="status" aria-live="polite"', response.data)
         self.assertIn(b'type="search"', response.data)
-        self.assertLess(response.data.index(b'data-mode="advanced"'), response.data.index(b'id="question"'))
-        self.assertLess(response.data.index(b'id="question"'), response.data.index(b'id="messages"'))
+        question_position = response.data.index(b'id="question"')
+        hint_position = response.data.index(b'Your first search may take a little longer.')
+        results_position = response.data.index(b'id="messages"')
+        self.assertLess(
+            response.data.index(b'data-mode="advanced"'),
+            question_position,
+        )
+        self.assertLess(question_position, hint_position)
+        self.assertLess(hint_position, results_position)
 
     def test_chat_frontend_assets_are_served_from_public(self):
         stylesheet = self.client.get("/chat.css")

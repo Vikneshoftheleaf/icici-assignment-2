@@ -176,6 +176,7 @@ body {
 }
 .composer input::placeholder { color: #718196; }
 .composer input::-webkit-search-cancel-button { cursor: pointer; }
+.search-hint { margin: 8px 6px 0; color: #8292a5; font-size: 11px; }
 .composer-actions { flex: 0 0 auto; }
 .voice-button { border-color: #2b4142; color: #a4c7c0; background: #172528; }
 .voice-button:hover:not(:disabled) { border-color: #426c69; color: #d3eee7; background: #1b3233; }
