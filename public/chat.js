@@ -1,10 +1,9 @@
 const messagesElement = document.getElementById("messages");
-const welcomeElement = document.getElementById("welcome");
 const formElement = document.getElementById("chat-form");
 const questionElement = document.getElementById("question");
 const sendButton = document.getElementById("send-button");
 const voiceButton = document.getElementById("voice-button");
-const modeDescription = document.getElementById("mode-description");
+const clearResultsButton = document.getElementById("clear-chat");
 const composerHint = document.getElementById("composer-hint");
 const sourceDrawer = document.getElementById("source-drawer");
 const sourceBackdrop = document.getElementById("source-backdrop");
@@ -19,6 +18,9 @@ let sourceTrigger = null;
 const conversation = [];
 let currentMode = "basic";
 let busy = false;
+let suggesting = false;
+let lastSearchQuery = "";
+let lastSearchMode = "basic";
 let liveActive = false;
 let liveStarting = false;
 let liveSocket = null;
@@ -38,15 +40,9 @@ let liveInputElement = null;
 let liveInputText = "";
 let liveInputInterimText = "";
 
-const modeCopy = {
-  basic: {
-    description: "Search video titles, descriptions, tags, and channel metadata.",
-    hint: "Basic searches metadata only",
-  },
-  advanced: {
-    description: "Search transcripts as well as video metadata, with timestamped sources.",
-    hint: "Advanced searches transcripts + metadata",
-  },
+const modeLabels = {
+  basic: "Basic search mode",
+  advanced: "Advanced search mode",
 };
 
 function setMode(mode) {
@@ -56,13 +52,12 @@ function setMode(mode) {
     button.classList.toggle("is-active", active);
     button.setAttribute("aria-pressed", String(active));
   });
-  modeDescription.textContent = modeCopy[mode].description;
   if (!liveActive && !liveStarting) {
-    composerHint.textContent = modeCopy[mode].hint;
+    composerHint.textContent = modeLabels[mode];
   }
   questionElement.placeholder = mode === "basic"
-    ? "Ask about video titles, descriptions, tags, or channels..."
-    : "Ask about a video topic or something said in the transcripts...";
+    ? "Search videos..."
+    : "Search transcripts...";
 }
 
 function scrollToBottom() {
@@ -70,8 +65,19 @@ function scrollToBottom() {
   window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
 }
 
+function bindSourceCitations(copy, sources) {
+  copy.querySelectorAll('a[href^="#source-"]').forEach((citation) => {
+    citation.classList.add("citation-link");
+    citation.addEventListener("click", (event) => {
+      event.preventDefault();
+      const ref = citation.getAttribute("href").slice("#source-".length);
+      const source = sources.find((item) => item.ref === ref);
+      if (source) openSource(source);
+    });
+  });
+}
+
 function addMessage(role, text, sources = [], answerHtml = "", responseTimeMs = null) {
-  welcomeElement.hidden = true;
   const row = document.createElement("article");
   row.className = `chat-message ${role}`;
 
@@ -101,25 +107,19 @@ function addMessage(role, text, sources = [], answerHtml = "", responseTimeMs = 
     avatar.textContent = "Y";
     row.append(content, avatar);
   } else {
-    const copy = document.createElement("div");
-    copy.className = "message-copy";
-    if (role === "error") copy.classList.add("error-message");
-    if (role === "assistant" && answerHtml) {
-      // The server sanitizes this Markdown HTML with Bleach before returning it.
-      copy.innerHTML = answerHtml;
-    } else {
-      copy.textContent = text;
+    if (role !== "assistant" || text || answerHtml) {
+      const copy = document.createElement("div");
+      copy.className = "message-copy";
+      if (role === "error") copy.classList.add("error-message");
+      if (role === "assistant" && answerHtml) {
+        // The server sanitizes this Markdown HTML with Bleach before returning it.
+        copy.innerHTML = answerHtml;
+      } else {
+        copy.textContent = text;
+      }
+      content.append(copy);
+      bindSourceCitations(copy, sources);
     }
-    content.append(copy);
-    copy.querySelectorAll('a[href^="#source-"]').forEach((citation) => {
-      citation.classList.add("citation-link");
-      citation.addEventListener("click", (event) => {
-        event.preventDefault();
-        const ref = citation.getAttribute("href").slice("#source-".length);
-        const source = sources.find((item) => item.ref === ref);
-        if (source) openSource(source);
-      });
-    });
     if (role === "assistant" && Number.isFinite(responseTimeMs)) {
       const responseTime = document.createElement("div");
       responseTime.className = "response-time";
@@ -137,7 +137,6 @@ function addMessage(role, text, sources = [], answerHtml = "", responseTimeMs = 
 function startLiveResponse() {
   if (liveResponseElement) return liveResponseElement;
 
-  welcomeElement.hidden = true;
   const row = document.createElement("article");
   row.className = "chat-message assistant live-response";
   const avatar = document.createElement("div");
@@ -164,7 +163,6 @@ function startLiveResponse() {
 function startLiveUserTranscript() {
   if (liveInputElement) return liveInputElement;
 
-  welcomeElement.hidden = true;
   const row = document.createElement("article");
   row.className = "chat-message user live-user-transcript";
   const content = document.createElement("div");
@@ -249,7 +247,6 @@ function finalizeLiveResponse() {
 
 function showLiveResearchStatus() {
   if (liveResearchElement) return;
-  welcomeElement.hidden = true;
   const row = document.createElement("article");
   row.className = "chat-message assistant live-research";
   const avatar = document.createElement("div");
@@ -280,33 +277,92 @@ function hideLiveResearchStatus() {
 
 function renderSources(sources) {
   const list = document.createElement("div");
-  list.className = "sources";
+  list.className = "search-results-list";
+  const header = document.createElement("div");
+  header.className = "search-results-header";
   const heading = document.createElement("div");
-  heading.className = "sources-heading";
-  heading.textContent = "CITATIONS";
-  list.append(heading);
+  heading.className = "search-results-heading";
+  heading.textContent = `${sources.length} ${sources.length === 1 ? "result" : "results"}`;
+  header.append(heading);
+  if (sources.length) {
+    const suggestionButton = document.createElement("button");
+    suggestionButton.className = "suggestion-button";
+    suggestionButton.type = "button";
+    const icon = document.createElement("span");
+    icon.className = "suggestion-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = "✦";
+    suggestionButton.append(icon, document.createTextNode("AI Suggestion"));
+    suggestionButton.addEventListener("click", () => suggestSource(suggestionButton));
+    header.append(suggestionButton);
+  }
+  list.append(header);
 
-  sources.forEach((source) => {
-    const item = document.createElement("button");
-    item.className = "source-item";
-    item.type = "button";
-    item.setAttribute("aria-label", `Open source ${source.ref}: ${source.title}`);
-    const ref = document.createElement("span");
-    ref.className = "source-ref";
-    ref.textContent = `[${source.ref}]`;
-    const title = document.createElement("span");
-    title.className = "source-item-title";
-    title.textContent = source.title || "Video source";
-    const arrow = document.createElement("span");
-    arrow.setAttribute("aria-hidden", "true");
-    arrow.textContent = "↗";
-    item.append(ref, title, arrow);
-    item.addEventListener("click", () => openSource(source));
+  sources.forEach((source, index) => {
+    const item = document.createElement("article");
+    item.className = "search-result";
+    const title = createSourceTitle(source);
+    const number = document.createElement("span");
+    number.className = "search-result-number";
+    number.textContent = `${index + 1}.`;
+    const score = Number(source.score);
+    const relevance = document.createElement("span");
+    relevance.className = "search-result-score";
+    relevance.textContent = `Relevance ${Number.isFinite(score) ? score.toFixed(4) : "n/a"}`;
+    item.append(number, title, relevance);
     list.append(item);
   });
+
+  if (!sources.length) {
+    const empty = document.createElement("p");
+    empty.className = "search-empty";
+    empty.textContent = "No results found.";
+    list.append(empty);
+  }
+
   return list;
 }
 
+function createSourceTitle(source, className = "search-result-title") {
+  let sourceUrl = null;
+  if (source.url) {
+    try {
+      const url = new URL(source.url);
+      if (url.protocol === "https:" || url.protocol === "http:") {
+        sourceUrl = url;
+      }
+    } catch {
+      sourceUrl = null;
+    }
+  }
+
+  const title = document.createElement(sourceUrl ? "a" : "button");
+  title.className = className;
+  if (sourceUrl) {
+    title.href = sourceUrl.href;
+    title.target = "_blank";
+    title.rel = "noopener noreferrer";
+  } else {
+    title.type = "button";
+    title.addEventListener("click", () => openSource(source));
+  }
+  title.textContent = source.title || "Video source";
+  return title;
+}
+
+function renderSearchResults(sources) {
+  messagesElement.append(renderSources(sources));
+  clearResultsButton.hidden = false;
+}
+
+function showSearchError(message) {
+  const error = document.createElement("p");
+  error.className = "search-error";
+  error.setAttribute("role", "alert");
+  error.textContent = message;
+  messagesElement.append(error);
+  clearResultsButton.hidden = false;
+}
 function openSource(source) {
   sourceTrigger = document.activeElement;
   sourceReference.textContent = `[${source.ref}]`;
@@ -339,25 +395,16 @@ function closeSource() {
 }
 
 function showTyping() {
-  const row = document.createElement("article");
-  row.className = "chat-message assistant";
-  row.id = "typing-indicator";
-  const avatar = document.createElement("div");
-  avatar.className = "message-avatar";
-  avatar.textContent = "Y";
-  avatar.setAttribute("aria-hidden", "true");
-  const content = document.createElement("div");
-  content.className = "message-content";
-  const label = document.createElement("div");
-  label.className = "message-label";
-  label.textContent = "Searching the knowledge base";
   const indicator = document.createElement("div");
-  indicator.className = "message-bubble typing";
-  indicator.setAttribute("aria-label", "Assistant is thinking");
-  for (let i = 0; i < 3; i += 1) indicator.append(document.createElement("span"));
-  content.append(label, indicator);
-  row.append(avatar, content);
-  messagesElement.append(row);
+  indicator.className = "search-loading";
+  indicator.id = "typing-indicator";
+  indicator.setAttribute("role", "status");
+  indicator.setAttribute("aria-live", "polite");
+  const spinner = document.createElement("span");
+  spinner.className = "search-spinner";
+  spinner.setAttribute("aria-hidden", "true");
+  indicator.append(spinner, document.createTextNode("Searching..."));
+  messagesElement.append(indicator);
   scrollToBottom();
 }
 
@@ -369,12 +416,12 @@ async function sendMessage(text) {
   const message = text.trim();
   if (!message || busy) return;
 
-  const history = conversation.slice(-8);
-  const requestStartedAt = performance.now();
-  conversation.push({ role: "user", content: message });
-  addMessage("user", message);
-  questionElement.value = "";
-  questionElement.style.height = "auto";
+  lastSearchQuery = message;
+  lastSearchMode = currentMode;
+  messagesElement.replaceChildren();
+  clearResultsButton.hidden = true;
+  conversation.length = 0;
+  const history = [];
   setBusy(true);
   showTyping();
 
@@ -387,22 +434,85 @@ async function sendMessage(text) {
     const payload = await response.json();
     if (!response.ok) throw new Error(payload.error || "The request failed.");
     removeTyping();
-    const responseTimeMs = performance.now() - requestStartedAt;
-    addMessage(
-      "assistant",
-      payload.answer,
-      payload.sources || [],
-      payload.answer_html || "",
-      responseTimeMs,
-    );
-    conversation.push({ role: "assistant", content: payload.answer });
+    renderSearchResults(payload.sources || []);
   } catch (error) {
     removeTyping();
-    addMessage("error", error instanceof Error ? error.message : "Something went wrong.");
-    conversation.pop();
+    showSearchError(error instanceof Error ? error.message : "Something went wrong.");
   } finally {
     setBusy(false);
     questionElement.focus();
+  }
+}
+
+async function suggestSource(button) {
+  if (busy || !lastSearchQuery) return;
+
+  const resultsList = button.closest(".search-results-list");
+  if (!resultsList) return;
+
+  resultsList.querySelector(".ai-suggestion")?.remove();
+  resultsList.querySelector(".suggestion-error")?.remove();
+  const suggestion = document.createElement("section");
+  suggestion.className = "ai-suggestion";
+  suggestion.setAttribute("aria-live", "polite");
+  const loading = document.createElement("div");
+  loading.className = "suggestion-loading";
+  const spinner = document.createElement("span");
+  spinner.className = "search-spinner";
+  spinner.setAttribute("aria-hidden", "true");
+  loading.append(spinner, document.createTextNode("Choosing the best source..."));
+  suggestion.append(loading);
+  const firstResult = resultsList.querySelector(".search-result");
+  resultsList.insertBefore(suggestion, firstResult);
+
+  suggesting = true;
+  setBusy(true);
+  button.disabled = true;
+  button.lastChild.textContent = "Finding suggestion...";
+
+  try {
+    const response = await fetch("/api/suggest", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ query: lastSearchQuery, mode: lastSearchMode }),
+    });
+    const payload = await response.json();
+    if (!response.ok) throw new Error(payload.error || "The AI suggestion failed.");
+
+    suggestion.replaceChildren();
+    const heading = document.createElement("h2");
+    const icon = document.createElement("span");
+    icon.className = "suggestion-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = "✦";
+    heading.append(icon, document.createTextNode("AI Suggestion"));
+    const context = document.createElement("p");
+    const reviewedCount = Number.isInteger(payload.reviewed_count)
+      ? payload.reviewed_count
+      : 0;
+    context.className = "suggestion-context";
+    context.textContent = `Best place to start · chosen from ${reviewedCount} ${reviewedCount === 1 ? "source" : "sources"}`;
+    const sourceTitle = createSourceTitle(payload.source, "suggestion-source-title");
+    const reason = document.createElement("p");
+    reason.className = "suggestion-reason";
+    reason.textContent = payload.reason || "";
+    suggestion.append(heading, context, sourceTitle, reason);
+  } catch (error) {
+    suggestion.remove();
+    const errorElement = document.createElement("p");
+    errorElement.className = "suggestion-error";
+    errorElement.setAttribute("role", "alert");
+    errorElement.textContent = error instanceof Error
+      ? error.message
+      : "The AI suggestion failed.";
+    resultsList.insertBefore(errorElement, firstResult);
+  } finally {
+    suggesting = false;
+    setBusy(false);
+    if (button.isConnected) {
+      button.disabled = false;
+      button.lastChild.textContent = "AI Suggestion";
+    }
   }
 }
 
@@ -413,9 +523,11 @@ function setBusy(value) {
   document.querySelectorAll(".mode-button").forEach((button) => {
     button.disabled = value || liveActive || liveStarting;
   });
-  document.getElementById("clear-chat").disabled = value || liveActive || liveStarting;
+  clearResultsButton.disabled = value || liveActive || liveStarting;
   voiceButton.disabled = value || liveStarting;
-  sendButton.querySelector("span").textContent = value ? "Searching" : "Send";
+  sendButton.querySelector("span").textContent = suggesting
+    ? "Suggesting"
+    : value ? "Searching" : "Search";
 }
 
 function setVoiceStatus(text) {
@@ -700,7 +812,7 @@ function stopLiveVoice(closeSocket = true) {
   liveStarting = false;
   cleanupLiveSession();
   setVoiceActive(false);
-  setVoiceStatus(modeCopy[currentMode].hint);
+  setVoiceStatus(modeLabels[currentMode]);
 }
 
 async function startLiveVoice() {
@@ -807,32 +919,17 @@ formElement.addEventListener("submit", (event) => {
   sendMessage(questionElement.value);
 });
 
-questionElement.addEventListener("input", () => {
-  questionElement.style.height = "auto";
-  questionElement.style.height = `${Math.min(questionElement.scrollHeight, 150)}px`;
-});
-
-questionElement.addEventListener("keydown", (event) => {
-  if (event.key === "Enter" && !event.shiftKey) {
-    event.preventDefault();
-    formElement.requestSubmit();
-  }
-});
-
 document.querySelectorAll(".mode-button").forEach((button) => {
   button.addEventListener("click", () => setMode(button.dataset.mode));
 });
 
-document.querySelectorAll(".suggestion").forEach((button) => {
-  button.addEventListener("click", () => sendMessage(button.dataset.prompt));
-});
-
 voiceButton.addEventListener("click", startLiveVoice);
 
-document.getElementById("clear-chat").addEventListener("click", () => {
+clearResultsButton.addEventListener("click", () => {
   conversation.length = 0;
-  messagesElement.replaceChildren(welcomeElement);
-  welcomeElement.hidden = false;
+  messagesElement.replaceChildren();
+  clearResultsButton.hidden = true;
+  questionElement.value = "";
   questionElement.focus();
 });
 

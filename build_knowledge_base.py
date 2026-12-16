@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_CHUNKS = ROOT / "kb_output" / "chunks.jsonl"
 DEFAULT_METADATA_DIR = ROOT / "data" / "raw" / "metadata"
 DEFAULT_STORAGE = ROOT / "kb_output" / "qdrant_storage"
+RELEVANCE_SCORE_RATIO = 0.04
 MODEL_NAME = "intfloat/multilingual-e5-small"
 MODEL_ALLOW_PATTERNS = [
     "config.json",
@@ -309,6 +310,19 @@ def ensure_collection(client: QdrantClient, name: str, reset: bool) -> None:
     client.create_collection(name, **_collection_config())
 
 
+def ensure_metadata_search_indexes(client: QdrantClient) -> None:
+    for field_name in ("title", "description"):
+        client.create_payload_index(
+            collection_name=METADATA_COLLECTION,
+            field_name=field_name,
+            field_schema=models.TextIndexParams(
+                type=models.TextIndexType.TEXT,
+                scoring=True,
+            ),
+            wait=True,
+        )
+
+
 def ensure_payload_indexes(client: QdrantClient) -> None:
     for collection in (METADATA_COLLECTION, TRANSCRIPT_COLLECTION):
         client.create_payload_index(
@@ -320,6 +334,7 @@ def ensure_payload_indexes(client: QdrantClient) -> None:
             ),
             wait=True,
         )
+    ensure_metadata_search_indexes(client)
 
 
 def _batched(items: list[Any], size: int) -> Iterator[list[Any]]:
@@ -457,10 +472,17 @@ def search_collection(
     encoder: E5Encoder,
     collection: str,
     query: str,
-    limit: int,
+    limit: int | None,
     language: str | None = None,
+    text_field: str = "search_text",
+    dense_query: bool = True,
+    apply_relevance_threshold: bool = True,
 ) -> list[dict[str, Any]]:
-    dense = _query_vector(encoder, query)
+    fetch_all = limit is None
+    if limit is None:
+        limit = client.count(collection_name=collection, exact=True).count
+        if limit == 0:
+            return []
     query_filter = None
     if language and collection == TRANSCRIPT_COLLECTION:
         query_filter = models.Filter(
@@ -471,20 +493,25 @@ def search_collection(
                 )
             ]
         )
-    prefetch = [
-        models.Prefetch(
-            query=dense,
-            using="dense",
-            limit=max(limit * 3, 10),
-            filter=query_filter,
-        ),
+    prefetch_limit = limit if fetch_all else max(limit * 3, 10)
+    prefetch = []
+    if dense_query:
+        prefetch.append(
+            models.Prefetch(
+                query=_query_vector(encoder, query),
+                using="dense",
+                limit=prefetch_limit,
+                filter=query_filter,
+            )
+        )
+    prefetch.append(
         models.Prefetch(
             query=models.TextQuery(text=query),
-            using="search_text",
-            limit=max(limit * 3, 10),
+            using=text_field,
+            limit=prefetch_limit,
             filter=query_filter,
-        ),
-    ]
+        )
+    )
     response = client.query_points(
         collection_name=collection,
         prefetch=prefetch,
@@ -493,9 +520,18 @@ def search_collection(
         limit=limit,
         with_payload=True,
     )
-    return [
+    results = [
         {"score": point.score, **(point.payload or {})}
         for point in response.points
+    ]
+    if not fetch_all or not results or not apply_relevance_threshold:
+        return results
+
+    relevance_threshold = results[0]["score"] * RELEVANCE_SCORE_RATIO
+    return [
+        result
+        for result in results
+        if result["score"] >= relevance_threshold
     ]
 
 

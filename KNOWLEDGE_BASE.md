@@ -42,19 +42,24 @@ recompute embeddings for the source records.
 .\venv\Scripts\python.exe build_knowledge_base.py search-advanced "impact of interest rates on debt funds" --language en
 ```
 
-Basic mode queries only `youtube_video_metadata`. Advanced mode searches
-`youtube_transcript_chunks` and the metadata collection. Both combine E5 dense
-vectors with Qdrant's BM25 full-text scoring over the `search_text` payload
-using reciprocal-rank fusion; advanced mode can filter transcript results by
-language.
+Basic chat searches titles and descriptions with semantic and BM25 retrieval,
+then reranks by metadata-term coverage and phrase match. BM25 searches the
+title and description fields separately; semantic search uses the stored
+metadata vectors. Advanced chat searches transcripts with hybrid dense/BM25
+retrieval and uses the same title-and-description search for metadata. The CLI
+search commands use hybrid dense/BM25 retrieval over `search_text`. Advanced
+chat can filter transcript results by language.
 
 ## Qdrant schema
 
-Both collections use a named vector and a full-text payload index:
+Both collections use a named vector and a full-text `search_text` payload
+index. Metadata also has full-text indexes on `title` and `description`,
+created or refreshed when the chat opens the existing Qdrant store:
 
 - `dense`: 384 dimensions, cosine distance.
-- `search_text`: Qdrant BM25 index over the prepared metadata or transcript
-  text; this is lexical scoring, not a second embedding.
+- `search_text`: Qdrant BM25 index over prepared metadata or transcript text.
+- `title` and `description`: Qdrant BM25 indexes used with stored metadata
+  vectors for basic chat and metadata results in advanced chat.
 
 Metadata points contain one record per video with title, description, tags,
 channel, publication date, statistics, and YouTube URL. Transcript points
@@ -78,12 +83,15 @@ GEMINI_LIVE_MODEL=gemini-4-live
 .\venv\Scripts\python.exe chat_app.py
 ```
 
-Open `http://127.0.0.1:5000`. The chat keeps conversation history in the
-browser, retrieves fresh sources for each question, and displays citations
-with YouTube links. Answers support Markdown formatting. Click a citation or
-compact source title to open its details in the off-canvas panel. Each answer
-shows the end-to-end response time beneath it. Basic mode only queries video
-metadata; Advanced mode queries transcript chunks and metadata.
+Open `http://127.0.0.1:5000`. Text chat retrieves and displays all sources for
+each question without generating an LLM answer. Click a source title to open
+its details in the off-canvas panel. Basic mode only queries video metadata;
+Advanced mode queries transcript chunks and metadata. Chat ranks every fetched
+candidate and returns only sources with a score greater than `0.088`.
+Each source displays its raw search score; higher scores rank earlier. Scores
+are ranking values, not calibrated confidence percentages, and metadata and
+transcript scores use different ranking calculations.
+Gemini Live voice remains available separately.
 
 The voice button starts a Gemini Live conversation through a persistent Flask
 WebSocket connection. The server keeps the API key private and forwards audio

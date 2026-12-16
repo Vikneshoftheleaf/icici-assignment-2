@@ -1,13 +1,16 @@
+import math
 import tempfile
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
 from uuid import UUID
+from unittest.mock import patch
 
 import torch
 from build_knowledge_base import (
     E5Encoder,
     METADATA_COLLECTION,
+    RELEVANCE_SCORE_RATIO,
     TRANSCRIPT_COLLECTION,
     VECTOR_SIZE,
     _point_vector,
@@ -195,6 +198,166 @@ class KnowledgeBasePreparationTests(unittest.TestCase):
                 client.close()
 
         self.assertEqual([result["chunk_id"] for result in results], ["chunk-hi"])
+
+    def test_title_only_search_ignores_matching_descriptions(self):
+        class NoEncoder:
+            def encode(self, texts, input_type, batch_size):
+                raise AssertionError("Title-only search must not use description vectors")
+
+        with tempfile.TemporaryDirectory() as directory:
+            client = QdrantClient(path=directory)
+            try:
+                ensure_collection(client, METADATA_COLLECTION, reset=False)
+                ensure_collection(client, TRANSCRIPT_COLLECTION, reset=False)
+                client.upsert(
+                    METADATA_COLLECTION,
+                    points=[
+                        models.PointStruct(
+                            id=1,
+                            vector=_point_vector([1.0] + [0.0] * (VECTOR_SIZE - 1)),
+                            payload={
+                                "video_id": "matching-title-1",
+                                "title": "Flexi Cap Funds Explained",
+                                "search_text": "Title: Flexi Cap Funds Explained",
+                            },
+                        ),
+                        models.PointStruct(
+                            id=2,
+                            vector=_point_vector([1.0] + [0.0] * (VECTOR_SIZE - 1)),
+                            payload={
+                                "video_id": "description-only",
+                                "title": "Retirement Saving Strategies",
+                                "search_text": (
+                                    "Title: Retirement Saving Strategies "
+                                    "Description: Flexi cap funds explained"
+                                ),
+                            },
+                        ),
+                        models.PointStruct(
+                            id=3,
+                            vector=_point_vector([1.0] + [0.0] * (VECTOR_SIZE - 1)),
+                            payload={
+                                "video_id": "matching-title-2",
+                                "title": "Flexi Cap Funds for Beginners",
+                                "search_text": "Title: Flexi Cap Funds for Beginners",
+                            },
+                        ),
+                    ],
+                    wait=True,
+                )
+                ensure_payload_indexes(client)
+
+                results = search_collection(
+                    client,
+                    NoEncoder(),
+                    METADATA_COLLECTION,
+                    "flexi cap funds",
+                    limit=None,
+                    text_field="title",
+                    dense_query=False,
+                )
+            finally:
+                client.close()
+
+        self.assertEqual(
+            {result["video_id"] for result in results},
+            {"matching-title-1", "matching-title-2"},
+        )
+
+    def test_search_without_limit_returns_every_point(self):
+        class FakeEncoder:
+            def encode(self, texts, input_type, batch_size):
+                return [[1.0] + [0.0] * (VECTOR_SIZE - 1) for _ in texts]
+
+        with tempfile.TemporaryDirectory() as directory:
+            client = QdrantClient(path=directory)
+            try:
+                ensure_collection(client, METADATA_COLLECTION, reset=False)
+                ensure_collection(client, TRANSCRIPT_COLLECTION, reset=False)
+                ensure_payload_indexes(client)
+                client.upsert(
+                    METADATA_COLLECTION,
+                    points=[
+                        models.PointStruct(
+                            id=index + 1,
+                            vector=_point_vector([1.0] + [0.0] * (VECTOR_SIZE - 1)),
+                            payload={
+                                "video_id": f"video-{index}",
+                                "search_text": "flexi cap fund",
+                            },
+                        )
+                        for index in range(8)
+                    ],
+                    wait=True,
+                )
+
+                results = search_collection(
+                    client,
+                    FakeEncoder(),
+                    METADATA_COLLECTION,
+                    "flexi cap funds",
+                    limit=None,
+                )
+            finally:
+                client.close()
+
+        self.assertEqual(len(results), 8)
+
+    def test_search_without_limit_filters_low_relevance_tail(self):
+        class FakeEncoder:
+            def encode(self, texts, input_type, batch_size):
+                return [[1.0] + [0.0] * (VECTOR_SIZE - 1) for _ in texts]
+
+        with tempfile.TemporaryDirectory() as directory:
+            client = QdrantClient(path=directory)
+            try:
+                ensure_collection(client, METADATA_COLLECTION, reset=False)
+                ensure_collection(client, TRANSCRIPT_COLLECTION, reset=False)
+                ensure_payload_indexes(client)
+                points = []
+                for index in range(100):
+                    cosine = 1.0 - index / 200
+                    dense = [
+                        cosine,
+                        math.sqrt(1.0 - cosine * cosine),
+                        *([0.0] * (VECTOR_SIZE - 2)),
+                    ]
+                    points.append(
+                        models.PointStruct(
+                            id=index + 1,
+                            vector=_point_vector(dense),
+                            payload={"search_text": "flexi cap funds"},
+                        )
+                    )
+                client.upsert(METADATA_COLLECTION, points=points, wait=True)
+
+                with patch("build_knowledge_base.RELEVANCE_SCORE_RATIO", 0.05):
+                    previous_results = search_collection(
+                        client,
+                        FakeEncoder(),
+                        METADATA_COLLECTION,
+                        "flexi cap funds",
+                        limit=None,
+                    )
+                results = search_collection(
+                    client,
+                    FakeEncoder(),
+                    METADATA_COLLECTION,
+                    "flexi cap funds",
+                    limit=None,
+                )
+            finally:
+                client.close()
+
+        self.assertGreater(len(results), 0)
+        self.assertLess(len(results), 100)
+        self.assertGreater(len(results), len(previous_results))
+        self.assertTrue(
+            all(
+                result["score"] >= results[0]["score"] * RELEVANCE_SCORE_RATIO
+                for result in results
+            )
+        )
 
 
 if __name__ == "__main__":

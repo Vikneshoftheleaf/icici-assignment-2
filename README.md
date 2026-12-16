@@ -2,13 +2,14 @@
 
 YT RAG is a local YouTube research assistant. It retrieves relevant video
 metadata and timestamped transcript chunks from a persistent Qdrant index,
-then uses Google Gemini to answer questions and link answers back to YouTube.
+then displays the retrieved sources with links back to YouTube. Text chat
+currently returns sources only; Gemini-powered voice is still available.
 
 The app supports:
 
-- Basic search over video titles, descriptions, tags, channels, and statistics.
+- Basic search over video titles only.
 - Advanced hybrid search over transcripts and metadata.
-- Markdown answers with timestamped source citations.
+- Complete source lists with timestamped YouTube links.
 - A browser voice conversation powered by Gemini Live on local/Persistent
   deployments.
 - A serverless deployment to Vercel using an ONNX embedding model and a read-only
@@ -25,7 +26,7 @@ YouTube channel
   -> embed with multilingual-e5-small
   -> store dense and BM25 data in Qdrant
   -> Flask app or Vercel function
-  -> Gemini answer + YouTube citations
+  -> all retrieved sources displayed with YouTube links
 ```
 
 Local serving uses PyTorch and `intfloat/multilingual-e5-small`.
@@ -90,8 +91,8 @@ CHANNEL_HANDLE=replace_with_the_channel_handle
 SERPAPI_API_KEY=replace_with_your_serpapi_api_key
 ```
 
-`GEMINI_API_KEY` is required to answer chat questions. `YOUTUBE_API_KEY` and
-`CHANNEL_HANDLE` are only needed to collect a new channel library.
+`GEMINI_API_KEY` is required for source summaries and Gemini Live voice.
+`YOUTUBE_API_KEY` and `CHANNEL_HANDLE` are only needed to collect a new channel library.
 `SERPAPI_API_KEY` is only needed to fetch transcripts. `GOOGLE_API_KEY` is also
 accepted as a fallback for Gemini.
 
@@ -194,8 +195,9 @@ python chat_app.py
 
 Open <http://127.0.0.1:5000>.
 
-- **Basic** searches video metadata.
+- **Basic** searches video titles only.
 - **Advanced** searches transcripts and metadata.
+- **AI Suggestion** chooses the best place to start from up to 10 sources in the current search.
 - Citations open source details and timestamped YouTube links.
 - Voice mode uses a persistent WebSocket server and is available locally.
 
