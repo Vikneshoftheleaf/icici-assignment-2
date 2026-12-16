@@ -36,6 +36,18 @@ class ChatAppTests(unittest.TestCase):
         self.assertIn(b"chat-form", script.data)
         self.assertIn(b'voiceButton.addEventListener("click", startLiveVoice)', script.data)
         self.assertIn(b"setVoiceStatus(\"Listening...\")", script.data)
+        self.assertIn(b'hasOwnProperty.call(message, "setupComplete")', script.data)
+        self.assertIn(b"event.data instanceof Blob", script.data)
+        self.assertIn(b"appendLiveText(content.outputTranscription.text)", script.data)
+        self.assertIn(b"showLiveResearchStatus()", script.data)
+        self.assertIn(b'scheduling: "INTERRUPT"', script.data)
+        self.assertIn(b"updateLiveUserTranscript(content.interimInputTranscription.text, true)", script.data)
+        self.assertIn(b"updateLiveUserTranscript(content.inputTranscription.text)", script.data)
+        self.assertIn(b"sendLiveConversationHistory()", script.data)
+        self.assertIn(b'turnComplete: false', script.data)
+        self.assertIn(b"if (content.interrupted)", script.data)
+        self.assertIn(b"finalizeLiveResponse();", script.data)
+        self.assertNotIn(b"cursor-blink", stylesheet.data)
         self.assertIn(b"if (liveActive || liveStarting)", script.data)
         self.assertIn(b"stopLiveVoice()", script.data)
         stylesheet.close()
@@ -191,30 +203,30 @@ class ChatAppTests(unittest.TestCase):
             chat_app.MAX_OUTPUT_TOKENS,
         )
 
-    def test_live_token_is_constrained_to_the_live_model_and_tool(self):
-        token = Mock(name="auth_tokens/live-token")
-        token.name = "auth_tokens/live-token"
-        client = Mock()
-        client.auth_tokens.create.return_value = token
+    def test_live_upstream_url_uses_the_private_api_key(self):
+        with patch.dict(
+            os.environ,
+            {"GEMINI_API_KEY": "private-test-key", "GOOGLE_API_KEY": ""},
+        ):
+            url = chat_app._live_upstream_url()
 
-        with patch.object(chat_app, "get_live_client", return_value=client):
-            response = self.client.get("/api/live/token")
+        self.assertIn("BidiGenerateContent", url)
+        self.assertIn("key=private-test-key", url)
+        self.assertNotIn("access_token", url)
 
-        payload = response.get_json()
-        self.assertEqual(response.status_code, 200)
-        self.assertEqual(payload["token"], "auth_tokens/live-token")
-        self.assertEqual(payload["model"], chat_app.GEMINI_LIVE_MODEL)
+    def test_live_proxy_sends_upstream_bytes_as_utf8_text(self):
+        message = chat_app._live_proxy_message(b'{"setupComplete":{}}')
+
+        self.assertEqual(message, '{"setupComplete":{}}')
+
+    def test_live_tool_allows_the_model_to_speak_during_research(self):
         self.assertEqual(
-            payload["setup"]["tools"][0]["functionDeclarations"][0]["name"],
-            "search_knowledge_base",
+            chat_app.LIVE_TOOL_DECLARATION["behavior"],
+            "NON_BLOCKING",
         )
-        constraints = client.auth_tokens.create.call_args.kwargs["config"][
-            "live_connect_constraints"
-        ]
-        self.assertEqual(constraints["model"], chat_app.GEMINI_LIVE_MODEL)
-        self.assertEqual(
-            constraints["config"]["tools"][0]["functionDeclarations"][0]["name"],
-            "search_knowledge_base",
+        self.assertIn(
+            "I'm working on the research part.",
+            chat_app.LIVE_SYSTEM_INSTRUCTION,
         )
 
     def test_live_tool_returns_cited_knowledge_evidence(self):

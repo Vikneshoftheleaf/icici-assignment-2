@@ -36,6 +36,9 @@ from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from pathlib import Path
 
 import requests
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # ----------------------------- config ---------------------------------------
 VIDEO_IDS_FILE = "data/video_ids.json"
@@ -444,7 +447,7 @@ def main() -> None:
         build_chunks()
         return
 
-    api_key = "paste serp api key here"
+    api_key = os.getenv("SERPAPI_API_KEY", "").strip()
     if not api_key:
         sys.exit("Set the SERPAPI_API_KEY environment variable first.")
 

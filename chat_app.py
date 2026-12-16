@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 import atexit
-import datetime
+import asyncio
+import json
 import logging
 import os
 import re
 import shutil
 import tempfile
-import warnings
 from pathlib import Path
 from threading import Lock, RLock
 from typing import Any
@@ -23,6 +23,7 @@ os.environ.setdefault("MKL_NUM_THREADS", "1")
 from dotenv import load_dotenv
 import bleach
 from flask import Flask, current_app, jsonify, render_template, request, send_from_directory
+from flask_sock import Sock
 from google import genai
 from google.genai.errors import APIError
 from google.genai import types
@@ -114,7 +115,8 @@ the videos or their topics. Use only the returned evidence and do not make up
 facts. Explain unfamiliar terms in simple, everyday English. Keep spoken answers
 medium length, usually 4-7 short sentences. Mention source labels such as [S1]
 when you use evidence. If the tool finds nothing, say that clearly and suggest
-trying different words."""
+trying different words. Immediately before calling a search tool, say in one
+short sentence: I'm working on the research part."""
 
 LIVE_TOOL_DECLARATION = {
     "name": "search_knowledge_base",
@@ -144,7 +146,7 @@ LIVE_TOOL_DECLARATION = {
         },
         "required": ["query", "mode"],
     },
-    "behavior": "BLOCKING",
+    "behavior": "NON_BLOCKING",
 }
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
@@ -152,6 +154,7 @@ LOGGER = logging.getLogger("youtube-chat")
 
 app = Flask(__name__, static_folder=None)
 app.config["MAX_CONTENT_LENGTH"] = 64 * 1024
+sock = Sock(app)
 
 _client_lock = Lock()
 _resource_lock = RLock()
@@ -215,6 +218,74 @@ def _live_setup() -> dict[str, Any]:
         "inputAudioTranscription": {},
         "outputAudioTranscription": {},
     }
+
+
+def _live_upstream_url() -> str:
+    api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
+    if not api_key or not api_key.strip():
+        raise MissingGeminiKeyError(
+            "Set GEMINI_API_KEY in the app environment or local .env file."
+        )
+    from urllib.parse import quote
+
+    return (
+        "wss://generativelanguage.googleapis.com/ws/"
+        "google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent"
+        f"?key={quote(api_key.strip(), safe='')}"
+    )
+
+
+def _live_proxy_message(message: Any) -> str:
+    if isinstance(message, bytes):
+        return message.decode("utf-8")
+    if isinstance(message, str):
+        return message
+    raise TypeError("Gemini Live returned an unsupported message type.")
+
+
+async def _live_proxy(client_socket: Any) -> None:
+    import websockets
+    from simple_websocket.errors import ConnectionClosed
+
+    async with websockets.connect(
+        _live_upstream_url(),
+        open_timeout=15,
+        close_timeout=5,
+    ) as upstream:
+        async def forward_to_upstream() -> None:
+            while True:
+                try:
+                    message = await asyncio.to_thread(client_socket.receive)
+                except ConnectionClosed:
+                    return
+                if message is None:
+                    return
+                await upstream.send(message)
+
+        async def forward_to_client() -> None:
+            async for message in upstream:
+                await asyncio.to_thread(
+                    client_socket.send,
+                    _live_proxy_message(message),
+                )
+
+        tasks = [
+            asyncio.create_task(forward_to_upstream()),
+            asyncio.create_task(forward_to_client()),
+        ]
+        done, pending = await asyncio.wait(
+            tasks,
+            return_when=asyncio.FIRST_COMPLETED,
+        )
+        for task in pending:
+            task.cancel()
+        await asyncio.gather(*pending, return_exceptions=True)
+        for task in done:
+            task.result()
+
+
+def _run_live_proxy(client_socket: Any) -> None:
+    asyncio.run(_live_proxy(client_socket))
 
 
 def _runtime_storage_path() -> Path:
@@ -598,43 +669,38 @@ def chat_script():
     return send_from_directory(PUBLIC_DIR, "chat.js")
 
 
-@app.get("/api/live/token")
-def live_token():
-    try:
-        now = datetime.datetime.now(tz=datetime.timezone.utc)
-        with warnings.catch_warnings():
-            warnings.filterwarnings(
-                "ignore",
-                message="The SDK's token creation implementation is experimental.*",
-                category=Warning,
-            )
-            token = get_live_client().auth_tokens.create(
-                config={
-                    "uses": 1,
-                    "expire_time": now + datetime.timedelta(minutes=30),
-                    "new_session_expire_time": now + datetime.timedelta(minutes=1),
-                    "live_connect_constraints": {
-                        "model": GEMINI_LIVE_MODEL,
-                        "config": _live_setup(),
-                    },
+@sock.route("/ws/live")
+def live_proxy(client_socket: Any) -> None:
+    if os.getenv("VERCEL") == "1":
+        client_socket.send(
+            json.dumps(
+                {
+                    "error": {
+                        "message": (
+                            "Gemini Live requires a persistent server and is not "
+                            "available on this serverless deployment."
+                        )
+                    }
                 }
             )
-    except MissingGeminiKeyError as exc:
-        return jsonify(error=str(exc)), 503
-    except APIError as exc:
-        current_app.logger.warning("Gemini Live token request failed: %s", exc)
-        return jsonify(error="Gemini Live is unavailable right now."), 502
-    except (OSError, RuntimeError, ValueError) as exc:
-        current_app.logger.exception("Gemini Live token request failed")
-        return jsonify(error=f"Could not start Gemini Live: {exc}"), 503
+        )
+        return
 
-    if not token.name:
-        return jsonify(error="Gemini Live did not return a session token."), 502
-    return jsonify(
-        token=token.name,
-        model=GEMINI_LIVE_MODEL,
-        setup=_live_setup(),
-    )
+    try:
+        _run_live_proxy(client_socket)
+    except MissingGeminiKeyError as exc:
+        client_socket.send(json.dumps({"error": {"message": str(exc)}}))
+    except (OSError, RuntimeError, ValueError) as exc:
+        current_app.logger.exception("Gemini Live proxy failed")
+        client_socket.send(
+            json.dumps(
+                {
+                    "error": {
+                        "message": "Gemini Live could not connect. Please try again."
+                    }
+                }
+            )
+        )
 
 
 @app.post("/api/live/tool")

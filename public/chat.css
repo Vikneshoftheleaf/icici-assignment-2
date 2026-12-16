@@ -108,6 +108,10 @@ button { cursor: pointer; }
 .message-copy a:hover { text-decoration: underline; }
 .message-copy a.citation-link { cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
 .message-copy.error-message { color: #a23d3d; white-space: pre-wrap; }
+.live-response-copy { min-height: 1.75em; }
+.live-user-copy { min-height: 1.65em; }
+.live-research-status { display: inline-flex; align-items: center; gap: 8px; color: #315c5a; background: #edf7f4; }
+.live-research-status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #087c72; animation: pulse 1s infinite ease-in-out; }
 .response-time { margin-top: 9px; color: #9aa4b4; font-size: 10px; }
 
 .sources { display: grid; gap: 7px; margin-top: 12px; }

@@ -32,6 +32,11 @@ let livePlaybackTime = 0;
 const livePlaybackSources = new Set();
 let liveOutputText = "";
 let liveSources = [];
+let liveResponseElement = null;
+let liveResearchElement = null;
+let liveInputElement = null;
+let liveInputText = "";
+let liveInputInterimText = "";
 
 const modeCopy = {
   basic: {
@@ -127,6 +132,150 @@ function addMessage(role, text, sources = [], answerHtml = "", responseTimeMs = 
 
   messagesElement.append(row);
   scrollToBottom();
+}
+
+function startLiveResponse() {
+  if (liveResponseElement) return liveResponseElement;
+
+  welcomeElement.hidden = true;
+  const row = document.createElement("article");
+  row.className = "chat-message assistant live-response";
+  const avatar = document.createElement("div");
+  avatar.className = "message-avatar";
+  avatar.setAttribute("aria-hidden", "true");
+  avatar.textContent = "Y";
+
+  const content = document.createElement("div");
+  content.className = "message-content";
+  const label = document.createElement("div");
+  label.className = "message-label";
+  label.textContent = "YT Assistant";
+  const copy = document.createElement("div");
+  copy.className = "message-copy live-response-copy";
+  copy.setAttribute("aria-live", "polite");
+  content.append(label, copy);
+  row.append(avatar, content);
+  messagesElement.append(row);
+  liveResponseElement = copy;
+  scrollToBottom();
+  return copy;
+}
+
+function startLiveUserTranscript() {
+  if (liveInputElement) return liveInputElement;
+
+  welcomeElement.hidden = true;
+  const row = document.createElement("article");
+  row.className = "chat-message user live-user-transcript";
+  const content = document.createElement("div");
+  content.className = "message-content";
+  const label = document.createElement("div");
+  label.className = "message-label";
+  label.textContent = "You";
+  const bubble = document.createElement("div");
+  bubble.className = "message-bubble live-user-copy";
+  bubble.setAttribute("aria-live", "polite");
+  content.append(label, bubble);
+  const avatar = document.createElement("div");
+  avatar.className = "message-avatar user-avatar";
+  avatar.setAttribute("aria-hidden", "true");
+  avatar.textContent = "Y";
+  row.append(content, avatar);
+  messagesElement.append(row);
+  liveInputElement = bubble;
+  scrollToBottom();
+  return bubble;
+}
+
+function updateLiveUserTranscript(text, interim = false) {
+  if (!text) return;
+  const bubble = startLiveUserTranscript();
+  if (interim) {
+    liveInputInterimText = text;
+  } else {
+    liveInputText += text;
+    liveInputInterimText = "";
+  }
+  bubble.textContent = liveInputText + liveInputInterimText;
+  scrollToBottom();
+}
+
+function finalizeLiveUserTranscript() {
+  if (!liveInputElement) return;
+  const text = (liveInputText + liveInputInterimText).trim();
+  if (text) conversation.push({ role: "user", content: text });
+  liveInputElement = null;
+  liveInputText = "";
+  liveInputInterimText = "";
+}
+
+function sendLiveConversationHistory() {
+  const history = conversation.slice(-8);
+  if (!history.length) return;
+  sendLiveMessage({
+    clientContent: {
+      turns: history.map((message) => ({
+        role: message.role === "assistant" ? "model" : "user",
+        parts: [{ text: message.content }],
+      })),
+      turnComplete: false,
+    },
+  });
+}
+
+function appendLiveText(text) {
+  if (!text) return;
+  const copy = startLiveResponse();
+  copy.textContent += text;
+  scrollToBottom();
+}
+
+function finalizeLiveResponse() {
+  if (!liveResponseElement) return;
+  const answer = liveResponseElement.textContent.trim();
+  const responseElement = liveResponseElement;
+  const sources = [...liveSources];
+  if (answer) {
+    conversation.push({ role: "assistant", content: answer });
+    if (sources.length) {
+      const sourcesElement = renderSources(sources);
+      responseElement.parentElement.append(sourcesElement);
+    }
+  }
+  liveResponseElement = null;
+  liveOutputText = "";
+  liveSources = [];
+}
+
+function showLiveResearchStatus() {
+  if (liveResearchElement) return;
+  welcomeElement.hidden = true;
+  const row = document.createElement("article");
+  row.className = "chat-message assistant live-research";
+  const avatar = document.createElement("div");
+  avatar.className = "message-avatar";
+  avatar.setAttribute("aria-hidden", "true");
+  avatar.textContent = "Y";
+  const content = document.createElement("div");
+  content.className = "message-content";
+  const label = document.createElement("div");
+  label.className = "message-label";
+  label.textContent = "YT Assistant";
+  const status = document.createElement("div");
+  status.className = "message-bubble live-research-status";
+  status.textContent = "Working on the research part...";
+  status.setAttribute("role", "status");
+  status.setAttribute("aria-live", "polite");
+  content.append(label, status);
+  row.append(avatar, content);
+  messagesElement.append(row);
+  liveResearchElement = row;
+  scrollToBottom();
+}
+
+function hideLiveResearchStatus() {
+  liveResearchElement?.remove();
+  liveResearchElement = null;
 }
 
 function renderSources(sources) {
@@ -383,7 +532,9 @@ async function runLiveToolCall(functionCall) {
 }
 
 async function handleLiveToolCalls(functionCalls) {
+  finalizeLiveUserTranscript();
   setVoiceStatus("Working on the research part...");
+  showLiveResearchStatus();
   try {
     const results = await Promise.all(functionCalls.map(runLiveToolCall));
     results.forEach((payload) => {
@@ -398,11 +549,15 @@ async function handleLiveToolCalls(functionCalls) {
         functionResponses: functionCalls.map((functionCall, index) => ({
           id: functionCall.id,
           name: functionCall.name,
-          response: results[index].result,
+          response: {
+            ...results[index].result,
+            scheduling: "INTERRUPT",
+          },
         })),
       },
     });
     setVoiceStatus("Research complete — speaking...");
+    hideLiveResearchStatus();
   } catch (error) {
     sendLiveMessage({
       toolResponse: {
@@ -412,16 +567,29 @@ async function handleLiveToolCalls(functionCalls) {
           response: {
             found: false,
             error: error instanceof Error ? error.message : "The knowledge search failed.",
+            scheduling: "INTERRUPT",
           },
         })),
       },
     });
     setVoiceStatus("The research could not be completed.");
+    hideLiveResearchStatus();
     addMessage("error", error instanceof Error ? error.message : "The knowledge search failed.");
   }
 }
 
 function handleLiveMessage(message) {
+  if (message.error) {
+    throw new Error(message.error.message || "Gemini Live failed.");
+  }
+
+  if (Object.prototype.hasOwnProperty.call(message, "setupComplete")) {
+    liveStarting = false;
+    sendLiveConversationHistory();
+    setVoiceActive(true);
+    return;
+  }
+
   if (message.serverContent) {
     const content = message.serverContent;
     const parts = content.modelTurn?.parts || [];
@@ -429,21 +597,27 @@ function handleLiveMessage(message) {
       if (part.inlineData?.data) playLiveAudio(part.inlineData.data);
     });
 
+    if (content.interimInputTranscription?.text) {
+      updateLiveUserTranscript(content.interimInputTranscription.text, true);
+    }
+    if (content.inputTranscription?.text) {
+      updateLiveUserTranscript(content.inputTranscription.text);
+    }
     if (content.outputTranscription?.text) {
+      finalizeLiveUserTranscript();
       liveOutputText += content.outputTranscription.text;
+      appendLiveText(content.outputTranscription.text);
     }
     if (content.interrupted) {
       stopLivePlayback();
       liveOutputText = "";
+      finalizeLiveUserTranscript();
+      finalizeLiveResponse();
+      setVoiceStatus("Listening...");
     }
     if (content.turnComplete) {
-      const answer = liveOutputText.trim();
-      if (answer) {
-        addMessage("assistant", answer, liveSources);
-        conversation.push({ role: "assistant", content: answer });
-      }
-      liveOutputText = "";
-      liveSources = [];
+      finalizeLiveUserTranscript();
+      finalizeLiveResponse();
       setVoiceStatus("Listening...");
     }
   }
@@ -510,6 +684,11 @@ function cleanupLiveSession() {
   liveOutputContext = null;
   liveOutputText = "";
   liveSources = [];
+  liveResponseElement = null;
+  liveInputElement = null;
+  liveInputText = "";
+  liveInputInterimText = "";
+  hideLiveResearchStatus();
 }
 
 function stopLiveVoice(closeSocket = true) {
@@ -534,20 +713,13 @@ async function startLiveVoice() {
   setVoiceActive(false);
   setVoiceStatus("Starting voice...");
   try {
-    const tokenResponse = await fetch("/api/live/token");
-    const tokenPayload = await tokenResponse.json();
-    if (!tokenResponse.ok) {
-      throw new Error(tokenPayload.error || "Could not start Gemini Live.");
-    }
-
     const AudioContextClass = window.AudioContext || window.webkitAudioContext;
     if (!AudioContextClass) throw new Error("This browser does not support voice audio.");
     liveOutputContext = new AudioContextClass({ sampleRate: 24000 });
     await liveOutputContext.resume();
 
-    const socketUrl = "wss://generativelanguage.googleapis.com/ws/"
-      + "google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent"
-      + `?access_token=${encodeURIComponent(tokenPayload.token)}`;
+    const socketProtocol = window.location.protocol === "https:" ? "wss:" : "ws:";
+    const socketUrl = `${socketProtocol}//${window.location.host}/ws/live`;
     liveSocket = new WebSocket(socketUrl);
     await new Promise((resolve, reject) => {
       liveSocket.addEventListener("open", resolve, { once: true });
@@ -558,9 +730,12 @@ async function startLiveVoice() {
       );
     });
     await startMicrophone();
-    liveSocket.addEventListener("message", (event) => {
+    liveSocket.addEventListener("message", async (event) => {
       try {
-        handleLiveMessage(JSON.parse(event.data));
+        const messageText = event.data instanceof Blob
+          ? await event.data.text()
+          : event.data;
+        handleLiveMessage(JSON.parse(messageText));
       } catch (error) {
         addMessage("error", error instanceof Error ? error.message : "Voice response failed.");
       }
@@ -571,12 +746,56 @@ async function startLiveVoice() {
 
     sendLiveMessage({
       setup: {
-        model: `models/${tokenPayload.model}`,
-        ...tokenPayload.setup,
+        model: "models/gemini-4-live",
+        generationConfig: {
+          responseModalities: ["AUDIO"],
+          speechConfig: {
+            voiceConfig: {
+              prebuiltVoiceConfig: {
+                voiceName: "Kore",
+              },
+            },
+          },
+        },
+        systemInstruction: {
+          parts: [{
+            text: "You are YT Assistant, a friendly voice helper for a YouTube video library. "
+              + "Use the search_knowledge_base tool for questions about the videos or their topics. "
+              + "Use only the returned evidence and do not make up facts. Explain unfamiliar terms "
+              + "in simple, everyday English. Keep spoken answers medium length, usually 4-7 short "
+              + "sentences. Mention source labels such as [S1] when you use evidence.",
+          }],
+        },
+        tools: [{
+          functionDeclarations: [{
+            name: "search_knowledge_base",
+            description: "Search the application's YouTube video metadata and transcripts.",
+            parameters: {
+              type: "object",
+              properties: {
+                query: {
+                  type: "string",
+                  description: "A focused search phrase based on the user's question.",
+                },
+                mode: {
+                  type: "string",
+                  enum: ["basic", "advanced"],
+                  description: "Use basic for metadata or advanced for transcript details.",
+                },
+                language: {
+                  type: "string",
+                  description: "Optional transcript language, such as en or hi.",
+                },
+              },
+              required: ["query", "mode"],
+            },
+            behavior: "NON_BLOCKING",
+          }],
+        }],
+        inputAudioTranscription: {},
+        outputAudioTranscription: {},
       },
     });
-    liveStarting = false;
-    setVoiceActive(true);
   } catch (error) {
     stopLiveVoice(false);
     addMessage("error", error instanceof Error ? error.message : "Voice conversation failed.");

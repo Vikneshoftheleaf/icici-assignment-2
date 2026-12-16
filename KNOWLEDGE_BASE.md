@@ -85,11 +85,13 @@ compact source title to open its details in the off-canvas panel. Each answer
 shows the end-to-end response time beneath it. Basic mode only queries video
 metadata; Advanced mode queries transcript chunks and metadata.
 
-The voice button starts a Gemini Live conversation. The browser uses a short-lived,
-restricted token from the server and connects directly to Gemini. When Gemini
-needs video knowledge, it calls the server-side `search_knowledge_base` tool,
-which searches the same Qdrant collection used by text chat. The voice session
-plays Gemini's audio response only after the research result is available.
+The voice button starts a Gemini Live conversation through a persistent Flask
+WebSocket connection. The server keeps the API key private and forwards audio
+between the browser and Gemini. When Gemini needs video knowledge, it calls the
+server-side `search_knowledge_base` tool, which searches the same Qdrant
+collection used by text chat. The voice session plays Gemini's audio response
+only after the research result is available. Live voice requires a persistent
+server and is not available on Vercel's serverless deployment.
 
 ## Deploy to Vercel
 
